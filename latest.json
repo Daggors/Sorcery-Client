@@ -1,8 +1,10 @@
 {
- "version": "2.5.1",
+ "version": "2.6.0",
  "shell": 1,
  "notes": [
-  "Easter eggs in the city outside the train, now harder to spot. Keep an eye on the roofs"
+  "A new cape for everyone: Noxcode's Requiem. It's in the game under Cosmetics",
+  "Click your name on the title screen to play on another account, without closing Minecraft",
+  "The basketball player in the city really dribbles and shoots now"
  ],
  "files": {
   "assets/icon.ico": [
@@ -17,21 +19,21 @@
    "70bf8d9172a0b432b010b55e099b65f9957861a18aa5e292a8fb7723e1bcb839",
    8568665
   ],
-  "bundled/sorcery-capes-e732ad90cf.jar": [
-   "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
-   7217186
+  "bundled/sorcery-capes-55804f782e.jar": [
+   "c73aff30f230a7b6610b3eaa6462fae120b64e8c9f5a15ef4677218f47427e95",
+   7387991
   ],
-  "bundled/sorcery-client-2.5.1+1.21.11.jar": [
-   "3f242b0f9759ff41437af695f0a4d5405a5fe6a9d199943754865275942ed89f",
-   1217331
+  "bundled/sorcery-client-2.6.0+1.21.11.jar": [
+   "b2469b05a691cb1899201436c3d01b40eeaedf3dce298aad5155b7a73ee25384",
+   1218390
   ],
-  "bundled/sorcery-client-2.5.1+1.21.6-1.21.8.jar": [
-   "a2db69c153faa593f601d80372c9ce45c30e323a43dc61f8c7094a59a7bf3795",
-   1213299
+  "bundled/sorcery-client-2.6.0+1.21.6-1.21.8.jar": [
+   "f872b063cc9679cb71727175fa61cb7bdf185f563adb7c5f1fa84906707a56f9",
+   1214355
   ],
-  "bundled/sorcery-client-2.5.1+1.21.9-1.21.10.jar": [
-   "2a794914c739209a5fdb890dab5ca776ae3e53333dd4c08f2e45f1c456e246c0",
-   1216271
+  "bundled/sorcery-client-2.6.0+1.21.9-1.21.10.jar": [
+   "a3b5d1c6143a4cb5bc9ed54ba8b9c67f72f7d70ee7d53dd732f7426bd90a424f",
+   1217328
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +44,7 @@
    38199
   ],
   "package.json": [
-   "7681df9c824497ce0e9e4a0190452fe3487ab6aa6942357a2df2c5d0fe0cc9ca",
+   "502b8daa52b90fc1d8db7330a2cb6f58d44322682af156f37d3f607fcccd1dc0",
    440
   ],
   "preload.js": [
@@ -126,8 +128,8 @@
    4782
   ],
   "ui/app.js": [
-   "1749b6b89cac7b4994c8d3c9a627d5ff4b61682623b58a89d825f0bd1f63705a",
-   24211
+   "7c47c35750b9e06eacec152f8178f14175239d4d7762ec3e024243bdf49822a2",
+   24110
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
