@@ -1,10 +1,8 @@
 {
- "version": "2.3.0",
+ "version": "2.4.0",
  "shell": 1,
  "notes": [
-  "Every Minecraft menu has new buttons and a new font, the pause menu too",
-  "Your hotbar and modules stay hidden in every screen you open from the pause menu",
-  "You can turn the new buttons off in the game, under Settings"
+  "There are easter eggs in the city outside the train. Keep an eye on the roofs"
  ],
  "files": {
   "assets/icon.ico": [
@@ -23,17 +21,17 @@
    "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
    7217186
   ],
-  "bundled/sorcery-client-2.3.0+1.21.11.jar": [
-   "a6384c07835ca76ee8b9a49d4d51c22dac14c9874a736501a08b04761f7ac819",
-   642143
+  "bundled/sorcery-client-2.4.0+1.21.11.jar": [
+   "a653054ff5e2b6553d7376e100778adf963417318fbd2762816862f7685449d3",
+   1169841
   ],
-  "bundled/sorcery-client-2.3.0+1.21.6-1.21.8.jar": [
-   "d977f9636eaf5f7a24c753b95d86904b4139483eaa62d863fc31a40ad55f96f0",
-   638109
+  "bundled/sorcery-client-2.4.0+1.21.6-1.21.8.jar": [
+   "b393a8b9daeef496bb5e6a5ded35b74b6a941623729ca50709ebc8a81748587a",
+   1165807
   ],
-  "bundled/sorcery-client-2.3.0+1.21.9-1.21.10.jar": [
-   "afa24ccaf2ffe004ddbc01319cc2d1925b1accbcc8dd82b3ed1f2a527b61e9ec",
-   641082
+  "bundled/sorcery-client-2.4.0+1.21.9-1.21.10.jar": [
+   "5e2b79837d64df6134237ff2c8fef98358b4e924ae3a2cac21c2770ebf97101c",
+   1168779
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -44,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "79690063438d6505a904d2cf31522639b64ef4c0fa2e2ed31ace1afa606a1704",
+   "fc350697539a4955adea72fef1ccb70b4cfb85f35b338aeccf38909e185ec720",
    440
   ],
   "preload.js": [
@@ -128,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "5b1e4817ae753cfdf07fdd133de56a954aeb822008b680b18aeb8c400da7e73c",
-   24121
+   "8317a89b51f520c18de583041fc578e8776c179017f3ba5a54b16aa1bbcc1977",
+   24201
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
