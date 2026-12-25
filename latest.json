@@ -1,8 +1,8 @@
 {
- "version": "2.4.0",
+ "version": "2.5.0",
  "shell": 1,
  "notes": [
-  "There are easter eggs in the city outside the train. Keep an eye on the roofs"
+  "More easter eggs in the city outside the train. Keep an eye on the roofs"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
    7217186
   ],
-  "bundled/sorcery-client-2.4.0+1.21.11.jar": [
-   "a653054ff5e2b6553d7376e100778adf963417318fbd2762816862f7685449d3",
-   1169841
+  "bundled/sorcery-client-2.5.0+1.21.11.jar": [
+   "312fac890ff9c216dacd692442ef878f4628a0f7675213df6fd3e415f994c6f3",
+   1376880
   ],
-  "bundled/sorcery-client-2.4.0+1.21.6-1.21.8.jar": [
-   "b393a8b9daeef496bb5e6a5ded35b74b6a941623729ca50709ebc8a81748587a",
-   1165807
+  "bundled/sorcery-client-2.5.0+1.21.6-1.21.8.jar": [
+   "9a8ca66a902852948d53996ee6ab290d32b2e0b4b971099ab8a542e2e6872507",
+   1372846
   ],
-  "bundled/sorcery-client-2.4.0+1.21.9-1.21.10.jar": [
-   "5e2b79837d64df6134237ff2c8fef98358b4e924ae3a2cac21c2770ebf97101c",
-   1168779
+  "bundled/sorcery-client-2.5.0+1.21.9-1.21.10.jar": [
+   "92af5a8c0541b79da3b7804d399cef9d0c368141542b042cb3c820b51632fef6",
+   1375818
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "fc350697539a4955adea72fef1ccb70b4cfb85f35b338aeccf38909e185ec720",
+   "b1f6df9e3777df9af9a07c70b538e355eeba35bb940c579b85a5709c9397bf02",
    440
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "8317a89b51f520c18de583041fc578e8776c179017f3ba5a54b16aa1bbcc1977",
-   24201
+   "aceeb2c451382e76dc8ef4931d1fd0c014dba99f1b9e362e8e509355d7611045",
+   24196
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
