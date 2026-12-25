@@ -209,6 +209,15 @@ You don't have to do anything. When there's a new version, the launcher gets it 
 </details>
 
 <details>
+<summary><b>How do I get more FPS?</b></summary>
+
+- In the launcher, open the instance, go to **Setup** and make sure **Speed mods** is on
+- In the game, press **Right Shift**, then **Settings**, then **Performance**. **Best FPS** sets Minecraft's video settings for speed, and you can undo it
+- Press **FPS check** there while you play. After 10 seconds it tells you which mods cost the most
+
+</details>
+
+<details>
 <summary><b>The game doesn't start or it crashes</b></summary>
 
 - Read the window that opens after a crash. If it names a mod, let it turn that mod off

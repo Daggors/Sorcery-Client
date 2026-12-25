@@ -2,6 +2,12 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.1.5
+- More FPS for instances you brought over from other launchers. They ran without the speed mods, and now they get them
+- A speed mod that can't run next to one of your mods is left out by itself
+- FPS check: shows which mods cost the most. In the game, under Settings, Performance
+- A lighter minimap
+
 ## 2.1.4
 - The new logo shows on your taskbar, desktop and Start menu too. Windows kept showing the old one
 
