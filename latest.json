@@ -1,10 +1,10 @@
 {
- "version": "2.1.5",
+ "version": "2.2.0",
  "shell": 1,
  "notes": [
-  "More FPS for instances from other launchers: they get the speed mods now",
-  "FPS check, in the game under Settings: shows which mods cost the most",
-  "A lighter minimap"
+  "A new pause menu. You can turn it off in the game, under Settings",
+  "Every cape is for everyone, and others on Sorcery see yours",
+  "Play always starts the newest Sorcery"
  ],
  "files": {
   "assets/icon.ico": [
@@ -23,33 +23,33 @@
    "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
    7217186
   ],
-  "bundled/sorcery-client-2.1.5+1.21.11.jar": [
-   "52be9197a43f58b33985d0ec4a2073e2a3f4c2d74918cedc82d5a6c5a52f446e",
-   565461
+  "bundled/sorcery-client-2.2.0+1.21.11.jar": [
+   "3287be656c0f7cd33abd27cae90b51ddcf6c55f0651dd7e8d25a603f8f38c85d",
+   581059
   ],
-  "bundled/sorcery-client-2.1.5+1.21.6-1.21.8.jar": [
-   "f1c0e20c9a0f406c1884eb931cad07c6261cd9c0c2e971b3958963328cc9322c",
-   563990
+  "bundled/sorcery-client-2.2.0+1.21.6-1.21.8.jar": [
+   "70447eace04418ebf1af9b8f1a158709f266fcde6fbf5820be33b5ef5c4d71b2",
+   579520
   ],
-  "bundled/sorcery-client-2.1.5+1.21.9-1.21.10.jar": [
-   "b48f869805fe90ffa9632e28c46388c336bb2cd39f55e9dd9c468534c6e28171",
-   564987
+  "bundled/sorcery-client-2.2.0+1.21.9-1.21.10.jar": [
+   "c2886a27ccfc79ff1145a70cb75eefd43528dd84db1df4d561110782c2033d48",
+   580590
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
    173
   ],
   "main.js": [
-   "dacf1c6ae968a76213340360cb40dcc889d1d4b8807806d5041d46562c6765a9",
-   36714
+   "fae02a0eadf26a4ad10a642af612b6861f5f2fd755cb5160c34512118f8a7fad",
+   38199
   ],
   "package.json": [
-   "b41bf4935861141f8e9e17bf0292c450660718a3beb90cbdf8c82bf9196bc318",
+   "471ee19ea6baa9bc7bd47959b8a5c2822d3fefdfe46db82f327f4cba6aaa8bca",
    440
   ],
   "preload.js": [
-   "42fb98a150436b861899f170e2fdfbd1f01c2b78575643596e0da9bbedecfcd4",
-   1023
+   "3bd4ea90922c4b4360b744ddb5174136464b8afac0962f1ecf72fb8729cc1d2f",
+   1031
   ],
   "src/accounts.js": [
    "645648df9e20eeb35ffcc7d52376e982be76878ac0a2bcf6eff1886cdf1c8b22",
@@ -128,8 +128,8 @@
    4782
   ],
   "ui/app.js": [
-   "38d64daad2d74e9c0c6c19729ffc658693d5d64ab94f20e6e74bac49659e0c5b",
-   23975
+   "5bcd1a99cfb9c1be5bff2cede4179fa4570124e6f13340c8e1cdd37995016a17",
+   24051
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
@@ -160,8 +160,8 @@
    17748
   ],
   "ui/pages.js": [
-   "cc22db274628901353d8930250405ab366b9364ce68d504d10b18de5cbd5e78c",
-   46246
+   "0cbe7f4ef2c5524ff3b257bfe13e18bb98ac9d8782d37b829fdbcb23646db7c0",
+   46295
   ],
   "ui/ride_carriage.webp": [
    "e0d827d4bcea75ea70ec6e5f5c34f9782f7423ccbbdaa875191b51e669c007cb",
