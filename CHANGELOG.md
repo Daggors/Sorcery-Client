@@ -2,6 +2,10 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.1.2
+- A new cape for everyone: Crescent. You find it in the menu under Cosmetics
+- Skins look like the normal Minecraft player again
+
 ## 2.1.1
 - Banners for your instances, and GIFs as their pictures. Open an instance and go to Setup
 - A new Sorcery logo

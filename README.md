@@ -41,6 +41,7 @@ Press **Right Shift** to open the menu.
 </table>
 
 - **Move anything on your screen.** Drag it, resize it, and pick plain Minecraft text or boxes
+- **Capes** that move, on your back and on your elytra
 - **Change accounts** on the title screen, without closing the game
 - **See who else plays on Sorcery.** Their name has the Sorcery logo next to it
 - **15 themes**, waypoints, and profiles you can share with friends
