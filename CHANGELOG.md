@@ -2,6 +2,11 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.2.3
+- Your player no longer flashes pink and black when a menu opens. The game was also doing a lot of extra work while that happened
+- Nothing but the world is behind the pause menu now: your hotbar, chat and modules are hidden until you go back
+- The pause menu remembers the name of the server you joined when it sends you on to another one
+
 ## 2.2.2
 - A simpler pause menu: just the words and your player. Feedback, bugs and player reporting are one click further, under “Minecraft's pause menu”
 
