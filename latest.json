@@ -1,10 +1,10 @@
 {
- "version": "2.2.3",
+ "version": "2.3.0",
  "shell": 1,
  "notes": [
-  "Your player no longer flashes pink in the menus",
-  "A clean new pause menu. You can turn it off in the game, under Settings",
-  "Every cape is for everyone, and others on Sorcery see yours"
+  "Every Minecraft menu has new buttons and a new font, the pause menu too",
+  "Your hotbar and modules stay hidden in every screen you open from the pause menu",
+  "You can turn the new buttons off in the game, under Settings"
  ],
  "files": {
   "assets/icon.ico": [
@@ -23,17 +23,17 @@
    "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
    7217186
   ],
-  "bundled/sorcery-client-2.2.3+1.21.11.jar": [
-   "df60e31643cb763ce873799649a50f62e0763a76676b4f9967639fd4c2499cfb",
-   582096
+  "bundled/sorcery-client-2.3.0+1.21.11.jar": [
+   "a6384c07835ca76ee8b9a49d4d51c22dac14c9874a736501a08b04761f7ac819",
+   642143
   ],
-  "bundled/sorcery-client-2.2.3+1.21.6-1.21.8.jar": [
-   "bc75c8a398efbe56a16341b065719d86b562962fa04343bbf00c44107f9e3578",
-   580557
+  "bundled/sorcery-client-2.3.0+1.21.6-1.21.8.jar": [
+   "d977f9636eaf5f7a24c753b95d86904b4139483eaa62d863fc31a40ad55f96f0",
+   638109
   ],
-  "bundled/sorcery-client-2.2.3+1.21.9-1.21.10.jar": [
-   "890e651ab226f9e50152f0671e503afbb52c2971460deaae4245f74df1c1f490",
-   581629
+  "bundled/sorcery-client-2.3.0+1.21.9-1.21.10.jar": [
+   "afa24ccaf2ffe004ddbc01319cc2d1925b1accbcc8dd82b3ed1f2a527b61e9ec",
+   641082
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -44,7 +44,7 @@
    38199
   ],
   "package.json": [
-   "17052a72f681fab8822152ad28c5af48d791b150930d8e7786bc40182c6f27e1",
+   "79690063438d6505a904d2cf31522639b64ef4c0fa2e2ed31ace1afa606a1704",
    440
   ],
   "preload.js": [
@@ -128,8 +128,8 @@
    4782
   ],
   "ui/app.js": [
-   "abadbf0e0aa9d413bda4b82c4a0a6bb9096e3617b5f373528f69225196fedfdc",
-   24108
+   "5b1e4817ae753cfdf07fdd133de56a954aeb822008b680b18aeb8c400da7e73c",
+   24121
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
