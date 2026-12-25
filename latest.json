@@ -1,12 +1,9 @@
 {
- "version": "2.0.0",
+ "version": "2.1.1",
  "shell": 1,
  "notes": [
-  "Change accounts in the game: click your name on the title screen",
-  "Change your skin in the game, under Cosmetics",
-  "A new cape for everyone: Insomnia",
-  "The logo in Tab shows up for everyone on Sorcery, near or far",
-  "From now on Sorcery updates itself"
+  "Banners for your instances, and GIFs as their pictures",
+  "A new Sorcery logo"
  ],
  "files": {
   "assets/icon.ico": [
@@ -17,41 +14,41 @@
    "deca771d7c10ff761b850c6628424398e985c28fc5a8a7a7bd2d4ac7a84f0dd8",
    10039
   ],
-  "bundled/sorcery-art-2d187c08bd.jar": [
-   "c78698f07df1b5e37faf43559b5e5f357b14bf683abdede696337a36da4a08e0",
-   8491803
+  "bundled/sorcery-art-0b470d788d.jar": [
+   "70bf8d9172a0b432b010b55e099b65f9957861a18aa5e292a8fb7723e1bcb839",
+   8568665
   ],
-  "bundled/sorcery-capes-39040df83b.jar": [
-   "d4fc77a1f5e33ece32d9f98ab1fef6a189abc6cdb5610658cf7b2f521724fc3b",
-   4148468
+  "bundled/sorcery-capes-644c3a3af1.jar": [
+   "1b18c99307f96419022dd73d969d77f9b9a255058dedefbf4257aad4b554ae7b",
+   2294882
   ],
-  "bundled/sorcery-client-2.0.0+1.21.11.jar": [
-   "b30c8580507ad840f5dd276d81f2e7d4cb9968e4acc6fa3600f12ade6b249511",
-   555169
+  "bundled/sorcery-client-2.1.1+1.21.11.jar": [
+   "dbbfd8cda248775949f75848c7cbccf704c4e99e1f7afe64f36a82f59d46d50e",
+   555853
   ],
-  "bundled/sorcery-client-2.0.0+1.21.6-1.21.8.jar": [
-   "7fc47e45b9067bb633876f05943c50c35cad3ec62a4fdf5aa94e70dd236609bd",
-   553697
+  "bundled/sorcery-client-2.1.1+1.21.6-1.21.8.jar": [
+   "68e940cad035f10dc87f59eadaf4a1c02db80742e3db2da09578157645a344cc",
+   554382
   ],
-  "bundled/sorcery-client-2.0.0+1.21.9-1.21.10.jar": [
-   "1876297b20e024ee2252aba7b2b4b9c650554d59e63f7f34507da2beccb4c622",
-   554693
+  "bundled/sorcery-client-2.1.1+1.21.9-1.21.10.jar": [
+   "14edadb6e10b6c7f5a8c9f255b086be0f52f4ce0da1a16498a3fd764e87ed3c9",
+   555378
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
    173
   ],
   "main.js": [
-   "729dad6cf82e08e949e94428719647eb317864b61fc7c158892bb4705fb414f8",
-   33924
+   "b0933e6b9b413fa95868115823327980d915ef5b3dcfbc7525a67486a4785348",
+   35417
   ],
   "package.json": [
-   "ff11168d2c8040d5694a00694c13e995a42b80859eb6cd0e2ff2dd224669bdc9",
+   "bdd9350c95a131639b7bbbc8f320338d963e263ea48de08a3d7dd09eaaae4944",
    414
   ],
   "preload.js": [
-   "52058c60fefa5416a7c4fd724aa8f5ffdc3291052f621280abbcbfcc25a27348",
-   1017
+   "42fb98a150436b861899f170e2fdfbd1f01c2b78575643596e0da9bbedecfcd4",
+   1023
   ],
   "src/accounts.js": [
    "645648df9e20eeb35ffcc7d52376e982be76878ac0a2bcf6eff1886cdf1c8b22",
@@ -86,8 +83,8 @@
    12323
   ],
   "src/instances.js": [
-   "15a8f8ceeff18b3f3468b04a46041f09ff3fb464c94226f555555dd927992c98",
-   8066
+   "2d8177b01002c2f9df39300edceaedab9da24608c1dc7d9478db49985f79fec2",
+   9155
   ],
   "src/mods.js": [
    "26198b19b159012f24435b83fb8bf37b0c4ca52774c6c44871afe3e6db54655b",
@@ -122,8 +119,8 @@
    4782
   ],
   "ui/app.js": [
-   "c939e1181c6d7fe084238e56a458d99f739f17a158f3b44917f2154c21949d2b",
-   22553
+   "33870dccce7920d3f879e86bc4840c7350ce33050ea7bed28f3d5834e609fae0",
+   23683
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
@@ -146,16 +143,16 @@
    6873
   ],
   "ui/index.html": [
-   "ebaad1096ccd5f00610f24d6565efd6398c3b0a86a3bf9d59eea3ccfdba36914",
-   3067
+   "988b772e9fb9c5b845c40d65dcc533f9ce3efe50a167e51014915999cc1b7127",
+   3072
   ],
-  "ui/logo.png": [
-   "7d06d983dcbde8df0dcf17438382c2c52d451689fac28da348ad4c036d7c2dc6",
-   38520
+  "ui/logo.svg": [
+   "8a8aff00d4979e629b1f296a2c6f3eed0e727e70051cc3082bfb69f30cc150ff",
+   17748
   ],
   "ui/pages.js": [
-   "d44873a257c398133a3d61e1a9e5bcd7a72facd31f4e0812b2c62e9ac3c4c323",
-   43671
+   "aae70da13e66969adeef4e80e729e1f8de8dd8fda4db94efa7928421e7625c85",
+   46310
   ],
   "ui/ride_carriage.webp": [
    "e0d827d4bcea75ea70ec6e5f5c34f9782f7423ccbbdaa875191b51e669c007cb",
@@ -194,8 +191,8 @@
    233482
   ],
   "ui/style.css": [
-   "8109884dfcd2656e3be274448dc8520bca772a85d0f547c00a4729a683459250",
-   27139
+   "0f33d4b9ffe84d395aec4b6c98f43893156b0d33b0eb9132256e6d2e5c6467ce",
+   28836
   ]
  }
 }
