@@ -1,9 +1,9 @@
 {
- "version": "2.1.1",
+ "version": "2.1.2",
  "shell": 1,
  "notes": [
-  "Banners for your instances, and GIFs as their pictures",
-  "A new Sorcery logo"
+  "A new cape for everyone: Crescent, under Cosmetics",
+  "Skins look like the normal Minecraft player again"
  ],
  "files": {
   "assets/icon.ico": [
@@ -18,21 +18,21 @@
    "70bf8d9172a0b432b010b55e099b65f9957861a18aa5e292a8fb7723e1bcb839",
    8568665
   ],
-  "bundled/sorcery-capes-644c3a3af1.jar": [
-   "1b18c99307f96419022dd73d969d77f9b9a255058dedefbf4257aad4b554ae7b",
-   2294882
+  "bundled/sorcery-capes-e732ad90cf.jar": [
+   "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
+   7217186
   ],
-  "bundled/sorcery-client-2.1.1+1.21.11.jar": [
-   "dbbfd8cda248775949f75848c7cbccf704c4e99e1f7afe64f36a82f59d46d50e",
-   555853
+  "bundled/sorcery-client-2.1.2+1.21.11.jar": [
+   "599dd805d31d7125808a1661f6d10c3f95ae9f9152e2f2f394d8eb6f0b43bde4",
+   556572
   ],
-  "bundled/sorcery-client-2.1.1+1.21.6-1.21.8.jar": [
-   "68e940cad035f10dc87f59eadaf4a1c02db80742e3db2da09578157645a344cc",
-   554382
+  "bundled/sorcery-client-2.1.2+1.21.6-1.21.8.jar": [
+   "0d1d1a3c87ba1ab2f72eeeec9e2e4d902a258a9bd562dd4bb90fc05ccb7b6477",
+   555101
   ],
-  "bundled/sorcery-client-2.1.1+1.21.9-1.21.10.jar": [
-   "14edadb6e10b6c7f5a8c9f255b086be0f52f4ce0da1a16498a3fd764e87ed3c9",
-   555378
+  "bundled/sorcery-client-2.1.2+1.21.9-1.21.10.jar": [
+   "f5c225661f16878e5a5fe3bbd8864377096e1c2212ccdfcec4e1f56a066c4bfa",
+   556097
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -43,7 +43,7 @@
    35417
   ],
   "package.json": [
-   "bdd9350c95a131639b7bbbc8f320338d963e263ea48de08a3d7dd09eaaae4944",
+   "f9ffdfbad20d924fe85ec6259657329fa3df39495b40461a7cf862ac49d1c2c5",
    414
   ],
   "preload.js": [
@@ -119,8 +119,8 @@
    4782
   ],
   "ui/app.js": [
-   "33870dccce7920d3f879e86bc4840c7350ce33050ea7bed28f3d5834e609fae0",
-   23683
+   "85a75d1482232b8ea34f88a6cf72f7337ebdddeff035fdd9c10ebf5c1d26c190",
+   23684
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
