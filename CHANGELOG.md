@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.2.1
+- A cooler pause menu. Your player is much bigger, steps up when it opens and looks at your mouse. Point at it to see your cape
+
 ## 2.2.0
 - A new pause menu, with your player and cape next to it. Buttons from your other mods are in it too
 - You can turn it off: in the game, under Settings, Sorcery pause menu. You can also hide the Mods button in Minecraft's own pause menu

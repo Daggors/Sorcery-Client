@@ -39,7 +39,7 @@ Press **Right Shift** to open the menu.
 <td width="50%" valign="top"><img src="pictures/skins.jpg" alt="The skins page"><br><b>Skins.</b> Drop in a file or copy one by player name. It changes your real Minecraft skin</td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><img src="pictures/pause.jpg" alt="The pause menu"><br><b>Pause menu.</b> With your player and cape. Buttons from your other mods are in it too, and you can switch back to Minecraft's own in the settings</td>
+<td colspan="2" valign="top"><img src="pictures/pause.jpg" alt="The pause menu"><br><b>Pause menu.</b> Your player looks at your mouse, and turns around to show the cape when you point at it. Buttons from your other mods are in it too, and you can switch back to Minecraft's own in the settings</td>
 </tr>
 </table>
 
