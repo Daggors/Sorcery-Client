@@ -2,7 +2,7 @@
 
 A small plugin for Paper servers, version 1.21 and up. With it, players on Sorcery Client see each other's Sorcery logo and capes from anywhere on the server.
 
-**You don't need it to play.** Without it, everything else works the same.
+**You don't need it to play.** Without it, players on most servers still see each other's logo and cape. With it, a new cape shows right away instead of after rejoining.
 
 ## Install
 

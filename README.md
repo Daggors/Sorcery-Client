@@ -38,10 +38,13 @@ Press **Right Shift** to open the menu.
 <td width="50%" valign="top"><img src="pictures/mods.jpg" alt="The mods menu"><br><b>Mods.</b> Switch them on and off, and change how each one looks</td>
 <td width="50%" valign="top"><img src="pictures/skins.jpg" alt="The skins page"><br><b>Skins.</b> Drop in a file or copy one by player name. It changes your real Minecraft skin</td>
 </tr>
+<tr>
+<td colspan="2" valign="top"><img src="pictures/pause.jpg" alt="The pause menu"><br><b>Pause menu.</b> With your player and cape. Buttons from your other mods are in it too, and you can switch back to Minecraft's own in the settings</td>
+</tr>
 </table>
 
 - **Move anything on your screen.** Drag it, resize it, and pick plain Minecraft text or boxes
-- **Capes** that move, on your back and on your elytra
+- **Capes** that move, on your back and on your elytra. Everyone can wear them, and others on Sorcery see yours
 - **Change accounts** on the title screen, without closing the game
 - **See who else plays on Sorcery.** Their name has the Sorcery logo next to it
 - **15 themes**, waypoints, and profiles you can share with friends
@@ -269,7 +272,7 @@ Sorcery has no ads and doesn't collect anything about you.
 
 ## For server owners
 
-Sorcery works on any server without a plugin. If you run a Paper server, [SorcerySync](server) lets Sorcery players see each other's logo and capes from anywhere on the server.
+Sorcery works on any server without a plugin. If you run a Paper server, [SorcerySync](server) makes sure that Sorcery players see each other's logo and capes there, and shows a new cape right away instead of after rejoining.
 
 ## Found a bug or have an idea?
 

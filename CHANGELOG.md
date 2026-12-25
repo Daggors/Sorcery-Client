@@ -2,6 +2,15 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.2.0
+- A new pause menu, with your player and cape next to it. Buttons from your other mods are in it too
+- You can turn it off: in the game, under Settings, Sorcery pause menu. You can also hide the Mods button in Minecraft's own pause menu
+- Everyone can wear every cape, Quiet Moon too
+- Others on Sorcery see your cape on most servers, without a plugin. If you change it while you play, they see the new one after you rejoin
+- Play always starts the newest Sorcery. If an update is waiting, it goes first and the game starts by itself after it
+- Your own world stands still while you're in the mods menu, when you open it from the pause menu
+- One line about your FPS goes into Minecraft's log on your computer, to find out what slows it down
+
 ## 2.1.5
 - More FPS for instances you brought over from other launchers. They ran without the speed mods, and now they get them
 - A speed mod that can't run next to one of your mods is left out by itself
