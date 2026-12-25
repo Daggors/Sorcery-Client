@@ -1,8 +1,8 @@
 {
- "version": "2.2.0",
+ "version": "2.2.1",
  "shell": 1,
  "notes": [
-  "A new pause menu. You can turn it off in the game, under Settings",
+  "A cooler pause menu. You can turn it off in the game, under Settings",
   "Every cape is for everyone, and others on Sorcery see yours",
   "Play always starts the newest Sorcery"
  ],
@@ -23,17 +23,17 @@
    "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
    7217186
   ],
-  "bundled/sorcery-client-2.2.0+1.21.11.jar": [
-   "3287be656c0f7cd33abd27cae90b51ddcf6c55f0651dd7e8d25a603f8f38c85d",
-   581059
+  "bundled/sorcery-client-2.2.1+1.21.11.jar": [
+   "090097fe1e7beda780283e917174abd340fb9f65b31ec46df6687935830385b2",
+   592917
   ],
-  "bundled/sorcery-client-2.2.0+1.21.6-1.21.8.jar": [
-   "70447eace04418ebf1af9b8f1a158709f266fcde6fbf5820be33b5ef5c4d71b2",
-   579520
+  "bundled/sorcery-client-2.2.1+1.21.6-1.21.8.jar": [
+   "0f1376a148164472dee184daa87674d1da3751683bdc28b64bc55b7dbed69213",
+   591377
   ],
-  "bundled/sorcery-client-2.2.0+1.21.9-1.21.10.jar": [
-   "c2886a27ccfc79ff1145a70cb75eefd43528dd84db1df4d561110782c2033d48",
-   580590
+  "bundled/sorcery-client-2.2.1+1.21.9-1.21.10.jar": [
+   "f2eefb749a2a0475c74788b58b8c74762de27dd85fe290f6485db094a4590082",
+   592450
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -44,7 +44,7 @@
    38199
   ],
   "package.json": [
-   "471ee19ea6baa9bc7bd47959b8a5c2822d3fefdfe46db82f327f4cba6aaa8bca",
+   "1e45ad2288450bbecc8f0f12f89d37c679a1a247f65f8983a5b83eef7796c9c4",
    440
   ],
   "preload.js": [
@@ -128,8 +128,8 @@
    4782
   ],
   "ui/app.js": [
-   "5bcd1a99cfb9c1be5bff2cede4179fa4570124e6f13340c8e1cdd37995016a17",
-   24051
+   "c303a64e81f0b3c7e0f9fe03dee0e04d3448ae70e567e9109df27cff4b344ad2",
+   24054
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
