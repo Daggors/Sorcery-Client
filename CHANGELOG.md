@@ -2,6 +2,12 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.7.0
+- Rename an instance or modpack: in its menu, by clicking its name, or with F2
+- The Sorcery logo next to names comes in colors: red for everybody with a Sorcery cape on, purple to blue for the owners
+- Three new people on the roofs: one on a skateboard, one who floats, and one with his birds
+- The city has real depth. Houses turn as you pass them, some are close and some far off behind others, and there are screens on the towers at the very back
+
 ## 2.6.1
 - Fixed: parts of the shirt and hair flickered over the faces on the train
 - Everybody on the train sits differently. You lean back with an arm over the bench, your knees apart or one ankle up on the other knee

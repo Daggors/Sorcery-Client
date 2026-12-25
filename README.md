@@ -47,7 +47,7 @@ Press **Right Shift** to open the menu.
 - **Move anything on your screen.** Drag it, resize it, and pick plain Minecraft text or boxes
 - **Capes** that move, on your back and on your elytra. Everyone can wear them, and others on Sorcery see yours
 - **Change accounts** by clicking your name on the title screen, without closing the game
-- **See who else plays on Sorcery.** Their name has the Sorcery logo next to it
+- **See who else plays on Sorcery.** Their name has the Sorcery logo next to it: grey, red with a Sorcery cape on, and purple to blue for the owners
 - **15 themes**, waypoints, and profiles you can share with friends
 
 | Key | What it does |
@@ -183,7 +183,7 @@ Other Minecraft versions and Forge, NeoForge and Quilt packs run too, just witho
 | Ping Numbers | Shows real ping numbers in the player list instead of bars |
 | Scrollable Tooltips | Scroll through item descriptions that are longer than your screen |
 | Shulker Preview | See what's inside a shulker box when you point at it |
-| Sorcery Icon | Puts the Sorcery logo next to the names of people who play on Sorcery |
+| Sorcery Icon | The Sorcery logo next to the names of people who play on Sorcery. Red with a cape on, purple and blue for the owners |
 | Sound Changer | Its own volume for hits, steps, explosions and more |
 | Tab List | Clean up the player list you see when you hold Tab |
 
