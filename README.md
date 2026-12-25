@@ -46,7 +46,7 @@ Press **Right Shift** to open the menu.
 
 - **Move anything on your screen.** Drag it, resize it, and pick plain Minecraft text or boxes
 - **Capes** that move, on your back and on your elytra. Everyone can wear them, and others on Sorcery see yours
-- **Change accounts** on the title screen, without closing the game
+- **Change accounts** by clicking your name on the title screen, without closing the game
 - **See who else plays on Sorcery.** Their name has the Sorcery logo next to it
 - **15 themes**, waypoints, and profiles you can share with friends
 
@@ -209,6 +209,8 @@ You sign in on Microsoft's own page, so Sorcery never sees your password. Your s
 <summary><b>How do I update?</b></summary>
 
 You don't have to do anything. When there's a new version, the launcher gets it by itself and uses it the next time you open Sorcery. To look for one right away, go to **Settings**, then **Updates**, and press **Check now**.
+
+The version is at the bottom right of the title screen. Versions that start with 1 are from before updates came by themselves: run the newest installer once, right over the old one. Your worlds, accounts and settings stay.
 
 </details>
 

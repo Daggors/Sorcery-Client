@@ -2,6 +2,10 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.6.0
+- A new cape for everyone: Noxcode's Requiem. You find it in the game under Cosmetics
+- The basketball player on the roof is redone: he faces the hoop, really dribbles, takes a jump shot, and the net moves
+
 ## 2.5.1
 - The people on the roofs move much more naturally, and one of them takes a shot now and then
 - They're further away, blend in with the city and come by less often
