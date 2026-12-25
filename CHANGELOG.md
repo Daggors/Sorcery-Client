@@ -2,6 +2,11 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.6.1
+- Fixed: parts of the shirt and hair flickered over the faces on the train
+- Everybody on the train sits differently. You lean back with an arm over the bench, your knees apart or one ankle up on the other knee
+- You no longer see through people for a moment when the title screen opens
+
 ## 2.6.0
 - A new cape for everyone: Noxcode's Requiem. You find it in the game under Cosmetics
 - The basketball player on the roof is redone: he faces the hoop, really dribbles, takes a jump shot, and the net moves
