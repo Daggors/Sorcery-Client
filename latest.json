@@ -1,10 +1,10 @@
 {
- "version": "2.2.2",
+ "version": "2.2.3",
  "shell": 1,
  "notes": [
+  "Your player no longer flashes pink in the menus",
   "A clean new pause menu. You can turn it off in the game, under Settings",
-  "Every cape is for everyone, and others on Sorcery see yours",
-  "Play always starts the newest Sorcery"
+  "Every cape is for everyone, and others on Sorcery see yours"
  ],
  "files": {
   "assets/icon.ico": [
@@ -23,17 +23,17 @@
    "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
    7217186
   ],
-  "bundled/sorcery-client-2.2.2+1.21.11.jar": [
-   "e64406eaccf97af023a04b984312d2ade69af44e6115ee0e5587a74e803e7ad6",
-   580491
+  "bundled/sorcery-client-2.2.3+1.21.11.jar": [
+   "df60e31643cb763ce873799649a50f62e0763a76676b4f9967639fd4c2499cfb",
+   582096
   ],
-  "bundled/sorcery-client-2.2.2+1.21.6-1.21.8.jar": [
-   "e7b73fa57a4b593eca73743baa0894f2c7aeb168f19edee17550ae9c9de4d9c3",
-   578951
+  "bundled/sorcery-client-2.2.3+1.21.6-1.21.8.jar": [
+   "bc75c8a398efbe56a16341b065719d86b562962fa04343bbf00c44107f9e3578",
+   580557
   ],
-  "bundled/sorcery-client-2.2.2+1.21.9-1.21.10.jar": [
-   "e829349fcc2d16947493fda1be31318c3e432db84df1a2ff31981c888edb03cd",
-   580024
+  "bundled/sorcery-client-2.2.3+1.21.9-1.21.10.jar": [
+   "890e651ab226f9e50152f0671e503afbb52c2971460deaae4245f74df1c1f490",
+   581629
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -44,7 +44,7 @@
    38199
   ],
   "package.json": [
-   "7ee1682a784ca7410f400f521a834de429fd69cfcb0e9c64682d0cce879d131a",
+   "17052a72f681fab8822152ad28c5af48d791b150930d8e7786bc40182c6f27e1",
    440
   ],
   "preload.js": [
@@ -128,8 +128,8 @@
    4782
   ],
   "ui/app.js": [
-   "5f5656dd866754b4a9a30d6760b2804f5e849557b12231169d5604da2b14ea78",
-   24057
+   "abadbf0e0aa9d413bda4b82c4a0a6bb9096e3617b5f373528f69225196fedfdc",
+   24108
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
