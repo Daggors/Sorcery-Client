@@ -33,10 +33,12 @@ You only install Sorcery once. **It updates itself** after that.
 
 Press **Right Shift** to open the menu.
 
-| | |
-|---|---|
-| ![The mods menu](pictures/mods.jpg) | ![The skins page](pictures/skins.jpg) |
-| **Mods.** Switch them on and off, and change how each one looks | **Skins.** Drop in a file or copy one by player name. It changes your real Minecraft skin |
+<table>
+<tr>
+<td width="50%" valign="top"><img src="pictures/mods.jpg" alt="The mods menu"><br><b>Mods.</b> Switch them on and off, and change how each one looks</td>
+<td width="50%" valign="top"><img src="pictures/skins.jpg" alt="The skins page"><br><b>Skins.</b> Drop in a file or copy one by player name. It changes your real Minecraft skin</td>
+</tr>
+</table>
 
 - **Move anything on your screen.** Drag it, resize it, and pick plain Minecraft text or boxes
 - **Change accounts** on the title screen, without closing the game
@@ -54,11 +56,15 @@ You can change all of them in the menu.
 
 ## The launcher
 
-| | |
-|---|---|
-| ![The launcher](pictures/launcher.jpg) | ![Instances with banners](pictures/instances.jpg) |
+![The launcher](pictures/launcher.jpg)
 
-- **Instances**, each with its own version, mods, worlds and settings. Give them a picture and a banner, and both can be GIFs
+<table>
+<tr>
+<td width="50%" valign="top"><img src="pictures/instances.jpg" alt="Instances with banners"><br><b>Instances.</b> Every one has its own version, mods, worlds and settings</td>
+<td width="50%" valign="top"><img src="pictures/setup.jpg" alt="The setup page of an instance"><br><b>Setup.</b> Give it a name, a picture and a banner. GIFs work too</td>
+</tr>
+</table>
+
 - **Mods, modpacks, resource packs and shaders** from Modrinth. For CurseForge, the launcher opens the site and picks up what you download, or you add your own CurseForge key
 - **Bring your packs over** from Lunar Client, CurseForge, Prism Launcher, the Modrinth App and the Minecraft Launcher
 - **Speed mods** set up for you and kept up to date: Sodium, Lithium, ImmediatelyFast, FerriteCore, Entity Culling, C2ME, ModernFix and more
@@ -197,7 +203,7 @@ You sign in on Microsoft's own page, so Sorcery never sees your password. Your s
 <details>
 <summary><b>How do I update?</b></summary>
 
-You don't have to do anything. When there's a new version, the launcher downloads it and shows "Restart to update". To look right away, go to **Settings**, then **Updates**, and press **Check now**.
+You don't have to do anything. When there's a new version, the launcher gets it by itself and uses it the next time you open Sorcery. To look for one right away, go to **Settings**, then **Updates**, and press **Check now**.
 
 </details>
 
@@ -211,7 +217,7 @@ You don't have to do anything. When there's a new version, the launcher download
 </details>
 
 <details>
-<summary><b>I don't see the Sorcery logo next to my friend</b></summary>
+<summary><b>I don't see the Sorcery logo next to my friend's name</b></summary>
 
 You both need Sorcery 2.0.0 or newer. Some servers block the data it uses, and then you have to be near each other once. If it's your own server, the plugin [below](#for-server-owners) fixes that. You can switch the logo off with the mod **Sorcery Icon**.
 
