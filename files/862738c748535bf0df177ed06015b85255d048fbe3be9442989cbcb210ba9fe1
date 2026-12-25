@@ -1,0 +1,19 @@
+'use strict';
+// Which versions a mod asks for or can't live with, read the way Fabric reads them, so a speed mod that would stop the game from starting is left out before it can.
+const nums = s => s.split('.').map(Number), PART = /^(\d+(?:\.\d+)*)(\.[xX*])?(?:-([^+]*))?(?:\+.*)?$/;
+const parse = v => { const m = PART.exec(String(v).trim()); return m && { n: nums(m[1]), any: !!m[2], pre: m[3] }; };
+function pre(a, b) { if (a === undefined || b === undefined) return a === b ? 0 : a === undefined ? 1 : -1; const x = a.split('.'), y = b.split('.'); for (let i = 0; i < Math.max(x.length, y.length); i++) { if (x[i] === undefined) return -1; if (y[i] === undefined) return 1; if (x[i] === y[i]) continue; const p = /^\d+$/.test(x[i]), q = /^\d+$/.test(y[i]); return p && q ? x[i] - y[i] : p ? -1 : q ? 1 : x[i] < y[i] ? -1 : 1; } return 0; }
+function compare(a, b) { for (let i = 0; i < Math.max(a.n.length, b.n.length); i++) { const d = (a.n[i] || 0) - (b.n[i] || 0); if (d) return d; } return pre(a.pre, b.pre); }
+const start = (v, w, k) => { for (let i = 0; i < k; i++) if ((v.n[i] || 0) !== (w.n[i] || 0)) return false; return true; };
+/** true, false, or null when it can't be told. A list means any of them, words next to each other mean all of them. */
+function fits(rule, version) {
+  if (rule == null) return true; if (Array.isArray(rule)) { const r = rule.map(x => fits(x, version)); return !r.length || r.includes(true) ? true : r.includes(null) ? null : false; } if (typeof rule !== 'string') return null; const s = rule.trim(); if (s === '' || s === '*') return true; const v = parse(version); let sure = true;
+  for (const p of s.replace(/([<>=~^])\s+/g, '$1').split(/\s+/)) { if (p === '*') continue; const m = /^(>=|<=|>|<|=|~|\^)?(.+)$/.exec(p), w = parse(m[2]); if (!v || !w) { if ((!m[1] || m[1] === '=') && String(version) === m[2]) continue; if (!v && !w && (!m[1] || m[1] === '=')) return false; sure = null; continue; } const c = compare(v, w); if (!(w.any ? (m[1] === undefined || m[1] === '=') ? start(v, w, w.n.length) : m[1] === '>=' ? c >= 0 : m[1] === '<' ? c < 0 && !start(v, w, w.n.length) : m[1] === '>' ? c > 0 && !start(v, w, w.n.length) : m[1] === '<=' ? c <= 0 || start(v, w, w.n.length) : start(v, w, w.n.length) : { '>=': c >= 0, '<=': c <= 0, '>': c > 0, '<': c < 0, '=': c === 0, '~': c >= 0 && start(v, w, 2), '^': c >= 0 && start(v, w, 1) }[m[1] || '='])) return false; } return sure;
+}
+/** Would mod a stop the game from starting next to these others? Each one: { ids, version, depends, breaks }. */
+function clash(a, others) {
+  const by = new Map(); for (const o of others) for (const id of o.ids) by.set(id, o); const has = (o, id) => Object.prototype.hasOwnProperty.call(o, id);
+  for (const [id, r] of Object.entries(a.depends)) if (by.has(id) && fits(r, by.get(id).version) === false) return id; for (const [id, r] of Object.entries(a.breaks)) if (by.has(id) && fits(r, by.get(id).version) !== false) return id;
+  for (const o of others) for (const id of a.ids) { if (has(o.breaks, id) && fits(o.breaks[id], a.version) !== false) return o.ids[0]; if (has(o.depends, id) && fits(o.depends[id], a.version) === false) return o.ids[0]; } return null;
+}
+module.exports = { fits, clash };

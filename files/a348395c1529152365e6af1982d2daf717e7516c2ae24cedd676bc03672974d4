@@ -1,0 +1,50 @@
+'use strict';
+// Sorcery's own jar and the speed mods that come with it. They live in one shared folder, apart from the mods players add.
+const fs = require('fs'), fsp = fs.promises, path = require('path'); const net = require('./net'), { modrinth } = require('./sites'), { peek, needs } = require('./content'), { clash } = require('./rules');
+/** Which Minecraft versions each bundled Sorcery jar runs on, read from its name: sorcery-client-1.5.0+1.21.6-1.21.8.jar */
+const num = v => v.split('.').reduce((a, x) => a * 100 + Number(x), 0) * (v.split('.').length < 3 ? 100 : 1); function jars(dir) { const l = []; for (const f of fs.readdirSync(dir)) { const m = f.match(/\+(\d+\.\d+)\.(\d+)(?:-(\d+\.\d+)\.(\d+))?\.jar$/); if (!m || m[3] && m[3] !== m[1]) continue; for (let p = +m[2]; p <= +(m[4] ?? m[2]); p++) l.push({ mc: `${m[1]}.${p}`, jar: path.join(dir, f) }); } return l.sort((a, b) => num(b.mc) - num(a.mc)); }
+/** The speed set. Every one of these is on Modrinth and is fetched from there, so it's always the author's own file. off: not on unless the player wants it. */
+const LIST = [
+  { id: 'fabric-api', pid: 'P7dR8mSH', name: 'Fabric API', desc: 'Needed by Sorcery and most other mods', required: true },
+  { id: 'sodium', pid: 'AANobbMI', name: 'Sodium', desc: 'The biggest boost. Rewrites how the world is drawn' },
+  { id: 'lithium', pid: 'gvQqBUqZ', name: 'Lithium', desc: 'Faster game logic, plays exactly the same' },
+  { id: 'entityculling', pid: 'NNAgCjsB', name: 'Entity Culling', desc: "Skips mobs and chests you can't see" },
+  { id: 'immediatelyfast', pid: '5ZwdcRci', name: 'ImmediatelyFast', desc: 'Speeds up menus, text and the HUD' },
+  { id: 'ferrite-core', pid: 'uXXizFIs', name: 'FerriteCore', desc: 'Uses a lot less memory' },
+  { id: 'badoptimizations', pid: 'g96Z4WVZ', name: 'BadOptimizations', desc: 'Skips light and sky work when nothing changed' },
+  { id: 'better-block-entities', pid: 'ONZm0H7Y', name: 'Better Block Entities', desc: 'Chests, signs and beds cost almost nothing', needs: 'sodium' },
+  { id: 'scalablelux', pid: 'Ps1zyz6x', name: 'ScalableLux', desc: 'Faster light updates' },
+  { id: 'c2me-fabric', pid: 'VSNURh3q', name: 'C2ME', desc: 'Loads and makes chunks on all processor cores. Best in singleplayer' },
+  { id: 'modernfix', pid: 'TjSm1wrD', name: 'ModernFix', desc: 'Starts faster and uses less memory' },
+  { id: 'language-reload', pid: 'uLbm7CG6', name: 'Language Reload', desc: 'Starts faster by loading only your language' },
+  { id: 'moreculling', pid: '51shyZVL', name: 'More Culling', desc: "Skips hidden sides of leaves, signs and item frames", off: true },
+  { id: 'particle-core', pid: 'RSeLon5O', name: 'Particle Core', desc: "Doesn't draw particles you can't see", off: true },
+  { id: 'krypton', pid: 'fQEb0iXm', name: 'Krypton', desc: 'Lighter networking for busy servers', off: true },
+  { id: 'dynamic-fps', pid: 'LQ3K71Q1', name: 'Dynamic FPS', desc: "Rests the game while you're in another window" },
+  { id: 'ixeris', pid: 'p8RJPJIC', name: 'Ixeris', desc: 'Reads the mouse and keyboard on its own thread. Try it with a high-polling mouse', off: true },
+  { id: 'iris', pid: 'YL57xq9U', name: 'Iris', desc: 'Lets you use shader packs', off: true, needs: 'sodium' }]; const FAPI = 'P7dR8mSH', HOUR = 3600000;
+const on = (m, chosen) => m.required || (chosen[m.id] ?? !m.off); const wanted = chosen => LIST.filter(m => on(m, chosen) && (!m.needs || on(LIST.find(x => x.id === m.needs), chosen)));
+/** Mods that already do what Sodium does, or can't live next to it. */ const RENDER = ['vulkanmod', 'optifabric', 'embeddium', 'canvas'];
+/** The shared folder for one Minecraft version. Instances point to it, so ten of them don't hold ten copies and the player's own mods folder stays clean. */
+const folder = (root, mc) => path.join(root, 'mods', mc);
+/** Brings the shared folder up to date. Asks Modrinth at most every six hours, unless something is missing. */
+async function refresh(root, mc, chosen, step, signal, { force = false, strict = true } = {}) {
+  const dir = folder(root, mc), bookAt = path.join(dir, 'list.json'); await fsp.mkdir(dir, { recursive: true }); let b = {}; try { b = JSON.parse(await fsp.readFile(bookAt, 'utf8')); } catch {} b.files ||= {}; const want = wanted(chosen), there = m => b.files[m.pid] === null || b.files[m.pid] && fs.existsSync(path.join(dir, b.files[m.pid].file)); const shaders = want.some(m => m.id === 'iris'); if (!force && (!!b.shaders === shaders || !want.some(m => m.id === 'sodium')) && Date.now() - (b.checked || 0) < 6 * HOUR && want.every(there)) return b.files;
+  // Iris only runs with the exact Sodium it names, so that one wins over the newest
+  const pins = {}; if (shaders) for (const d of (await modrinth.versions('YL57xq9U', { mc, loader: 'fabric', type: 'mod' }).catch(() => []))[0]?.deps || []) if (d.project && d.version) pins[d.project] = d.version;
+  const seen = new Set(), queue = want.map(m => ({ pid: m.pid, name: m.name, m })), got = {}; let ok = true, done = 0; const one = async q => { if (seen.has(q.pid)) return; seen.add(q.pid); try { const v = pins[q.pid] && await modrinth.version(pins[q.pid], q.pid).catch(() => null) || (await modrinth.versions(q.pid, { mc, loader: 'fabric', type: 'mod' }))[0]; if (!v) { got[q.pid] = null; if (q.m?.required && strict) throw Object.assign(new Error(`${q.name} isn't out for Minecraft ${mc}`), { final: true }); return; } const dest = path.join(dir, v.file); if (!await net.good(dest, v, true)) { step(`Getting ${q.name || v.file}`, Math.min(.98, done / Math.max(1, queue.length))); await net.download({ url: v.url, sha512: v.sha512, size: v.size, dest }, null, signal); } const ids = (await peek(dest).catch(() => ({}))).ids || []; got[q.pid] = { file: v.file, ids, deps: v.deps.map(d => d.project).filter(p => p && p !== FAPI), version: v.versionName }; for (const p of got[q.pid].deps) if (!seen.has(p)) queue.push({ pid: p, dep: true }); } catch (e) { if (signal?.aborted || e.final) throw e; ok = false; if (b.files[q.pid] && fs.existsSync(path.join(dir, b.files[q.pid].file))) got[q.pid] = b.files[q.pid]; else if (q.m?.required && strict) throw e; } finally { done++; } };
+  step('Checking mods', 0); let k = 0; while (k < queue.length) { const part = queue.slice(k, k + 6); k += part.length; await Promise.all(part.map(one)); }
+  const files = { ...b.files, ...got }, keep = new Set(Object.values(files).filter(Boolean).map(f => f.file)); for (const f of await fsp.readdir(dir)) if (f.endsWith('.jar') && !keep.has(f) && !/^sorcery-client-/.test(f)) await fsp.rm(path.join(dir, f), { force: true }).catch(() => {}); await fsp.writeFile(bookAt, JSON.stringify({ checked: ok ? Date.now() : 0, shaders: want.some(m => m.id === 'sodium') ? shaders : b.shaders, files }, null, 1)); return files;
+}
+/** Speed mods that can't run next to what the player has, by project. Fabric would refuse to start with them. */
+async function odd(dir, files, own) { const r = new Set(); if (!own.length) return r; const theirs = (await Promise.all(own.map(f => needs(f).catch(() => null)))).filter(Boolean); await Promise.all(Object.entries(files).map(async ([pid, f]) => { if (!f || LIST.find(m => m.pid === pid)?.required) return; const a = await needs(path.join(dir, f.file)).catch(() => null); if (a && clash(a, theirs.filter(t => !t.ids.some(x => a.ids.includes(x))))) r.add(pid); })); return r; }
+/** Picks what one instance gets on top of its own mods, and writes the list Fabric reads. mine: mod IDs the player already has, own: their files. */
+async function prepare(root, id, { mc, jar, speed, own = [] }, chosen, mine, step, signal) {
+  const dir = folder(root, mc), set = new Set(mine), files = await refresh(root, mc, speed ? chosen : Object.fromEntries(LIST.map(m => [m.id, false])), step, signal, { strict: !!jar }), bad = speed ? await odd(dir, files, own) : new Set(), out = [], failed = [], used = new Set(), take = p => { const f = files[p]; if (bad.has(p) && !f.ids.some(x => set.has(x))) return false; if (!f || used.has(p)) return !!f; if (f.deps.some(q => !take(q) && !f.ids.some(x => set.has(x)))) return false; used.add(p); if (!f.ids.some(x => set.has(x))) out.push(path.join(dir, f.file)); return true; };
+  for (const m of wanted(speed ? chosen : Object.fromEntries(LIST.map(m => [m.id, false])))) { if (RENDER.some(r => set.has(r)) && ['sodium', 'better-block-entities', 'iris'].includes(m.id)) continue; if (!take(m.pid) && !m.required && !files[m.pid]) failed.push(m.name); } if (jar) { const to = path.join(dir, path.basename(jar)); if (!await same(jar, to)) await fsp.copyFile(jar, to); for (const f of await fsp.readdir(dir)) if (/^sorcery-client-.*\.jar$/.test(f) && f !== path.basename(jar)) await fsp.rm(path.join(dir, f), { force: true }).catch(() => {}); out.push(to);
+    // the title screen and the capes are the same for every version, so they are files of their own that all of them share. Old ones go
+    const all = path.join(root, 'mods'), from = path.dirname(jar), part = /^sorcery-(art|capes)-.*\.jar$/, now = (await fsp.readdir(from)).filter(f => part.test(f)); for (const f of await fsp.readdir(all)) if (part.test(f) && !now.includes(f)) await fsp.rm(path.join(all, f), { force: true }).catch(() => {}); for (const f of now) { const c = path.join(all, f); if (!await same(path.join(from, f), c)) await fsp.copyFile(path.join(from, f), c); out.push(c); } }
+  const at = path.join(root, 'mods', `for-${id}.txt`); await fsp.writeFile(at, out.join('\n')); step('Mods ready', 1); return { list: at, files: out, failed, speed: LIST.filter(m => used.has(m.pid)).map(m => ({ id: m.id, name: m.name, ids: files[m.pid].ids })) };
+}
+async function same(a, b) { try { const [x, y] = await Promise.all([fsp.stat(a), fsp.stat(b)]); return x.size === y.size && await net.hashFile(a) === await net.hashFile(b); } catch { return false; } }
+module.exports = { LIST, jars, folder, on, wanted, refresh, prepare };

@@ -1,10 +1,10 @@
 {
- "version": "2.1.4",
+ "version": "2.1.5",
  "shell": 1,
  "notes": [
-  "The new logo on your taskbar and desktop too",
-  "Thicker capes",
-  "A new cape for everyone: Crescent, under Cosmetics"
+  "More FPS for instances from other launchers: they get the speed mods now",
+  "FPS check, in the game under Settings: shows which mods cost the most",
+  "A lighter minimap"
  ],
  "files": {
   "assets/icon.ico": [
@@ -23,28 +23,28 @@
    "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
    7217186
   ],
-  "bundled/sorcery-client-2.1.4+1.21.11.jar": [
-   "3792788783ae40493bf32ba20bb46f8638d1a759548edbef0821244a840786fe",
-   556666
+  "bundled/sorcery-client-2.1.5+1.21.11.jar": [
+   "52be9197a43f58b33985d0ec4a2073e2a3f4c2d74918cedc82d5a6c5a52f446e",
+   565461
   ],
-  "bundled/sorcery-client-2.1.4+1.21.6-1.21.8.jar": [
-   "ae7850757874baa736eb4e415974273c26f8f62b569e588b2ced3ff274c6ce9b",
-   555198
+  "bundled/sorcery-client-2.1.5+1.21.6-1.21.8.jar": [
+   "f1c0e20c9a0f406c1884eb931cad07c6261cd9c0c2e971b3958963328cc9322c",
+   563990
   ],
-  "bundled/sorcery-client-2.1.4+1.21.9-1.21.10.jar": [
-   "3930df00570e1f009db6237dd22cd3b7f8e0eac1027d684390d38c907a2760a7",
-   556192
+  "bundled/sorcery-client-2.1.5+1.21.9-1.21.10.jar": [
+   "b48f869805fe90ffa9632e28c46388c336bb2cd39f55e9dd9c468534c6e28171",
+   564987
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
    173
   ],
   "main.js": [
-   "cb11e35ad2484fd82bf4693b313de585d6229134836a6d3b7bfa921a51110546",
-   35815
+   "dacf1c6ae968a76213340360cb40dcc889d1d4b8807806d5041d46562c6765a9",
+   36714
   ],
   "package.json": [
-   "26536535473224d816af6ec685733d3e9f37775650411954f8ee5b0223af10bb",
+   "b41bf4935861141f8e9e17bf0292c450660718a3beb90cbdf8c82bf9196bc318",
    440
   ],
   "preload.js": [
@@ -68,8 +68,8 @@
    4987
   ],
   "src/content.js": [
-   "68bb0d3dfe5d794bdc34141d67a4f30bf5e493e763d6fdc9481e118320485af0",
-   17349
+   "9140de8fbce49cf204c0603bd90ba465ba7c8b6aaaec29234bb0caafa7f48d6e",
+   17876
   ],
   "src/doctor.js": [
    "da13a453ba717f01d31224081100dd88dececf3323ea939a4e6e3838602f1917",
@@ -84,12 +84,12 @@
    12323
   ],
   "src/instances.js": [
-   "2d8177b01002c2f9df39300edceaedab9da24608c1dc7d9478db49985f79fec2",
-   9155
+   "7637c2ee4c81164c342cab1aa5e638d2b50aa0c623370de6cf0f64cbffce1394",
+   9247
   ],
   "src/mods.js": [
-   "26198b19b159012f24435b83fb8bf37b0c4ca52774c6c44871afe3e6db54655b",
-   9142
+   "a348395c1529152365e6af1982d2daf717e7516c2ae24cedd676bc03672974d4",
+   9931
   ],
   "src/nbt.js": [
    "66c8c5a3a4f1be3df4925271529eb5ff4c85c6bea4edcc6eb7a36bc6129fbdf8",
@@ -100,12 +100,16 @@
    4902
   ],
   "src/others.js": [
-   "a3522cf48c82b73b7cf3dfa8ff6f09bd915feefce787b8e72675d4adc50f02b2",
-   16352
+   "a1e106f265d9394120da65abeaa8354261312e2a83f7cadb6c54a8362a2d5ea2",
+   16354
   ],
   "src/packs.js": [
    "d6fa3a352597c5398cfa56436ed3e3438f0a2d2d91b99258c1d22fe039639e11",
    9225
+  ],
+  "src/rules.js": [
+   "862738c748535bf0df177ed06015b85255d048fbe3be9442989cbcb210ba9fe1",
+   3234
   ],
   "src/shortcuts.js": [
    "31b88e944267b7d3f8aeae61707f381a6ba5099679413a3927773d7124c4ef05",
@@ -124,8 +128,8 @@
    4782
   ],
   "ui/app.js": [
-   "b32532e005206d859633a62b61c00ead17535112f30133885b51f4086f655a95",
-   23696
+   "38d64daad2d74e9c0c6c19729ffc658693d5d64ab94f20e6e74bac49659e0c5b",
+   23975
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
@@ -156,8 +160,8 @@
    17748
   ],
   "ui/pages.js": [
-   "aae70da13e66969adeef4e80e729e1f8de8dd8fda4db94efa7928421e7625c85",
-   46310
+   "cc22db274628901353d8930250405ab366b9364ce68d504d10b18de5cbd5e78c",
+   46246
   ],
   "ui/ride_carriage.webp": [
    "e0d827d4bcea75ea70ec6e5f5c34f9782f7423ccbbdaa875191b51e669c007cb",
