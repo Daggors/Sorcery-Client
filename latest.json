@@ -1,7 +1,8 @@
 {
- "version": "2.1.2",
+ "version": "2.1.3",
  "shell": 1,
  "notes": [
+  "Thicker capes",
   "A new cape for everyone: Crescent, under Cosmetics",
   "Skins look like the normal Minecraft player again"
  ],
@@ -22,17 +23,17 @@
    "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
    7217186
   ],
-  "bundled/sorcery-client-2.1.2+1.21.11.jar": [
-   "599dd805d31d7125808a1661f6d10c3f95ae9f9152e2f2f394d8eb6f0b43bde4",
-   556572
+  "bundled/sorcery-client-2.1.3+1.21.11.jar": [
+   "e04ac39ff4f2486f1be883c86a5d72691d3156eef8889ec5677b601cc77eadd2",
+   556666
   ],
-  "bundled/sorcery-client-2.1.2+1.21.6-1.21.8.jar": [
-   "0d1d1a3c87ba1ab2f72eeeec9e2e4d902a258a9bd562dd4bb90fc05ccb7b6477",
-   555101
+  "bundled/sorcery-client-2.1.3+1.21.6-1.21.8.jar": [
+   "a7d113d3c6656a5ca759ce2cb2979abdb959d780e0352a1474c6df2c09f19b70",
+   555198
   ],
-  "bundled/sorcery-client-2.1.2+1.21.9-1.21.10.jar": [
-   "f5c225661f16878e5a5fe3bbd8864377096e1c2212ccdfcec4e1f56a066c4bfa",
-   556097
+  "bundled/sorcery-client-2.1.3+1.21.9-1.21.10.jar": [
+   "0e2ac71013e7bb24051830acf633cc7f53783670c4344fbe1a17c243059e4a9f",
+   556192
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -43,7 +44,7 @@
    35417
   ],
   "package.json": [
-   "f9ffdfbad20d924fe85ec6259657329fa3df39495b40461a7cf862ac49d1c2c5",
+   "97a8f909161388dfe86b87c63758aeabfe22df0c4201aade6a3623e21afb961f",
    414
   ],
   "preload.js": [
@@ -119,8 +120,8 @@
    4782
   ],
   "ui/app.js": [
-   "85a75d1482232b8ea34f88a6cf72f7337ebdddeff035fdd9c10ebf5c1d26c190",
-   23684
+   "ab4be6c9c98ceea67ab0807693df8bf2bc8b88d9516d59a9cf27e6a9295e5373",
+   23701
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
