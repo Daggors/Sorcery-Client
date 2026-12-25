@@ -1,0 +1,36 @@
+name: Something is broken
+description: The game crashes, a mod doesn't work, or something looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you did, what you saw, and what should have happened. A screenshot helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Sorcery version
+      description: It's in the bottom right corner of the title screen, and in the launcher under Settings, Updates.
+      placeholder: 2.1.1
+    validations:
+      required: true
+  - type: dropdown
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      options: ["1.21.11", "1.21.10", "1.21.9", "1.21.8", "1.21.7", "1.21.6", "Another one", "It's about the launcher"]
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mods you added yourself
+      description: Leave this empty if you didn't add any.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: In the launcher, press the three dots on the instance and then "Open last log". Drop the file here. Take out anything you don't want others to see, because everyone can read this.

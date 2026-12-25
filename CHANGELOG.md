@@ -1,0 +1,13 @@
+# What's new
+
+Sorcery updates itself, so you always have the newest version.
+
+## 2.1.1
+- Banners for your instances, and GIFs as their pictures. Open an instance and go to Setup
+- A new Sorcery logo
+
+## 2.0.0
+- Change accounts in the game: click your name on the title screen
+- Change your skin in the game, under Cosmetics
+- The Sorcery logo in the player list shows up for everyone on Sorcery, near or far
+- Sorcery updates itself from now on

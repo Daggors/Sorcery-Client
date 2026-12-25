@@ -1,0 +1,11 @@
+name: I have an idea
+description: A new mod, a cape, a change, anything
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Say what it should do and when you'd use it.
+    validations:
+      required: true
