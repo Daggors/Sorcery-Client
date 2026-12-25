@@ -1,0 +1,20 @@
+'use strict';
+// Windows keeps a copy of every icon it has shown, by the place it came from, and goes on using that copy after an app got a new icon. A place it has never seen has no
+// old copy. So the icon gets a file of its own, named after what's in it, and the shortcuts to Sorcery point there. No other shortcut is ever changed.
+const fsp = require('fs').promises, path = require('path'), crypto = require('crypto');
+/** Where shortcuts to Sorcery can be: the ones from the setup, and what's pinned to the taskbar and to Start. */
+async function find(appData, desktop) {
+  const pins = path.join(appData, 'Microsoft', 'Internet Explorer', 'Quick Launch', 'User Pinned'), out = [path.join(appData, 'Microsoft', 'Windows', 'Start Menu', 'Programs', 'Sorcery.lnk'), path.join(desktop, 'Sorcery.lnk')], list = d => fsp.readdir(d).catch(() => []);
+  const dirs = [path.join(pins, 'TaskBar'), path.join(pins, 'StartMenu'), ...(await list(path.join(pins, 'ImplicitAppShortcuts'))).map(d => path.join(pins, 'ImplicitAppShortcuts', d))]; for (const d of dirs) for (const f of (await list(d)).slice(0, 300)) if (/\.lnk$/i.test(f)) out.push(path.join(d, f));
+  const there = []; for (const f of out) if (await fsp.access(f).then(() => true, () => false)) there.push(f); return there;
+}
+const same = (a, b) => path.win32.normalize(String(a)).toLowerCase() === path.win32.normalize(String(b)).toLowerCase();
+/** shell: Electron's. exe: the program that runs. ico: the icon it should have. data: where Sorcery keeps its files. Tells how many shortcuts were changed. */
+async function refresh({ shell, exe, ico, data, appData, desktop }) {
+  const b = await fsp.readFile(ico), name = `icon-${crypto.createHash('sha256').update(b).digest('hex').slice(0, 10)}.ico`, to = path.join(data, name), now = await fsp.readFile(to).catch(() => null);
+  if (!now || !now.equals(b)) { await fsp.mkdir(data, { recursive: true }); await fsp.writeFile(to + '.tmp', b); await fsp.rename(to + '.tmp', to); }
+  let changed = 0, failed = 0; for (const f of await find(appData, desktop)) { let l; try { l = shell.readShortcutLink(f); } catch { continue; } if (!l || !same(l.target, exe) || same(l.icon || '', to)) continue; try { if (shell.writeShortcutLink(f, 'update', { target: l.target, icon: to, iconIndex: 0 })) changed++; else failed++; } catch { failed++; } }
+  // icons of older versions, once nothing shows them anymore
+  if (!failed) for (const f of await fsp.readdir(data)) if (/^icon-[0-9a-f]{10}\.ico$/.test(f) && f !== name) await fsp.rm(path.join(data, f), { force: true }).catch(() => {}); return changed;
+}
+module.exports = { find, refresh };

@@ -1,10 +1,10 @@
 {
- "version": "2.1.3",
+ "version": "2.1.4",
  "shell": 1,
  "notes": [
+  "The new logo on your taskbar and desktop too",
   "Thicker capes",
-  "A new cape for everyone: Crescent, under Cosmetics",
-  "Skins look like the normal Minecraft player again"
+  "A new cape for everyone: Crescent, under Cosmetics"
  ],
  "files": {
   "assets/icon.ico": [
@@ -23,16 +23,16 @@
    "e2f10984b74751c5e2202a91b5f602bb2a3acd2a26ecfec6c506f6bff617164c",
    7217186
   ],
-  "bundled/sorcery-client-2.1.3+1.21.11.jar": [
-   "e04ac39ff4f2486f1be883c86a5d72691d3156eef8889ec5677b601cc77eadd2",
+  "bundled/sorcery-client-2.1.4+1.21.11.jar": [
+   "3792788783ae40493bf32ba20bb46f8638d1a759548edbef0821244a840786fe",
    556666
   ],
-  "bundled/sorcery-client-2.1.3+1.21.6-1.21.8.jar": [
-   "a7d113d3c6656a5ca759ce2cb2979abdb959d780e0352a1474c6df2c09f19b70",
+  "bundled/sorcery-client-2.1.4+1.21.6-1.21.8.jar": [
+   "ae7850757874baa736eb4e415974273c26f8f62b569e588b2ced3ff274c6ce9b",
    555198
   ],
-  "bundled/sorcery-client-2.1.3+1.21.9-1.21.10.jar": [
-   "0e2ac71013e7bb24051830acf633cc7f53783670c4344fbe1a17c243059e4a9f",
+  "bundled/sorcery-client-2.1.4+1.21.9-1.21.10.jar": [
+   "3930df00570e1f009db6237dd22cd3b7f8e0eac1027d684390d38c907a2760a7",
    556192
   ],
   "launcher.json": [
@@ -40,12 +40,12 @@
    173
   ],
   "main.js": [
-   "b0933e6b9b413fa95868115823327980d915ef5b3dcfbc7525a67486a4785348",
-   35417
+   "cb11e35ad2484fd82bf4693b313de585d6229134836a6d3b7bfa921a51110546",
+   35815
   ],
   "package.json": [
-   "97a8f909161388dfe86b87c63758aeabfe22df0c4201aade6a3623e21afb961f",
-   414
+   "26536535473224d816af6ec685733d3e9f37775650411954f8ee5b0223af10bb",
+   440
   ],
   "preload.js": [
    "42fb98a150436b861899f170e2fdfbd1f01c2b78575643596e0da9bbedecfcd4",
@@ -107,6 +107,10 @@
    "d6fa3a352597c5398cfa56436ed3e3438f0a2d2d91b99258c1d22fe039639e11",
    9225
   ],
+  "src/shortcuts.js": [
+   "31b88e944267b7d3f8aeae61707f381a6ba5099679413a3927773d7124c4ef05",
+   2631
+  ],
   "src/sites.js": [
    "3f01f0bc107065d59aa8b5b92c0f4a93c23567db79af6b9b2691d950cb83b36c",
    9393
@@ -120,8 +124,8 @@
    4782
   ],
   "ui/app.js": [
-   "ab4be6c9c98ceea67ab0807693df8bf2bc8b88d9516d59a9cf27e6a9295e5373",
-   23701
+   "b32532e005206d859633a62b61c00ead17535112f30133885b51f4086f655a95",
+   23696
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
