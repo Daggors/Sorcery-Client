@@ -2,6 +2,10 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.5.1
+- The people on the roofs move much more naturally, and one of them takes a shot now and then
+- They're further away, blend in with the city and come by less often
+
 ## 2.5.0
 - Three new faces on the roofs outside the train, and one has moved out
 
