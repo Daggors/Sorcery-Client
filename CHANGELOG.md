@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.1.4
+- The new logo shows on your taskbar, desktop and Start menu too. Windows kept showing the old one
+
 ## 2.1.3
 - Capes are thicker, and their picture folds around the edges
 
