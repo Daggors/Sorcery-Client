@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.2.2
+- A simpler pause menu: just the words and your player. Feedback, bugs and player reporting are one click further, under “Minecraft's pause menu”
+
 ## 2.2.1
 - A cooler pause menu. Your player is much bigger, steps up when it opens and looks at your mouse. Point at it to see your cape
 
