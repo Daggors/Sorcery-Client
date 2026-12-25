@@ -1,9 +1,10 @@
 {
- "version": "2.6.1",
+ "version": "2.7.0",
  "shell": 1,
  "notes": [
-  "Fixed: parts of the shirt and hair flickered over the faces on the train",
-  "Everybody on the train sits differently: you lean back with an arm over the bench and your legs apart"
+  "Rename an instance: open its menu, or click its name",
+  "The logo next to names is red with a Sorcery cape on, and purple to blue for the owners",
+  "Three new people on the roofs outside the train, and a city with real depth"
  ],
  "files": {
   "assets/icon.ico": [
@@ -22,17 +23,17 @@
    "c73aff30f230a7b6610b3eaa6462fae120b64e8c9f5a15ef4677218f47427e95",
    7387991
   ],
-  "bundled/sorcery-client-2.6.1+1.21.11.jar": [
-   "c037a67616564a8915431ff96b69baeb18f10280843c9afa04895356dd5aeb55",
-   1220630
+  "bundled/sorcery-client-2.7.0+1.21.11.jar": [
+   "0133390bf13390651a10fae1c4c9c2f623b399bab4093b289b5be79734da7cfd",
+   2487403
   ],
-  "bundled/sorcery-client-2.6.1+1.21.6-1.21.8.jar": [
-   "5b9d25343feff67ce03e9c17bbe56c147cb2bc1a3b5fbe06fb355bbc80207bd0",
-   1216598
+  "bundled/sorcery-client-2.7.0+1.21.6-1.21.8.jar": [
+   "5b2bf1c12d1a0d1f8e39a8e068342ee01771cad2158f93b4fa7cc154759d0528",
+   2483369
   ],
-  "bundled/sorcery-client-2.6.1+1.21.9-1.21.10.jar": [
-   "2d41706ef9ad38fb733144c47878edbc4a4c5f6c25195170682538bd81d5f62e",
-   1219570
+  "bundled/sorcery-client-2.7.0+1.21.9-1.21.10.jar": [
+   "3c7ec29bb1d7d3fd72c6c792472fdf83a8d9e02894d8193efcee9d1066b55252",
+   2486342
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -43,7 +44,7 @@
    38199
   ],
   "package.json": [
-   "e2e8042e1d7551c3f18e7729d8d7ff4bfc63f3a3fa2d6a424fdd8657eed9dff4",
+   "05f3ccce158340bab4c6ff57eb41e3e208e7b9b995c4e41fef728b3f91e1c9a8",
    440
   ],
   "preload.js": [
@@ -127,8 +128,8 @@
    4782
   ],
   "ui/app.js": [
-   "46cd92439f4a398b552cab3c74ac13a8413112a46b161861f3f99c859254a3bb",
-   24258
+   "968abd6645e3ec6ba6e83c3fe3da526023456d2999a808e5f913047ec4d69eb2",
+   24126
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
@@ -159,8 +160,8 @@
    17748
   ],
   "ui/pages.js": [
-   "0cbe7f4ef2c5524ff3b257bfe13e18bb98ac9d8782d37b829fdbcb23646db7c0",
-   46295
+   "3d9934c9482dbff7173ceefa3015261db3675238fd25b66d88fa4b61a2540a02",
+   47744
   ],
   "ui/ride_carriage.webp": [
    "e0d827d4bcea75ea70ec6e5f5c34f9782f7423ccbbdaa875191b51e669c007cb",
@@ -199,8 +200,8 @@
    233482
   ],
   "ui/style.css": [
-   "0f33d4b9ffe84d395aec4b6c98f43893156b0d33b0eb9132256e6d2e5c6467ce",
-   28836
+   "3f56ee4b9fbfe1131f52565e1bf74569441f8d88a6e3198e9528fea4612e1098",
+   29176
   ]
  }
 }
