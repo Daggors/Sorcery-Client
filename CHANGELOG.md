@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.5.0
+- Three new faces on the roofs outside the train, and one has moved out
+
 ## 2.4.0
 - Easter eggs in the city outside the train. Keep an eye on the roofs, and try pointing at who you find up there
 
