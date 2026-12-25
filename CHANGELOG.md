@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.4.0
+- Easter eggs in the city outside the train. Keep an eye on the roofs, and try pointing at who you find up there
+
 ## 2.3.0
 - New buttons in every Minecraft menu: Options, worlds, servers, controls and the rest. Rounded dark glass that lights up in your theme's color, with sliders that fill up
 - A new font for the pause menu and for everything on those buttons, titles, text boxes and tips. It follows the Font setting. Long lists such as statistics and servers keep Minecraft's letters
