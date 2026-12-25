@@ -1,0 +1,201 @@
+{
+ "version": "2.0.0",
+ "shell": 1,
+ "notes": [
+  "Change accounts in the game: click your name on the title screen",
+  "Change your skin in the game, under Cosmetics",
+  "A new cape for everyone: Insomnia",
+  "The logo in Tab shows up for everyone on Sorcery, near or far",
+  "From now on Sorcery updates itself"
+ ],
+ "files": {
+  "assets/icon.ico": [
+   "e83a6bb9b856fd68f04378afe3a9e8cdd97f831bac8883f2db13d6cc3f188193",
+   11343
+  ],
+  "assets/icon.png": [
+   "deca771d7c10ff761b850c6628424398e985c28fc5a8a7a7bd2d4ac7a84f0dd8",
+   10039
+  ],
+  "bundled/sorcery-art-2d187c08bd.jar": [
+   "c78698f07df1b5e37faf43559b5e5f357b14bf683abdede696337a36da4a08e0",
+   8491803
+  ],
+  "bundled/sorcery-capes-39040df83b.jar": [
+   "d4fc77a1f5e33ece32d9f98ab1fef6a189abc6cdb5610658cf7b2f521724fc3b",
+   4148468
+  ],
+  "bundled/sorcery-client-2.0.0+1.21.11.jar": [
+   "b30c8580507ad840f5dd276d81f2e7d4cb9968e4acc6fa3600f12ade6b249511",
+   555169
+  ],
+  "bundled/sorcery-client-2.0.0+1.21.6-1.21.8.jar": [
+   "7fc47e45b9067bb633876f05943c50c35cad3ec62a4fdf5aa94e70dd236609bd",
+   553697
+  ],
+  "bundled/sorcery-client-2.0.0+1.21.9-1.21.10.jar": [
+   "1876297b20e024ee2252aba7b2b4b9c650554d59e63f7f34507da2beccb4c622",
+   554693
+  ],
+  "launcher.json": [
+   "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
+   173
+  ],
+  "main.js": [
+   "729dad6cf82e08e949e94428719647eb317864b61fc7c158892bb4705fb414f8",
+   33924
+  ],
+  "package.json": [
+   "ff11168d2c8040d5694a00694c13e995a42b80859eb6cd0e2ff2dd224669bdc9",
+   414
+  ],
+  "preload.js": [
+   "52058c60fefa5416a7c4fd724aa8f5ffdc3291052f621280abbcbfcc25a27348",
+   1017
+  ],
+  "src/accounts.js": [
+   "645648df9e20eeb35ffcc7d52376e982be76878ac0a2bcf6eff1886cdf1c8b22",
+   2078
+  ],
+  "src/auth.js": [
+   "14a11b5d5a85bef2610a60ff2a94cf976ef2dd99a84372d72a64477622d1a095",
+   6033
+  ],
+  "src/boost.js": [
+   "ffff21be1d7bc80adb86e5c0cddba46a732d63d7ac41fa46149b2527df90fcfe",
+   3909
+  ],
+  "src/bridge.js": [
+   "6be123ccc608d89e34e2d198d4a8d3000106143201b7e7461fdfcddcbe95cfa4",
+   4987
+  ],
+  "src/content.js": [
+   "68bb0d3dfe5d794bdc34141d67a4f30bf5e493e763d6fdc9481e118320485af0",
+   17349
+  ],
+  "src/doctor.js": [
+   "da13a453ba717f01d31224081100dd88dececf3323ea939a4e6e3838602f1917",
+   7086
+  ],
+  "src/engine.js": [
+   "1486a7d4a4f1ca1c30338f16816fe4bc7b0afb91e7aeb7dd95dd44b8d171b011",
+   14918
+  ],
+  "src/game.js": [
+   "a0e1d3d6435d562634e43a377f0654169ac3a2471433e77d1608bdd2fbd4cdd3",
+   12323
+  ],
+  "src/instances.js": [
+   "15a8f8ceeff18b3f3468b04a46041f09ff3fb464c94226f555555dd927992c98",
+   8066
+  ],
+  "src/mods.js": [
+   "26198b19b159012f24435b83fb8bf37b0c4ca52774c6c44871afe3e6db54655b",
+   9142
+  ],
+  "src/nbt.js": [
+   "66c8c5a3a4f1be3df4925271529eb5ff4c85c6bea4edcc6eb7a36bc6129fbdf8",
+   1400
+  ],
+  "src/net.js": [
+   "b53789b68e2120283d10ce72deae59bda1646e3365313d7201350c196d36221b",
+   4902
+  ],
+  "src/others.js": [
+   "a3522cf48c82b73b7cf3dfa8ff6f09bd915feefce787b8e72675d4adc50f02b2",
+   16352
+  ],
+  "src/packs.js": [
+   "d6fa3a352597c5398cfa56436ed3e3438f0a2d2d91b99258c1d22fe039639e11",
+   9225
+  ],
+  "src/sites.js": [
+   "3f01f0bc107065d59aa8b5b92c0f4a93c23567db79af6b9b2691d950cb83b36c",
+   9393
+  ],
+  "src/update.js": [
+   "472510858d948c4038e8b619663d071efc5f6f965b8c421aa7845496c9a268c5",
+   7045
+  ],
+  "src/zip.js": [
+   "b3181499f964c7a6441e90df30cab57f3f39aed4a270493bc64f85c2205403ec",
+   4782
+  ],
+  "ui/app.js": [
+   "c939e1181c6d7fe084238e56a458d99f739f17a158f3b44917f2154c21949d2b",
+   22553
+  ],
+  "ui/barlow500.woff2": [
+   "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
+   22012
+  ],
+  "ui/barlow700.woff2": [
+   "88a0b5eae46df9288daabc0e54b704d10fb2564b726143ff65419b8423919b1f",
+   22756
+  ],
+  "ui/chakra700.woff2": [
+   "e2ab48f0978714e17c40529795389cf46eebffc00c07abbb2f1133e06da2a890",
+   9932
+  ],
+  "ui/emblem.svg": [
+   "49dd8e20259f658233032993476c44b4b739b9b2fb41e0e262cd940327a5993c",
+   9346
+  ],
+  "ui/icons.js": [
+   "309b39d93d937de9589670b77d5071a3cfadd29b5b45338306e5008f4f661fc8",
+   6873
+  ],
+  "ui/index.html": [
+   "ebaad1096ccd5f00610f24d6565efd6398c3b0a86a3bf9d59eea3ccfdba36914",
+   3067
+  ],
+  "ui/logo.png": [
+   "7d06d983dcbde8df0dcf17438382c2c52d451689fac28da348ad4c036d7c2dc6",
+   38520
+  ],
+  "ui/pages.js": [
+   "d44873a257c398133a3d61e1a9e5bcd7a72facd31f4e0812b2c62e9ac3c4c323",
+   43671
+  ],
+  "ui/ride_carriage.webp": [
+   "e0d827d4bcea75ea70ec6e5f5c34f9782f7423ccbbdaa875191b51e669c007cb",
+   119146
+  ],
+  "ui/ride_city_far.webp": [
+   "edb06a13a93f206bf517ac2480610bf6d7ce0f922c4417a90dcf77d9ba978510",
+   57286
+  ],
+  "ui/ride_city_near.webp": [
+   "5724e92f80836028c3eeeb1630ed63af78e97ada0f4f851866e88ed7a2eee385",
+   74332
+  ],
+  "ui/ride_clouds.webp": [
+   "64877134af04ad7856563fed9f0bfda3af1a2db504fe26c62f35394d625cb3a2",
+   2950
+  ],
+  "ui/ride_pole.webp": [
+   "e6739ce80a27bcd2c6af5e7da215209fae75f3da6c9b702424d3f2ec7110fc6a",
+   8728
+  ],
+  "ui/ride_sky.webp": [
+   "3d75112463aa62e52ca62d29a02520f550fca51231468aff030486392ed14165",
+   1096
+  ],
+  "ui/ride_sun.webp": [
+   "afda5f429038818efea16f028b140533c290658bc0b66acdb3011a87b74b5fc5",
+   6242
+  ],
+  "ui/ride_wall.webp": [
+   "0cf34a49760f02aa7fedb170888b812de7a4cb4bc95c73fde7a4fc55c5a5f3f9",
+   6030
+  ],
+  "ui/ride_water.webp": [
+   "908b2abce6d91d0c5e30797f0af012f8e6d7b8bd11cb0f9ff50803bcc28a38b2",
+   233482
+  ],
+  "ui/style.css": [
+   "8109884dfcd2656e3be274448dc8520bca772a85d0f547c00a4729a683459250",
+   27139
+  ]
+ }
+}

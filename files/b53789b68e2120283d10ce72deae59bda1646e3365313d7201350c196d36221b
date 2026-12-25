@@ -1,0 +1,29 @@
+'use strict';
+// Downloads with retries, checksum checks and a parallel queue. Files land under a temporary name and are only renamed once verified.
+const fs = require('fs'), fsp = fs.promises, path = require('path'), crypto = require('crypto');
+const { Readable } = require('stream'), { pipeline } = require('stream/promises');
+const UA = `SorceryLauncher/${require('../package.json').version} (Minecraft client launcher)`;
+/** Every web address the launcher talks to. Tests point these at a local server. */
+const HOSTS = { manifest: 'https://piston-meta.mojang.com/mc/game/version_manifest_v2.json', java: 'https://launchermeta.mojang.com/v1/products/java-runtime/2ec0cc96c44e5a76b9c8b7c39df7210883d12871/all.json', assets: 'https://resources.download.minecraft.net/', fabric: 'https://meta.fabricmc.net/v2/versions/loader/', modrinth: 'https://api.modrinth.com/v2/project/' };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+class NetError extends Error { constructor(m, status) { super(m); this.status = status; } }
+async function get(url, opt = {}) {
+  let last; const tries = opt.tries || 4; for (let i = 0; i < tries; i++) { if (opt.signal?.aborted) throw new Error('Canceled'); try { const r = await fetch(url, { ...opt, headers: { 'User-Agent': UA, ...(opt.headers || {}) }, signal: opt.signal ? AbortSignal.any([opt.signal, AbortSignal.timeout(opt.timeout || 60000)]) : AbortSignal.timeout(opt.timeout || 60000) }); if (r.ok) return r; last = new NetError(`${new URL(url).host} answered ${r.status}`, r.status); if (r.status < 500 && r.status !== 429) throw last; } catch (e) { if (opt.signal?.aborted) throw new Error('Canceled'); if (e.status && e.status < 500 && e.status !== 429) throw e; last = e; } if (i < tries - 1) await sleep(400 * 2 ** i); }
+  throw last instanceof NetError ? last : new NetError(`Can't reach ${new URL(url).host}. Check your internet connection.`);
+}
+const json = async (url, opt) => (await get(url, opt)).json();
+function hashFile(f, algo = 'sha1') { return new Promise((ok, no) => { const h = crypto.createHash(algo); fs.createReadStream(f).on('error', no).on('data', d => h.update(d)).on('end', () => ok(h.digest('hex'))); }); }
+/** True when the file is already there and right. A known size is checked first because it's much cheaper than hashing. */
+async function good(f, d, deep) { try { const s = await fsp.stat(f); if (d.size && s.size !== d.size) return false; if (!s.size && d.size !== 0) return false; if (deep || !d.size) { if (d.sha256) return await hashFile(f, 'sha256') === d.sha256; if (d.sha512) return await hashFile(f, 'sha512') === d.sha512; if (d.sha1) return await hashFile(f) === d.sha1; } return true; } catch { return false; } }
+async function download(d, onBytes, signal) {
+  await fsp.mkdir(path.dirname(d.dest), { recursive: true }); const tmp = `${d.dest}.${process.pid}.part`; let err;
+  for (let i = 0; i < 3; i++) { let got = 0; try { const r = await get(d.url, { signal, timeout: 600000, headers: d.headers }), h = crypto.createHash(d.sha512 ? 'sha512' : d.sha256 ? 'sha256' : 'sha1'), body = Readable.fromWeb(r.body); body.on('data', c => { h.update(c); got += c.length; onBytes?.(c.length); }); await pipeline(body, fs.createWriteStream(tmp)); const want = d.sha512 || d.sha256 || d.sha1, have = h.digest('hex'); if (want && have !== want) throw new Error(`${path.basename(d.dest)} arrived damaged`); await fsp.rename(tmp, d.dest); if (d.executable && process.platform !== 'win32') await fsp.chmod(d.dest, 0o755); return; } catch (e) { onBytes?.(-got); await fsp.rm(tmp, { force: true }); if (signal?.aborted) throw new Error('Canceled'); if (e.status && e.status < 500) throw e; err = e; } }
+  throw err;
+}
+/** Downloads whatever is missing. onProgress(fraction 0..1). */
+async function fetchAll(list, onProgress, signal, { parallel = 12, deep = false } = {}) {
+  const seen = new Map(); for (const d of list) if (!seen.has(d.dest)) seen.set(d.dest, d); const all = [...seen.values()], need = []; let k = 0; await Promise.all(Array.from({ length: 16 }, async () => { while (k < all.length) { const d = all[k++]; if (!await good(d.dest, d, deep)) need.push(d); } }));
+  const total = need.reduce((a, d) => a + (d.size || 50000), 0) || 1; let done = 0, i = 0; onProgress?.(need.length ? 0 : 1); const stop = new AbortController(), sig = signal ? AbortSignal.any([signal, stop.signal]) : stop.signal; let first;
+  await Promise.all(Array.from({ length: Math.min(parallel, need.length) }, async () => { while (i < need.length && !first) { const d = need[i++]; try { await download(d, n => { done += n; onProgress?.(Math.max(0, Math.min(1, done / total))); }, sig); } catch (e) { if (!first) { first = e; stop.abort(); } } } })); if (first) throw signal?.aborted ? new Error('Canceled') : first; onProgress?.(1); return need.length;
+}
+module.exports = { HOSTS, get, json, fetchAll, download, good, hashFile, NetError };

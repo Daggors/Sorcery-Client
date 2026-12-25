@@ -1,0 +1,9 @@
+'use strict';
+// Reads Minecraft's own data format: worlds (level.dat) and the server list (servers.dat).
+const zlib = require('zlib');
+function parse(b) {
+  if (b[0] === 0x1f && b[1] === 0x8b) b = zlib.gunzipSync(b, { maxOutputLength: 64 * 1048576 }); let p = 0; const str = () => { const n = b.readUInt16BE(p), s = b.toString('utf8', p + 2, p + 2 + n); p += 2 + n; return s; };
+  const read = (t, deep) => { if (deep > 64) throw new Error('Damaged data file'); switch (t) { case 1: return b.readInt8(p++); case 2: p += 2; return b.readInt16BE(p - 2); case 3: p += 4; return b.readInt32BE(p - 4); case 4: p += 8; return Number(b.readBigInt64BE(p - 8)); case 5: p += 4; return b.readFloatBE(p - 4); case 6: p += 8; return b.readDoubleBE(p - 8); case 7: { const n = b.readInt32BE(p); p += 4 + n; return null; } case 8: return str(); case 9: { const k = b[p], n = b.readInt32BE(p + 1); p += 5; const l = []; for (let i = 0; i < n; i++) l.push(read(k, deep + 1)); return l; } case 10: { const o = {}; for (;;) { const k = b[p++]; if (!k) return o; const n = str(); o[n] = read(k, deep + 1); } } case 11: { const n = b.readInt32BE(p); p += 4 + n * 4; return null; } case 12: { const n = b.readInt32BE(p); p += 4 + n * 8; return null; } default: throw new Error('Damaged data file'); } };
+  if (b[p++] !== 10) throw new Error('Damaged data file'); str(); return read(10, 0);
+}
+module.exports = { parse };

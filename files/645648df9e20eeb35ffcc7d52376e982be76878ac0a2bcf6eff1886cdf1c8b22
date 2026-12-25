@@ -1,0 +1,15 @@
+'use strict';
+// Every account the launcher can play with. "sorcery:<player id>" signed in with Sorcery's own app ID, "engine:<player id>" through Prism in the background.
+const fs = require('fs'), fsp = fs.promises, path = require('path'); const net = require('./net'); const KEY = /^(sorcery|engine):[0-9a-f]{32}$/;
+const HOST = { profile: 'https://sessionserver.mojang.com/session/minecraft/profile/', skin: 'https://textures.minecraft.net/texture/' };
+/** Names and IDs only; the sign-ins stay in the main process. */ const list = (own, other = []) => [...own.map(a => ['sorcery', a]), ...other.filter(a => !own.some(x => x.uuid === a.uuid)).map(a => ['engine', a])].map(([v, a]) => ({ key: v + ':' + a.uuid, name: a.name, uuid: a.uuid }));
+/** The chosen account, or the first one when that's gone. */
+const pick = (l, key) => l.find(a => a.key === key) || l[0] || null;
+/** Adds a sign-in, or renews it when the player is already there. */
+const put = (own, a) => [a, ...own.filter(x => x.uuid !== a.uuid)];
+/** The player's skin as a PNG data address, kept for a day. Null when there is none or no internet. */
+async function skin(uuid, dir) {
+  if (!/^[0-9a-f]{32}$/.test(uuid)) return null; const f = path.join(dir, uuid + '.png'), url = b => 'data:image/png;base64,' + b.toString('base64'); const st = await fsp.stat(f).catch(() => null); if (st && Date.now() - st.mtimeMs < 86400000) return url(await fsp.readFile(f));
+  try { const j = await net.json(HOST.profile + uuid, { tries: 2, timeout: 8000 }), t = JSON.parse(Buffer.from(j.properties.find(x => x.name === 'textures').value, 'base64')), id = String(t.textures.SKIN.url).match(/\/texture\/([0-9a-f]+)$/)?.[1]; if (!id) return null; const b = Buffer.from(await (await net.get(HOST.skin + id, { tries: 2, timeout: 8000 })).arrayBuffer()); if (b.length > 200000 || b.readUInt32BE(0) !== 0x89504e47) return null; await fsp.mkdir(dir, { recursive: true }); await fsp.writeFile(f, b); return url(b); } catch { return st ? url(await fsp.readFile(f)) : null; }
+}
+module.exports = { list, pick, put, skin, KEY, HOST };

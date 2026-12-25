@@ -1,0 +1,82 @@
+'use strict';
+// Signing in needs an app ID that Mojang has approved. Until Sorcery has its own, an unmodified copy of Prism (free, open source,
+// github.com/PrismLauncher) does the sign-in and starts the game in the background. Sorcery never sees a password. The sign-ins that Prism
+// keeps stay in its folders on this computer: Sorcery puts them side by side, so the game can change accounts, and sends them nowhere.
+const fs = require('fs'), fsp = fs.promises, path = require('path'), os = require('os'), { spawn } = require('child_process'); const net = require('./net'), zip = require('./zip'), boost = require('./boost');
+const HOST = { release: 'https://api.github.com/repos/PrismLauncher/PrismLauncher/releases/latest', files: 'https://github.com/PrismLauncher/PrismLauncher/', meta: 'https://meta.prismlauncher.org/v1/' }, DEV = { exe: '' };
+const app = root => path.join(root, 'app'), shared = root => path.join(root, 'shared'), users = root => path.join(root, 'users'), exe = root => DEV.exe || path.join(app(root), 'prismlauncher.exe');
+const installed = root => fs.existsSync(exe(root)), possible = () => !!DEV.exe || process.platform === 'win32';
+/** Downloaded game files are shared; each account keeps its own folder, so every new sign-in gets its own page. */ const SHARED = ['assets', 'libraries', 'java', 'meta', 'cache', 'instances', 'icons'];
+
+/** Gets the newest official release and checks it against the checksum GitHub publishes for it. */
+async function install(root, step, signal, arch = process.arch) {
+  if (installed(root)) return; step('Getting the sign-in', 0); const rel = await net.json(HOST.release, { tries: 3, timeout: 20000, signal }), want = new RegExp(`^PrismLauncher-Windows-MinGW-${arch === 'arm64' ? 'arm64' : 'w64'}-Portable-[\\d.]+\\.zip$`), a = rel.assets?.find(x => want.test(x.name)), sha256 = String(a?.digest || '').match(/^sha256:([0-9a-f]{64})$/)?.[1]; if (!a || !sha256 || !String(a.browser_download_url).startsWith(HOST.files)) throw new Error("Couldn't find the sign-in download. Try again later.");
+  const file = path.join(root, 'app.zip'), tmp = path.join(root, 'app.new'); await fsp.mkdir(root, { recursive: true }); await fsp.rm(tmp, { recursive: true, force: true }); let got = 0; await net.download({ url: a.browser_download_url, sha256, dest: file }, n => { got += n; step('Getting the sign-in', Math.min(.95, got / (a.size || 45e6))); }, signal);
+  step('Unpacking', .96); await zip.using(file, z => zip.unpack(z, '', tmp)); let from = tmp; if (!fs.existsSync(path.join(from, 'prismlauncher.exe'))) { const d = (await fsp.readdir(tmp)).find(x => fs.existsSync(path.join(tmp, x, 'prismlauncher.exe'))); if (!d) throw new Error('The download is damaged'); from = path.join(tmp, d); } await fsp.rm(app(root), { recursive: true, force: true }); await fsp.rename(from, app(root)); await fsp.rm(tmp, { recursive: true, force: true }); await fsp.rm(file, { force: true }); step('Ready', 1);
+}
+// ---- accounts ----------------------------------------------------------------------------------------------------------------------
+const NAME = /^\w{1,25}$/, UUID = /^[0-9a-f]{32}$/, tidy = u => String(u || '').replace(/-/g, '').toLowerCase();
+/** The name and player ID in one folder. Nothing else in that file is looked at. */
+function known(dir) { try { const l = JSON.parse(fs.readFileSync(path.join(dir, 'accounts.json'), 'utf8')).accounts; return l.filter(a => a?.type === 'MSA' && NAME.test(a.profile?.name) && UUID.test(tidy(a.profile?.id))).map(a => ({ name: a.profile.name, uuid: tidy(a.profile.id) })); } catch { return []; } }
+const dirs = root => { try { return fs.readdirSync(users(root)).filter(d => /^u\d+$/.test(d)).map(d => path.join(users(root), d)); } catch { return []; } };
+const accounts = root => dirs(root).flatMap(d => known(d).slice(0, 1).map(a => ({ ...a, dir: d })));
+/** Points a folder link somewhere, and repairs one that points to the wrong place. A real folder with things in it is left alone. */
+async function link(to, at) { await fsp.mkdir(to, { recursive: true }); const st = await fsp.lstat(at).catch(() => null); if (st) { if (st.isSymbolicLink()) { if (path.resolve(await fsp.realpath(at).catch(() => '')) === path.resolve(await fsp.realpath(to))) return; await fsp.unlink(at).catch(() => fsp.rmdir(at)); } else { try { await fsp.rmdir(at); } catch { return; } } } await fsp.symlink(to, at, 'junction').catch(e => { if (e.code !== 'EEXIST') throw e; }); }
+/** Sets keys in a Qt settings file and leaves every other line alone. */
+function ini(text, set) { const l = text.split(/\r?\n/); let at = l.indexOf('[General]'); if (at < 0) { l.unshift('[General]'); at = 0; } let end = l.findIndex((x, i) => i > at && /^\[/.test(x)); if (end < 0) end = l.length; const left = { ...set }; for (let i = at + 1; i < end; i++) { const k = l[i].split('=')[0]; if (k in left) { l[i] = `${k}=${left[k]}`; delete left[k]; } } l.splice(at + 1, 0, ...Object.entries(left).map(([k, v]) => `${k}=${v}`)); return l.join('\n').replace(/\n*$/, '\n'); }
+const quote = v => '"' + String(v).replace(/[\r\n]/g, ' ').replace(/\\/g, '\\\\').replace(/"/g, '\\"') + '"', edit = async (f, set) => fsp.writeFile(f, ini(await fsp.readFile(f, 'utf8').catch(() => ''), set));
+const CONFIG = { ConfigVersion: '1.3', IgnoreJavaWizard: 'true', Language: 'en_US', ApplicationTheme: 'dark', IconTheme: 'flat_white', AutomaticJavaDownload: 'true', AutomaticJavaSwitch: 'true', UserAskedAboutAutomaticJavaDownload: 'true', ShowConsole: 'false', AutoCloseConsole: 'true', ShowConsoleOnError: 'false', CloseAfterLaunch: 'false', QuitAfterGameStop: 'false' };
+/** Gives a folder everything Prism expects in it. */
+async function furnish(root, d, at) {
+  await fsp.mkdir(d, { recursive: true }); for (const s of SHARED) await link(at[s] || path.join(shared(root), s), path.join(d, s));
+  const cache = path.join(d, 'metacache'); if (!fs.existsSync(cache)) for (const o of dirs(root)) if (o !== d && fs.existsSync(path.join(o, 'metacache'))) { await fsp.copyFile(path.join(o, 'metacache'), cache); break; }
+  await edit(path.join(d, 'prismlauncher.cfg'), CONFIG); return { data: d, exe: exe(root) };
+}
+/** The folder of one account, or an empty one that will ask for a new sign-in. at: where Sorcery keeps its instances and sounds. */
+async function seat(root, uuid, at = {}) {
+  const all = accounts(root); let d = uuid && all.find(a => a.uuid === uuid)?.dir; if (!d) d = dirs(root).find(x => !all.some(a => a.dir === x)); if (!d) { let i = 1; while (fs.existsSync(path.join(users(root), 'u' + i))) i++; d = path.join(users(root), 'u' + i); } return furnish(root, d, at);
+}
+// ---- all accounts in one folder, so Prism keeps every one of them signed in while you play and the game can change between them
+const every = root => path.join(users(root), 'all'), entries = d => { try { const j = JSON.parse(fs.readFileSync(path.join(d, 'accounts.json'), 'utf8')); return j.formatVersion === 3 && Array.isArray(j.accounts) ? j.accounts.filter(a => a?.type === 'MSA' && NAME.test(a.profile?.name) && UUID.test(tidy(a.profile?.id))) : []; } catch { return []; } }, idOf = a => tidy(a.profile.id), age = a => Math.max(Number(a.ygg?.iat) || 0, Number(a.msa?.iat) || 0);
+const store = async (d, l) => { const f = path.join(d, 'accounts.json'), t = f + '.sorcery'; await fsp.writeFile(t, JSON.stringify({ accounts: l, formatVersion: 3 }, null, 4)); await fsp.rename(t, f); };
+const alive = root => { try { const n = Number(fs.readFileSync(path.join(every(root), 'running.txt'), 'utf8')); if (!(n > 0)) return false; process.kill(n, 0); return true; } catch (e) { return e.code === 'EPERM'; } };
+/** Like seat, but with all accounts. Falls back to the account's own folder when there's only one, or when anything is odd. */
+async function table(root, uuid, at = {}) {
+  try {
+    const all = every(root), was = entries(all), l = []; for (const d of dirs(root)) { const mine = entries(d)[0]; if (!mine || l.some(x => idOf(x) === idOf(mine))) continue; const other = was.find(x => idOf(x) === idOf(mine)), newer = other && age(other) > age(mine); if (newer) await store(d, [{ ...other, active: true }]); l.push(newer ? other : mine); }
+    if (l.length < 2 || !l.some(a => idOf(a) === uuid)) return await seat(root, uuid, at); if (alive(root)) { if (!was.some(a => idOf(a) === uuid)) return await seat(root, uuid, at); return { data: all, exe: exe(root) }; }
+    const p = await furnish(root, all, at); await store(all, l.map(({ active, ...a }) => idOf(a) === uuid ? { ...a, active: true } : a)); return { ...p, all: true };
+  } catch { return seat(root, uuid, at); }
+}
+/** The account you changed to in the game, once. */
+async function chosen(root) { const f = path.join(users(root), 'last.txt'); let u; try { u = tidy((await fsp.readFile(f, 'utf8')).trim()); } catch { return null; } await fsp.rm(f, { force: true }).catch(() => {}); return accounts(root).some(a => a.uuid === u) ? u : null; }
+/** Forgets one account. The links to shared files go first, so nothing shared is ever deleted. */
+async function remove(root, uuid) { const both = entries(every(root)); if (both.some(a => idOf(a) === uuid)) await store(every(root), both.filter(a => idOf(a) !== uuid)); const a = accounts(root).find(x => x.uuid === uuid); if (!a) return; for (const s of SHARED) { const l = path.join(a.dir, s), st = await fsp.lstat(l).catch(() => null); if (st?.isSymbolicLink()) await fsp.unlink(l).catch(() => fsp.rmdir(l)); } await fsp.rm(a.dir, { recursive: true, force: true }); }
+// ---- the game ----------------------------------------------------------------------------------------------------------------------
+/** What the game has to know about the launcher: where its folder is, and how to open it to add an account. */ const told = o => Object.entries(o).filter(([, v]) => v).map(([k, v]) => `-Dsorcery.${k}=${String(v).replace(/\\/g, '/')}`);
+/** Java options in the form Prism splits them: every one in quotes. Memory has its own setting there, so it can't be among them. */
+function args(major, memory, own, mods, tell = {}) { const user = (own || '').match(/"[^"]*"|[^\s"]+(?:"[^"]*"[^\s"]*)*/g)?.map(s => s.replace(/"/g, '')) || []; return [...boost.flags(major, memory, os.cpus().length, user), ...user, ...(mods ? [`-Dfabric.addMods=@${mods.replace(/\\/g, '/')}`] : []), ...told(tell)].filter(a => !/^-Xm[sx]|^-XX:(PermSize|InitialHeapSize)|^-XX-MaxHeapSize|^-version:/.test(a)).map(quote).join(' '); }
+/** What Prism calls each mod loader. */ const UID = { fabric: 'net.fabricmc.fabric-loader', quilt: 'org.quiltmc.quilt-loader', neoforge: 'net.neoforged', forge: 'net.minecraftforge' };
+/** The version of a mod loader to use when a pack doesn't say: the recommended one for this Minecraft, or else the newest. */
+async function newest(kind, mc) { const l = (await net.json(`${HOST.meta}${UID[kind]}/index.json`, { tries: 2, timeout: 20000 })).versions || [], f = l.filter(v => !v.requires?.length || v.requires.every(r => r.uid !== 'net.minecraft' || r.equals === mc)); const v = f.find(x => x.recommended) || f[0]; if (!v) throw new Error(`There is no ${{ quilt: 'Quilt', neoforge: 'NeoForge', forge: 'Forge' }[kind] || kind} for Minecraft ${mc}`); return v.version; }
+/** Describes one Sorcery instance the way Prism reads it. The worlds, mods and settings stay in the folder they are in. */
+async function prepare(p, { id, name, dir, game, mc, kind = 'fabric', loader, major, memory, width, height, fullscreen, jvmArgs, mods, icon, alone, tell }) {
+  await fsp.mkdir(dir, { recursive: true }); if (path.resolve(game) !== path.join(path.resolve(dir), 'minecraft')) await link(game, path.join(dir, 'minecraft')); else await fsp.mkdir(game, { recursive: true });
+  await fsp.writeFile(path.join(dir, 'mmc-pack.json'), JSON.stringify({ components: [{ uid: 'net.minecraft', version: mc, important: true }, ...(loader ? [{ uid: UID[kind], version: loader }] : [])], formatVersion: 1 }, null, 4));
+  await edit(path.join(dir, 'instance.cfg'), { ConfigVersion: '1.3', InstanceType: 'OneSix', name: quote(name), iconKey: 'sorcery', OverrideMemory: 'true', MinMemAlloc: boost.start(memory), MaxMemAlloc: memory, PermGen: 128, OverrideWindow: 'true', LaunchMaximized: String(!!fullscreen), MinecraftWinWidth: width, MinecraftWinHeight: height, OverrideConsole: 'true', ShowConsole: 'false', AutoCloseConsole: 'true', ShowConsoleOnError: String(!!alone), OverrideJavaArgs: 'true', JvmArgs: quote(args(major, memory, jvmArgs, mods, tell)) });
+  if (icon) await fsp.copyFile(icon, path.join(p.data, 'icons', 'sorcery.png')).catch(() => {}); return id;
+}
+const run = (p, a, launch) => launch(p.exe, ['--dir', p.data, ...a], { detached: true, stdio: 'ignore', cwd: path.dirname(p.exe) });
+/** Opens the Microsoft sign-in, waits until the account is there, and closes it again. Resolves to the account, or null when the player closed it. */
+function signIn(p, signal, launch = spawn) {
+  return new Promise((ok, no) => { const c = run(p, [], launch); let over = false, seen = 0; const end = (f, v) => { if (over) return; over = true; clearInterval(look); signal?.removeEventListener('abort', stop); f(v); }, stop = () => { try { c.kill(); } catch {} end(ok, null); };
+    // a moment after the account shows up, so its file is certainly written
+    const look = setInterval(() => { const a = known(p.data)[0]; if (!a) return void (seen = 0); if (++seen < 4) return; try { c.kill(); } catch {} end(ok, a); }, 400); if (signal?.aborted) return stop(); signal?.addEventListener('abort', stop); c.on('error', e => end(no, e)); c.on('exit', () => setTimeout(() => end(ok, known(p.data)[0] || null), 300)); });
+}
+/** Starts the game and follows it: ready() once Minecraft writes its log, exit({ started }) when it's over. */
+function start(p, { id, name, game, world, server }, on, launch = spawn) {
+  const log = path.join(game, 'logs', 'latest.log'), t0 = Date.now(); let started = false, over = false; const c = run(p, ['--launch', id, '--profile', name, ...(world ? ['--world', world] : server ? ['--server', server] : [])], launch);
+  const look = setInterval(() => { fs.stat(log, (e, s) => { if (!e && !started && !over && s.mtimeMs >= t0 - 1000) { started = true; on.ready(); } }); }, 400); const end = err => { if (over) return; over = true; clearInterval(look); on.exit({ started, err }); }; c.on('error', end); c.on('exit', () => end()); if (p.all && c.pid) fs.writeFile(path.join(p.data, 'running.txt'), String(c.pid), () => {}); return c;
+}
+/** Every Java this copy has downloaded, for the graphics card setting. */ function javas(root) { try { return fs.readdirSync(path.join(shared(root), 'java')).map(d => path.join(shared(root), 'java', d, 'bin', 'javaw.exe')).filter(fs.existsSync); } catch { return []; } }
+module.exports = { HOST, DEV, newest, installed, possible, install, accounts, seat, table, chosen, told, remove, prepare, signIn, start, args, ini, exe, shared, javas };

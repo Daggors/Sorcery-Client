@@ -1,0 +1,29 @@
+'use strict';
+// Brings worlds and settings over: from the folder older Sorcery versions played in, and from the normal Minecraft folder. Only ever copies, never overwrites.
+const fs = require('fs'), fsp = fs.promises, path = require('path'), os = require('os'); const { MC } = require('./game'); const modsFor = g => path.join(g, 'mods', MC);
+const home = os.homedir(), env = process.env; const exists = p => { try { return !!p && fs.existsSync(p); } catch { return false; } };
+function official() { const dir = process.platform === 'win32' ? path.join(env.APPDATA || '', '.minecraft') : process.platform === 'darwin' ? path.join(home, 'Library/Application Support/minecraft') : path.join(home, '.minecraft'); return exists(path.join(dir, 'versions')) ? { dir } : null; }
+/** Where Sorcery 1.2 and 1.3 kept the game: their own hidden folder, or a "Sorcery" instance in Prism. */
+function former(data) {
+  const p = process.platform === 'win32' ? path.join(env.APPDATA || '', 'PrismLauncher') : process.platform === 'darwin' ? path.join(home, 'Library/Application Support/PrismLauncher') : path.join(env.XDG_DATA_HOME || path.join(home, '.local/share'), 'PrismLauncher'); let inst = path.join(p, 'instances'); try { const c = fs.readFileSync(path.join(p, 'prismlauncher.cfg'), 'utf8').match(/^InstanceDir=(.+)$/m); if (c) inst = path.resolve(p, c[1].trim()); } catch {}
+  return [path.join(data, 'engine', 'shared', 'instances', 'Sorcery', 'minecraft'), path.join(inst, 'Sorcery', 'minecraft')].filter(exists);
+}
+/** Copies to a temporary name first, so a half-copied world never looks finished. */
+async function one(from, to) { if (exists(to)) return 0; const tmp = to + '.copying'; await fsp.rm(tmp, { recursive: true, force: true }); await fsp.mkdir(path.dirname(to), { recursive: true }); await fsp.cp(from, tmp, { recursive: true }); await fsp.rename(tmp, to); return 1; }
+const INSIDE = new Set(['saves', 'resourcepacks', 'shaderpacks', 'screenshots', 'config', 'schematics']), SKIP = /^(mods|logs|crash-reports|debug|natives|server-resource-packs|downloads|\.fabric|\.mixin\.out|launcher-log\.txt|sorcery-managed\.json|usercache\.json|usernamecache\.json|.*\.copying)$/;
+/** Everything worth keeping from one game folder: worlds, packs, settings, and the mods the player added. */
+async function carry(from, to, step) {
+  let n = 0; for (const e of await fsp.readdir(from)) { if (SKIP.test(e)) continue; const a = path.join(from, e); if (INSIDE.has(e) && (await fsp.stat(a)).isDirectory()) for (const x of await fsp.readdir(a)) { step?.(e === 'saves' ? `Bringing over your world “${x}”` : 'Bringing your settings over'); n += await one(path.join(a, x), path.join(to, e, x)); } else n += await one(a, path.join(to, e)); }
+  return n + await sort(from, modsFor(to), true);
+}
+/** Moves or copies the player's own jars from a plain mods folder into the one for their Minecraft version. */
+async function sort(from, to, keep) { let m = {}, n = 0; try { m = JSON.parse(await fsp.readFile(path.join(from, 'sorcery-managed.json'), 'utf8')); } catch {} const ours = new Set(Object.values(m)); let l = []; try { l = await fsp.readdir(path.join(from, 'mods')); } catch {} for (const f of l) if (/\.jar(\.disabled)?$/.test(f)) { const a = path.join(from, 'mods', f); if (!ours.has(f) && !/^sorcery-client-/.test(f)) n += await one(a, path.join(to, f)); if (!keep) await fsp.rm(a, { force: true }); } if (!keep) await fsp.rm(path.join(from, 'sorcery-managed.json'), { force: true }); return n; }
+/** Runs once: afterwards a small note in the game folder says it's done. */
+async function settle(data, game, step) {
+  const note = path.join(game, 'sorcery-moved.json'); await fsp.mkdir(game, { recursive: true }); if (exists(note)) return 0; let n = await sort(game, modsFor(game), false); for (const f of former(data)) if (path.resolve(f) !== path.resolve(game)) n += await carry(f, game, step); await fsp.writeFile(note, JSON.stringify({ from: former(data) }, null, 2)); return n;
+}
+/** Once Sorcery has its own sign-in, the old helper program and its sign-ins can go. The old worlds stay where they are. */
+async function tidy(data) { const e = path.join(data, 'engine'); if (!exists(path.join(e, 'app')) && !exists(path.join(e, 'users'))) return; for (const d of ['users', 'app', 'app.new', 'app.zip', ...['assets', 'libraries', 'java', 'meta', 'cache', 'icons'].map(x => 'shared/' + x)]) await fsp.rm(path.join(e, d), { recursive: true, force: true }).catch(() => {}); }
+/** Copies settings and the server list from an existing Minecraft folder. Never overwrites. */
+async function importFrom(dir, game) { let n = 0; await fsp.mkdir(game, { recursive: true }); for (const f of ['options.txt', 'servers.dat', 'resourcepacks', 'shaderpacks']) if (exists(path.join(dir, f)) && !exists(path.join(game, f))) { await fsp.cp(path.join(dir, f), path.join(game, f), { recursive: true, force: false }); n++; } return n; }
+module.exports = { official, former, importFrom, carry, settle, tidy };

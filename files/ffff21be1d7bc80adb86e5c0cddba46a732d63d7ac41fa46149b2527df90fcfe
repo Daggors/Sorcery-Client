@@ -1,0 +1,23 @@
+'use strict';
+// Settings that make the game itself run better: how much memory, how Java cleans it up, and which graphics card Windows gives it.
+const os = require('os'), fs = require('fs'), path = require('path'), { execFile } = require('child_process');
+/** A good amount of memory for this computer. More isn't better: Java then cleans up less often, but for longer. */
+function memory(totalMb, mods = 0) { const m = totalMb < 5000 ? 2048 : totalMb < 7500 ? 2560 : totalMb < 11000 ? 3584 : totalMb < 15000 ? 4096 : 4608, more = mods > 150 ? 3072 : mods > 80 ? 2048 : mods > 30 ? 1024 : 0; return Math.floor(Math.min(m + more, totalMb * .5) / 256) * 256; }
+/** What Java starts with. Half right away saves it from growing step by step while the world loads, which stutters. */ const start = mb => Math.max(512, Math.min(2048, Math.floor(mb / 512) * 256));
+/** Java options. Unknown ones are ignored rather than stopping the game, because every Minecraft version brings its own Java. */
+function flags(java, mb, cores, own = [], totalMb = os.totalmem() / 1048576) {
+  const o = ['-XX:+IgnoreUnrecognizedVMOptions', '-XX:+UnlockExperimentalVMOptions', `-Xms${start(mb)}M`, '-XX:+PerfDisableSharedMem', '-XX:+ExplicitGCInvokesConcurrent', '-XX:ReservedCodeCacheSize=384M']; if (java >= 25) o.push('-XX:+UseCompactObjectHeaders'); if (own.some(a => /^-XX:\+Use\w+GC$/.test(a))) return o;
+  // big computers: a collector that never pauses. Everyone else: G1, tuned so its pauses fit inside a frame or two
+  if (java >= 21 && cores >= 12 && mb >= 8192 && totalMb >= mb * 2.5) return [...o, '-XX:+UseZGC', ...(java < 24 ? ['-XX:+ZGenerational'] : [])];
+  return [...o, '-XX:+UseG1GC', '-XX:+ParallelRefProcEnabled', '-XX:MaxGCPauseMillis=40', `-XX:G1HeapRegionSize=${mb >= 6144 ? 16 : 8}M`, '-XX:G1NewSizePercent=20', '-XX:G1ReservePercent=20', '-XX:G1HeapWastePercent=12', '-XX:SurvivorRatio=16'];
+}
+const KEY = 'HKCU\\Software\\Microsoft\\DirectX\\UserGpuPreferences';
+/** Laptops with two graphics cards often give games the slow one. This is the same switch as Windows' own Graphics settings page. */
+const card = (exe, fast) => process.platform !== 'win32' ? Promise.resolve(false) : new Promise(ok => execFile('reg', fast ? ['add', KEY, '/v', exe, '/t', 'REG_SZ', '/d', 'GpuPreference=2;', '/f'] : ['delete', KEY, '/v', exe, '/f'], { windowsHide: true, timeout: 5000 }, e => ok(!e)));
+/** A little ahead of programs in the background, never ahead of Windows itself. */ function first(pid) { if (process.platform === 'win32') try { os.setPriority(pid, os.constants.priority.PRIORITY_ABOVE_NORMAL); } catch {} }
+/** The same for a game that another program started: found by the folder its Java is in. */
+function firstIn(dir) { if (process.platform !== 'win32') return; const d = dir.replace(/'/g, "''"); execFile('powershell', ['-NoProfile', '-NonInteractive', '-Command', `Get-Process javaw,java -ErrorAction SilentlyContinue | Where-Object { $_.Path -and $_.Path.StartsWith('${d}', 'OrdinalIgnoreCase') } | ForEach-Object { $_.PriorityClass = 'AboveNormal' }`], { windowsHide: true, timeout: 15000 }, () => {}); }
+/** Video settings for an instance that has none yet. Minecraft fills in the rest, and settings that already exist are never touched. */
+const VIDEO = { renderDistance: 10, simulationDistance: 6, entityDistanceScaling: 0.75, maxFps: 260, enableVsync: false, entityShadows: false, renderClouds: '"false"', particles: 1, biomeBlendRadius: 1, graphicsMode: 0, cutoutLeaves: false, improvedTransparency: false, vignette: false, weatherRadius: 5 };
+async function video(game) { try { await fs.promises.mkdir(game, { recursive: true }); await fs.promises.writeFile(path.join(game, 'options.txt'), Object.entries(VIDEO).map(([k, v]) => `${k}:${v}\n`).join(''), { flag: 'wx' }); return true; } catch { return false; } }
+module.exports = { memory, start, flags, card, first, firstIn, video, VIDEO };
