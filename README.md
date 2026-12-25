@@ -16,7 +16,6 @@ You need a Microsoft account that owns Minecraft: Java Edition. To just look aro
 - Move and resize everything on your screen, in plain Minecraft text or in boxes
 - Change accounts from the title screen, without restarting
 - Change your skin: drop in a file or copy one by player name
-- Moving capes that show on your elytra too
 - The Sorcery logo next to the names of others who play on it
 - 15 themes
 
@@ -24,11 +23,9 @@ Press Right Shift to open the menu.
 
 ![The mods menu](pictures/mods.jpg)
 
-![The cape Insomnia, standing and with an elytra](pictures/cape.jpg)
-
 ## In the launcher
 
-- Instances, each with its own version, mods, worlds and settings
+- Instances, each with its own version, mods, worlds and settings, and a picture and banner that can be GIFs
 - Mods, modpacks, resource packs and shaders from Modrinth and CurseForge
 - Bring your packs over from Lunar, CurseForge, Prism and the Modrinth App
 - Speed mods like Sodium and Lithium, set up and kept up to date for you
