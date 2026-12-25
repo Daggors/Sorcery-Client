@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.1.3
+- Capes are thicker, and their picture folds around the edges
+
 ## 2.1.2
 - A new cape for everyone: Crescent. You find it in the menu under Cosmetics
 - Skins look like the normal Minecraft player again
