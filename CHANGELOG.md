@@ -2,6 +2,12 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.3.0
+- New buttons in every Minecraft menu: Options, worlds, servers, controls and the rest. Rounded dark glass that lights up in your theme's color, with sliders that fill up
+- A new font for the pause menu and for everything on those buttons, titles, text boxes and tips. It follows the Font setting. Long lists such as statistics and servers keep Minecraft's letters
+- Your hotbar and modules stay hidden in every screen you open from the pause menu
+- Don't like it? In the game, under Settings, turn off “Restyle Minecraft's menus”
+
 ## 2.2.3
 - Your player no longer flashes pink and black when a menu opens. The game was also doing a lot of extra work while that happened
 - Nothing but the world is behind the pause menu now: your hotbar, chat and modules are hidden until you go back
