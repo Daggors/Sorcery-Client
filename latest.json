@@ -1,10 +1,9 @@
 {
- "version": "2.6.0",
+ "version": "2.6.1",
  "shell": 1,
  "notes": [
-  "A new cape for everyone: Noxcode's Requiem. It's in the game under Cosmetics",
-  "Click your name on the title screen to play on another account, without closing Minecraft",
-  "The basketball player in the city really dribbles and shoots now"
+  "Fixed: parts of the shirt and hair flickered over the faces on the train",
+  "Everybody on the train sits differently: you lean back with an arm over the bench and your legs apart"
  ],
  "files": {
   "assets/icon.ico": [
@@ -23,17 +22,17 @@
    "c73aff30f230a7b6610b3eaa6462fae120b64e8c9f5a15ef4677218f47427e95",
    7387991
   ],
-  "bundled/sorcery-client-2.6.0+1.21.11.jar": [
-   "b2469b05a691cb1899201436c3d01b40eeaedf3dce298aad5155b7a73ee25384",
-   1218390
+  "bundled/sorcery-client-2.6.1+1.21.11.jar": [
+   "c037a67616564a8915431ff96b69baeb18f10280843c9afa04895356dd5aeb55",
+   1220630
   ],
-  "bundled/sorcery-client-2.6.0+1.21.6-1.21.8.jar": [
-   "f872b063cc9679cb71727175fa61cb7bdf185f563adb7c5f1fa84906707a56f9",
-   1214355
+  "bundled/sorcery-client-2.6.1+1.21.6-1.21.8.jar": [
+   "5b9d25343feff67ce03e9c17bbe56c147cb2bc1a3b5fbe06fb355bbc80207bd0",
+   1216598
   ],
-  "bundled/sorcery-client-2.6.0+1.21.9-1.21.10.jar": [
-   "a3b5d1c6143a4cb5bc9ed54ba8b9c67f72f7d70ee7d53dd732f7426bd90a424f",
-   1217328
+  "bundled/sorcery-client-2.6.1+1.21.9-1.21.10.jar": [
+   "2d41706ef9ad38fb733144c47878edbc4a4c5f6c25195170682538bd81d5f62e",
+   1219570
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -44,7 +43,7 @@
    38199
   ],
   "package.json": [
-   "502b8daa52b90fc1d8db7330a2cb6f58d44322682af156f37d3f607fcccd1dc0",
+   "e2e8042e1d7551c3f18e7729d8d7ff4bfc63f3a3fa2d6a424fdd8657eed9dff4",
    440
   ],
   "preload.js": [
@@ -128,8 +127,8 @@
    4782
   ],
   "ui/app.js": [
-   "7c47c35750b9e06eacec152f8178f14175239d4d7762ec3e024243bdf49822a2",
-   24110
+   "46cd92439f4a398b552cab3c74ac13a8413112a46b161861f3f99c859254a3bb",
+   24258
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
