@@ -2,6 +2,12 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.8.0
+- Shield Fixes by Walksy is built in: when somebody holds up a shield, you always see it. Before, it was often missing on people who came into view already blocking. It's on by default, in the Mods menu under Gameplay
+- Shulker Box Tooltip by MisterPeModder is built in and takes the place of Shulker Preview: hold Shift over a shulker box to see what's inside, and Alt too for every slot. Style, color, position and whether you need Shift are in the Mods menu under Utility
+- Both come with Minecraft 1.21.11. Older versions get a simpler version of each
+- Already have one of these mods in your instance? Then yours is used, with the same switches
+
 ## 2.7.0
 - Rename an instance or modpack: in its menu, by clicking its name, or with F2
 - The Sorcery logo next to names comes in colors: red for everybody with a Sorcery cape on, purple to blue for the owners

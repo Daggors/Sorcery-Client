@@ -2,7 +2,7 @@
 
 <img src="pictures/sorcery.webp" alt="Sorcery Client: three players on a moving train" width="100%">
 
-**A Minecraft client with its own launcher. Clean menus, 78 mods you can switch on and off, and more FPS.**
+**A Minecraft client with its own launcher. Clean menus, 79 mods you can switch on and off, and more FPS.**
 
 <a href="https://github.com/Daggors/Sorcery-Client/releases/latest"><img src="pictures/download.png" alt="Download for Windows" height="58"></a>
 
@@ -158,12 +158,13 @@ Other Minecraft versions and Forge, NeoForge and Quilt packs run too, just witho
 </details>
 
 <details>
-<summary><b>Gameplay</b> (5)</summary>
+<summary><b>Gameplay</b> (6)</summary>
 
 | Mod | What it does |
 |---|---|
 | Hide Scoreboard | Hides the scoreboard on the right, or only its red numbers |
 | Own Nametag | See your own name above your head in third person |
+| Shield Fixes | Always shows other people's shields when they're up, with the right sounds. The real mod by Walksy, built in |
 | Slot Locks | Locks hotbar slots, so you can't drop your sword by accident |
 | Toggle Sprint | Sprint without holding the key, with an optional sneak toggle |
 | Waypoints | Mark places and find your way back, with a marker where you died |
@@ -182,7 +183,7 @@ Other Minecraft versions and Forge, NeoForge and Quilt packs run too, just witho
 | Nick Hider | Swaps your name for another one everywhere on your screen. Good for recording |
 | Ping Numbers | Shows real ping numbers in the player list instead of bars |
 | Scrollable Tooltips | Scroll through item descriptions that are longer than your screen |
-| Shulker Preview | See what's inside a shulker box when you point at it |
+| Shulker Box Tooltip | See what's inside a shulker box when you point at it. The real mod by MisterPeModder, built in |
 | Sorcery Icon | The Sorcery logo next to the names of people who play on Sorcery. Red with a cape on, purple and blue for the owners |
 | Sound Changer | Its own volume for hits, steps, explosions and more |
 | Tab List | Clean up the player list you see when you hold Tab |
@@ -286,6 +287,7 @@ Sorcery works on any server without a plugin. If you run a Paper server, [Sorcer
 - [Prism Launcher](https://github.com/PrismLauncher/PrismLauncher) signs you in and starts the game in the background. It's an unmodified copy, under the GPL-3.0
 - [Fabric](https://fabricmc.net) loads the mods
 - The speed mods are downloaded straight from their authors on [Modrinth](https://modrinth.com)
+- [Shield Fixes](https://modrinth.com/mod/complete-shield-fixes) by Walksy and [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip) by MisterPeModder come inside Sorcery on Minecraft 1.21.11, both under the MIT License
 - Fonts and icons are listed in [THIRD_PARTY.txt](THIRD_PARTY.txt)
 
 Made by noxcoded. All rights reserved. Not an official Minecraft product, and not connected with Mojang or Microsoft.
