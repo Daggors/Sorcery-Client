@@ -2,6 +2,11 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.8.1
+- Your legs no longer poke through your cape when you walk backwards or stop. The cape swings out of the way, with armor on too
+- When you swim or crawl, the cape stays down on your back. It used to stick straight up
+- With your inventory open, the small picture of you no longer pulls at the cape you're really wearing
+
 ## 2.8.0
 - Shield Fixes by Walksy is built in: when somebody holds up a shield, you always see it. Before, it was often missing on people who came into view already blocking. It's on by default, in the Mods menu under Gameplay
 - Shulker Box Tooltip by MisterPeModder is built in and takes the place of Shulker Preview: hold Shift over a shulker box to see what's inside, and Alt too for every slot. Style, color, position and whether you need Shift are in the Mods menu under Utility
