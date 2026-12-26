@@ -1,9 +1,8 @@
 {
- "version": "2.8.0",
+ "version": "2.8.1",
  "shell": 1,
  "notes": [
-  "Shield Fixes is built in: you always see when somebody is blocking",
-  "Shulker Box Tooltip is built in: hold Shift over a shulker box"
+  "Capes no longer glitch when you walk backwards or swim"
  ],
  "files": {
   "assets/icon.ico": [
@@ -22,17 +21,17 @@
    "c73aff30f230a7b6610b3eaa6462fae120b64e8c9f5a15ef4677218f47427e95",
    7387991
   ],
-  "bundled/sorcery-client-2.8.0+1.21.11.jar": [
-   "da9838db0423a21098f5219b53f3bf9d18678fafaa7c74aead7f9096199b4ff5",
-   2914861
+  "bundled/sorcery-client-2.8.1+1.21.11.jar": [
+   "437272ff826896b962c6001f2e19133ef2a09103cbc6478cc89e2fa10747fe5e",
+   2915744
   ],
-  "bundled/sorcery-client-2.8.0+1.21.6-1.21.8.jar": [
-   "f614bba5d659c6de9f9c6444d934eb0f391ed929b6f2426563e9cdc624b79018",
-   2499857
+  "bundled/sorcery-client-2.8.1+1.21.6-1.21.8.jar": [
+   "62a00bd68389e5ce7e2875a7d0bf3dc5a8d088622d43db64ce80909368de154c",
+   2500741
   ],
-  "bundled/sorcery-client-2.8.0+1.21.9-1.21.10.jar": [
-   "30bce389c0ac890aa739fb7903cf1d00e9cc26f0e0429bf126f8dc58d4a694d9",
-   2502828
+  "bundled/sorcery-client-2.8.1+1.21.9-1.21.10.jar": [
+   "54bc39e1d1a1d7f9bd6beb7a17737538f0d6e0bb37fc30a3a43edb5e5fff2361",
+   2503712
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -43,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "b8219af922da079ef6cbc64021835d6ba1044b6d2db3162f1b9c21015a6af903",
+   "ec05d389ce42e62a9acea184492b7f291cc9aa16aa96a2b66979bbaced6f30d0",
    440
   ],
   "preload.js": [
@@ -127,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "cb007e7763c262359fc6ecd9ffe57951e13bffd1f97047a48c24ce0d5f4466c3",
-   24121
+   "4e6d1e12012898dfdaa38b58a0a87f933ba21c6c9a630611eedd327213500ce4",
+   24179
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
