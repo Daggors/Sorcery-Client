@@ -2,7 +2,7 @@
 
 <img src="pictures/sorcery.webp" alt="Sorcery Client: three players on a moving train" width="100%">
 
-**A Minecraft client with its own launcher. Clean menus, 79 mods you can switch on and off, and more FPS.**
+**A Minecraft client with its own launcher. Clean menus, 80 mods you can switch on and off, and more FPS.**
 
 <a href="https://github.com/Daggors/Sorcery-Client/releases/latest"><img src="pictures/download.png" alt="Download for Windows" height="58"></a>
 
@@ -158,11 +158,12 @@ Other Minecraft versions and Forge, NeoForge and Quilt packs run too, just witho
 </details>
 
 <details>
-<summary><b>Gameplay</b> (6)</summary>
+<summary><b>Gameplay</b> (7)</summary>
 
 | Mod | What it does |
 |---|---|
 | Hide Scoreboard | Hides the scoreboard on the right, or only its red numbers |
+| Low Durability | Warns you when your gear is about to break |
 | Own Nametag | See your own name above your head in third person |
 | Shield Fixes | Always shows other people's shields when they're up, with the right sounds. The real mod by Walksy, built in |
 | Slot Locks | Locks hotbar slots, so you can't drop your sword by accident |

@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.9.0
+- New module: **Low Durability**. It warns you the moment a piece of your gear is about to break, with the item and how much is left on screen and a chime. Set how low it waits for, turn the sound off, and choose whether it watches your tools and shield or only your armor. Find it in the Mods menu under Gameplay
+
 ## 2.8.1
 - Your legs no longer poke through your cape when you walk backwards or stop. The cape swings out of the way, with armor on too
 - When you swim or crawl, the cape stays down on your back. It used to stick straight up
