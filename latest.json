@@ -1,8 +1,8 @@
 {
- "version": "2.8.1",
+ "version": "2.9.0",
  "shell": 1,
  "notes": [
-  "Capes no longer glitch when you walk backwards or swim"
+  "New module: Low Durability warns you before your gear breaks"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "c73aff30f230a7b6610b3eaa6462fae120b64e8c9f5a15ef4677218f47427e95",
    7387991
   ],
-  "bundled/sorcery-client-2.8.1+1.21.11.jar": [
-   "437272ff826896b962c6001f2e19133ef2a09103cbc6478cc89e2fa10747fe5e",
-   2915744
+  "bundled/sorcery-client-2.9.0+1.21.11.jar": [
+   "98b9acf607d92c3eac5406566d7825835e52b887abf81536545eeb72ea4de2bf",
+   2918911
   ],
-  "bundled/sorcery-client-2.8.1+1.21.6-1.21.8.jar": [
-   "62a00bd68389e5ce7e2875a7d0bf3dc5a8d088622d43db64ce80909368de154c",
-   2500741
+  "bundled/sorcery-client-2.9.0+1.21.6-1.21.8.jar": [
+   "07cb970a75548c7795b6d274f9467fe519079a14b2030fccaca7985ecf1a2f0a",
+   2503907
   ],
-  "bundled/sorcery-client-2.8.1+1.21.9-1.21.10.jar": [
-   "54bc39e1d1a1d7f9bd6beb7a17737538f0d6e0bb37fc30a3a43edb5e5fff2361",
-   2503712
+  "bundled/sorcery-client-2.9.0+1.21.9-1.21.10.jar": [
+   "73cb9bbd13d50eee02132b56fa94fce1e0bda6a745fc790c5b58307eabf9b8dd",
+   2506878
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "ec05d389ce42e62a9acea184492b7f291cc9aa16aa96a2b66979bbaced6f30d0",
+   "751f49e49417d4c56e42704eea84ed715c7fe09d8b1f8890cd81221d69ac481d",
    440
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "4e6d1e12012898dfdaa38b58a0a87f933ba21c6c9a630611eedd327213500ce4",
-   24179
+   "7bca66b5be3a63873a1706c0c7470a993d06f0bb77d229653c1a7fa623ba711b",
+   24243
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
