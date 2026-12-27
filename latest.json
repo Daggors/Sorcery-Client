@@ -1,8 +1,8 @@
 {
- "version": "2.9.0",
+ "version": "2.9.1",
  "shell": 1,
  "notes": [
-  "New module: Low Durability warns you before your gear breaks"
+  "Pause menu now works with Essential and other mods that add buttons"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "c73aff30f230a7b6610b3eaa6462fae120b64e8c9f5a15ef4677218f47427e95",
    7387991
   ],
-  "bundled/sorcery-client-2.9.0+1.21.11.jar": [
-   "98b9acf607d92c3eac5406566d7825835e52b887abf81536545eeb72ea4de2bf",
-   2918911
+  "bundled/sorcery-client-2.9.1+1.21.11.jar": [
+   "cc7992dbd08a332cb3daf9592fc2a39f3127fc251c6b5645d483aefeac41f456",
+   2919694
   ],
-  "bundled/sorcery-client-2.9.0+1.21.6-1.21.8.jar": [
-   "07cb970a75548c7795b6d274f9467fe519079a14b2030fccaca7985ecf1a2f0a",
-   2503907
+  "bundled/sorcery-client-2.9.1+1.21.6-1.21.8.jar": [
+   "a548752243faf286bf2814190d8edbadab0c6284d61a43796a2de3300990afe7",
+   2504691
   ],
-  "bundled/sorcery-client-2.9.0+1.21.9-1.21.10.jar": [
-   "73cb9bbd13d50eee02132b56fa94fce1e0bda6a745fc790c5b58307eabf9b8dd",
-   2506878
+  "bundled/sorcery-client-2.9.1+1.21.9-1.21.10.jar": [
+   "c8a8839d0e04f3f9e37b578ad949ac6433af93d7ba572279b7d43eeb35f3f301",
+   2507661
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "751f49e49417d4c56e42704eea84ed715c7fe09d8b1f8890cd81221d69ac481d",
+   "b9675aa7fdb7aa552a8a1ecf5f0a00cbd35ae51091baf0e2f8be28add557f4f3",
    440
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "7bca66b5be3a63873a1706c0c7470a993d06f0bb77d229653c1a7fa623ba711b",
-   24243
+   "b1ec1f505b4880e95a26096f8c965fbff1c11df99f7a150e64daa54d6c8ea4ff",
+   24325
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
