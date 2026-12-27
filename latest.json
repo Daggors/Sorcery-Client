@@ -1,8 +1,8 @@
 {
- "version": "2.9.1",
+ "version": "2.10.0",
  "shell": 1,
  "notes": [
-  "Pause menu now works with Essential and other mods that add buttons"
+  "AppleSkin is built in: see the food, saturation and health that food restores"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "c73aff30f230a7b6610b3eaa6462fae120b64e8c9f5a15ef4677218f47427e95",
    7387991
   ],
-  "bundled/sorcery-client-2.9.1+1.21.11.jar": [
-   "cc7992dbd08a332cb3daf9592fc2a39f3127fc251c6b5645d483aefeac41f456",
-   2919694
+  "bundled/sorcery-client-2.10.0+1.21.11.jar": [
+   "4d143a18f8c46c4a46c0ef84aec0aa5535f8f9fa6cecd35b2c0470e159e1af6e",
+   3103892
   ],
-  "bundled/sorcery-client-2.9.1+1.21.6-1.21.8.jar": [
-   "a548752243faf286bf2814190d8edbadab0c6284d61a43796a2de3300990afe7",
-   2504691
+  "bundled/sorcery-client-2.10.0+1.21.6-1.21.8.jar": [
+   "b1f9ed84bb566ea677e02f344f77ff310efc73f7f4fc8731562fb3a99dff1355",
+   2508585
   ],
-  "bundled/sorcery-client-2.9.1+1.21.9-1.21.10.jar": [
-   "c8a8839d0e04f3f9e37b578ad949ac6433af93d7ba572279b7d43eeb35f3f301",
-   2507661
+  "bundled/sorcery-client-2.10.0+1.21.9-1.21.10.jar": [
+   "b1d56ac66df963650384b952397dd700bff7778214b888c06dc08c435bd87134",
+   2511556
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,8 +42,8 @@
    38199
   ],
   "package.json": [
-   "b9675aa7fdb7aa552a8a1ecf5f0a00cbd35ae51091baf0e2f8be28add557f4f3",
-   440
+   "49f6a60deaf6cadc3c9039c44507bd2968fc861a22ae53371403be78bb76a5d8",
+   441
   ],
   "preload.js": [
    "3bd4ea90922c4b4360b744ddb5174136464b8afac0962f1ecf72fb8729cc1d2f",
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "b1ec1f505b4880e95a26096f8c965fbff1c11df99f7a150e64daa54d6c8ea4ff",
-   24325
+   "1b93200b899055d91991339aae1d0095584d1106d852ee60925ce133b718e6de",
+   24407
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
