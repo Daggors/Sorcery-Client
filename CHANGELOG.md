@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.11.0
+- New cape: **Third Eye**. A glowing purple eye that watches from your back, set in a slowly turning kaleidoscope of violet. It moves on your cape and on your elytra, everyone can wear it, and others on Sorcery see it. Pick it in the game under Cosmetics, or from the Cape module in the Mods menu
+
 ## 2.10.0
 - New: **AppleSkin** is built in, by squeek502. Point at or hold food and you'll see the hunger, saturation and health it would restore, on your bars and in its tooltip. It's in the Mods menu under Utility, where you can turn each part on or off
 - A note on zoom: Sorcery already has it. Hold **C** to zoom in and scroll to go closer, in the Mods menu under Visual. So Zoomify isn't built in, since it would only pull in the extra Kotlin and config libraries it needs for something you already have
