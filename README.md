@@ -2,7 +2,7 @@
 
 <img src="pictures/sorcery.webp" alt="Sorcery Client: three players on a moving train" width="100%">
 
-**A Minecraft client with its own launcher. Clean menus, 80 mods you can switch on and off, and more FPS.**
+**A Minecraft client with its own launcher. Clean menus, 81 mods you can switch on and off, and more FPS.**
 
 <a href="https://github.com/Daggors/Sorcery-Client/releases/latest"><img src="pictures/download.png" alt="Download for Windows" height="58"></a>
 
@@ -173,10 +173,11 @@ Other Minecraft versions and Forge, NeoForge and Quilt packs run too, just witho
 </details>
 
 <details>
-<summary><b>Utility</b> (11)</summary>
+<summary><b>Utility</b> (12)</summary>
 
 | Mod | What it does |
 |---|---|
+| AppleSkin | Shows the food, saturation and health that food restores. The real mod by squeek502, built in |
 | Auto Reconnect | Rejoins the server by itself after you lose connection |
 | Auto Text | Send a message or a command with one key |
 | Chat Tweaks | Timestamps, and chat history that survives switching servers |
@@ -289,6 +290,7 @@ Sorcery works on any server without a plugin. If you run a Paper server, [Sorcer
 - [Fabric](https://fabricmc.net) loads the mods
 - The speed mods are downloaded straight from their authors on [Modrinth](https://modrinth.com)
 - [Shield Fixes](https://modrinth.com/mod/complete-shield-fixes) by Walksy and [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip) by MisterPeModder come inside Sorcery on Minecraft 1.21.11, both under the MIT License
+- [AppleSkin](https://modrinth.com/mod/appleskin) by squeek502 comes inside Sorcery on Minecraft 1.21.11, under the Unlicense (public domain)
 - Fonts and icons are listed in [THIRD_PARTY.txt](THIRD_PARTY.txt)
 
 Made by noxcoded. All rights reserved. Not an official Minecraft product, and not connected with Mojang or Microsoft.

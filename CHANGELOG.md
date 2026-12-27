@@ -2,6 +2,10 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.10.0
+- New: **AppleSkin** is built in, by squeek502. Point at or hold food and you'll see the hunger, saturation and health it would restore, on your bars and in its tooltip. It's in the Mods menu under Utility, where you can turn each part on or off
+- A note on zoom: Sorcery already has it. Hold **C** to zoom in and scroll to go closer, in the Mods menu under Visual. So Zoomify isn't built in, since it would only pull in the extra Kotlin and config libraries it needs for something you already have
+
 ## 2.9.1
 - Fixed Sorcery's pause menu when you also run a mod that adds its own buttons to it, like Essential. Before, you could get a second "Mods", a stray `<essential_player>` line, and a row of half-cut buttons across the bottom. Now it leaves out those broken labels, shows each thing once, keeps the real buttons a mod adds, and tucks mod icons into a tidy corner instead of letting them run off the edge
 
