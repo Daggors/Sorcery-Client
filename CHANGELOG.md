@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.9.1
+- Fixed Sorcery's pause menu when you also run a mod that adds its own buttons to it, like Essential. Before, you could get a second "Mods", a stray `<essential_player>` line, and a row of half-cut buttons across the bottom. Now it leaves out those broken labels, shows each thing once, keeps the real buttons a mod adds, and tucks mod icons into a tidy corner instead of letting them run off the edge
+
 ## 2.9.0
 - New module: **Low Durability**. It warns you the moment a piece of your gear is about to break, with the item and how much is left on screen and a chime. Set how low it waits for, turn the sound off, and choose whether it watches your tools and shield or only your armor. Find it in the Mods menu under Gameplay
 
