@@ -1,8 +1,8 @@
 {
- "version": "2.10.0",
+ "version": "2.11.0",
  "shell": 1,
  "notes": [
-  "AppleSkin is built in: see the food, saturation and health that food restores"
+  "Third Eye cape"
  ],
  "files": {
   "assets/icon.ico": [
@@ -17,21 +17,21 @@
    "70bf8d9172a0b432b010b55e099b65f9957861a18aa5e292a8fb7723e1bcb839",
    8568665
   ],
-  "bundled/sorcery-capes-55804f782e.jar": [
-   "c73aff30f230a7b6610b3eaa6462fae120b64e8c9f5a15ef4677218f47427e95",
-   7387991
+  "bundled/sorcery-capes-7e4f84456f.jar": [
+   "b6d3907f39f96cfe8d2d8e1cd587ed2ee830410f59a52cceeb154afcd6a61e20",
+   8467554
   ],
-  "bundled/sorcery-client-2.10.0+1.21.11.jar": [
-   "4d143a18f8c46c4a46c0ef84aec0aa5535f8f9fa6cecd35b2c0470e159e1af6e",
-   3103892
+  "bundled/sorcery-client-2.11.0+1.21.11.jar": [
+   "ca1ca287161f78aa4390e0398ca4a427fca648dc1164dffb9ef893164ed23136",
+   3103925
   ],
-  "bundled/sorcery-client-2.10.0+1.21.6-1.21.8.jar": [
-   "b1f9ed84bb566ea677e02f344f77ff310efc73f7f4fc8731562fb3a99dff1355",
-   2508585
+  "bundled/sorcery-client-2.11.0+1.21.6-1.21.8.jar": [
+   "557b1f6e36f1145d0de328734c809b8b1f0eb64393a6130e446b159d65d9075d",
+   2508619
   ],
-  "bundled/sorcery-client-2.10.0+1.21.9-1.21.10.jar": [
-   "b1d56ac66df963650384b952397dd700bff7778214b888c06dc08c435bd87134",
-   2511556
+  "bundled/sorcery-client-2.11.0+1.21.9-1.21.10.jar": [
+   "1785c5c14e6ca31061e03146c1d388b45da37042f039c4f63d91c43bf3b19321",
+   2511589
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "49f6a60deaf6cadc3c9039c44507bd2968fc861a22ae53371403be78bb76a5d8",
+   "2ef74e07faef64781fa758cff37e9cf8ef51cfbf3b0f08c6dd1ac6ff56bdea12",
    441
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "1b93200b899055d91991339aae1d0095584d1106d852ee60925ce133b718e6de",
-   24407
+   "b35d7b22c489d6d78383b428c700ac064da384d8ca4fe7e4a96ad1663e2bd3db",
+   24225
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
