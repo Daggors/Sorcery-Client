@@ -1,8 +1,8 @@
 {
- "version": "2.11.0",
+ "version": "2.12.0",
  "shell": 1,
  "notes": [
-  "Third Eye cape"
+  "Zoom hides hand, refresh session"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "b6d3907f39f96cfe8d2d8e1cd587ed2ee830410f59a52cceeb154afcd6a61e20",
    8467554
   ],
-  "bundled/sorcery-client-2.11.0+1.21.11.jar": [
-   "ca1ca287161f78aa4390e0398ca4a427fca648dc1164dffb9ef893164ed23136",
-   3103925
+  "bundled/sorcery-client-2.12.0+1.21.11.jar": [
+   "f6dbcfa097606b1b27acb7ca8a8ea91d2beaec47550cd88a34ebcdc8d48aadc6",
+   3105173
   ],
-  "bundled/sorcery-client-2.11.0+1.21.6-1.21.8.jar": [
-   "557b1f6e36f1145d0de328734c809b8b1f0eb64393a6130e446b159d65d9075d",
-   2508619
+  "bundled/sorcery-client-2.12.0+1.21.6-1.21.8.jar": [
+   "6d60fca25abcc4470370239c7942a61fac77fe5920dfac6110800010404879ed",
+   2509867
   ],
-  "bundled/sorcery-client-2.11.0+1.21.9-1.21.10.jar": [
-   "1785c5c14e6ca31061e03146c1d388b45da37042f039c4f63d91c43bf3b19321",
-   2511589
+  "bundled/sorcery-client-2.12.0+1.21.9-1.21.10.jar": [
+   "a4eaab3f7db92cfc7a09990ba4f1603f345e74c1074d8294f0ffa1632237f45c",
+   2512837
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "2ef74e07faef64781fa758cff37e9cf8ef51cfbf3b0f08c6dd1ac6ff56bdea12",
+   "17fb586300ff88378bf0c2a9fbb726841028f2f50c597a2a956e6a1816e802d7",
    441
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "b35d7b22c489d6d78383b428c700ac064da384d8ca4fe7e4a96ad1663e2bd3db",
-   24225
+   "0be0d483ab4a44dcaddde369ed4c4a3d0725f44d10ae83eda6b4146231ae8447",
+   24386
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
