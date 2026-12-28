@@ -2,6 +2,10 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.12.0
+- **Zoom** now hides your hand and the item you hold while you're zoomed in, so nothing blocks the view. It comes back the moment you let go. Turn it off with **Hide your hand** under Zoom in the Mods menu
+- New: **Refresh session**, in Settings under General. If a server says "Invalid session", press it to sign in again on the same account without restarting the game. Use it from the menus, not inside a world
+
 ## 2.11.0
 - New cape: **Third Eye**. A glowing purple eye that watches from your back, set in a slowly turning kaleidoscope of violet. It moves on your cape and on your elytra, everyone can wear it, and others on Sorcery see it. Pick it in the game under Cosmetics, or from the Cape module in the Mods menu
 
