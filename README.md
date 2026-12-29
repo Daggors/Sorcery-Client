@@ -278,7 +278,7 @@ Sorcery has no ads and doesn't collect anything about you.
 
 ## For server owners
 
-Sorcery works on any server without a plugin. If you run a Paper server, [SorcerySync](server) makes sure that Sorcery players see each other's logo and capes there, and shows a new cape right away instead of after rejoining.
+Sorcery works on any server without a plugin. If you run a Paper server, [SorcerySync](server) makes sure that Sorcery players see each other's logo and capes there, and shows a new cape right away, however far apart you are.
 
 ## Found a bug or have an idea?
 

@@ -2,6 +2,10 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.24.0
+- **Change your cape while you play and people near you see the new one**, without rejoining. It goes out once you've stood still for a few seconds. They need this version too
+- **Capes that move a lot are smoother and sharper.** Every second picture used to be two others blended together, which blurred it. Illusions, Crescent, Cursed Energy, Blood Sorcery and Sorcery Fire now have 60 real pictures a second
+
 ## 2.23.0
 - New cape: **AngelSyth**. An angel with a leaf crown and petals drifting past, and a white wing on each side of your elytra. Pick it in the game under Cosmetics
 - The Snow Leopard cape is now called **Paws at you**. If you had it on, you still do
