@@ -1,8 +1,8 @@
 {
- "version": "2.16.2",
+ "version": "2.17.0",
  "shell": 1,
  "notes": [
-  "Scrolling news list"
+  "More reliable logo"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "cb13e58b63159cc54a6ab0b32f6a885852aba5622f17b325f7adc67cbb03ec0c",
    9219275
   ],
-  "bundled/sorcery-client-2.16.2+1.21.11.jar": [
-   "156ced512a925f364fc9659cb6253c8ea9fb60b506b47d051e1937a49c89f839",
-   3121232
+  "bundled/sorcery-client-2.17.0+1.21.11.jar": [
+   "9296071dba4e3404c1fd7ab10592802eeece7b4e86e47be85d4e0d84bcb06d7c",
+   3126502
   ],
-  "bundled/sorcery-client-2.16.2+1.21.6-1.21.8.jar": [
-   "fd52b03f28c2255995fda37c311209556fa78f6fc3ec9f7ae30bfa14cc57eef9",
-   2525926
+  "bundled/sorcery-client-2.17.0+1.21.6-1.21.8.jar": [
+   "a761f3a9d983ccc176eb9c90dfb1dac29be0c1107930ed80b3b5279a32a2efeb",
+   2531197
   ],
-  "bundled/sorcery-client-2.16.2+1.21.9-1.21.10.jar": [
-   "2c7d941b6ef00cf0bcac8e7d09ccd9eb9e9305efe296224442f001a8aaf8a447",
-   2528898
+  "bundled/sorcery-client-2.17.0+1.21.9-1.21.10.jar": [
+   "fe5687a0a794064d4307d890a4c346017373277ade54433504efcc8837e6e94a",
+   2534166
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "2202481a9c5bf18326ff75c5b393c137f35274c1a9572c5d02902a7396890e9d",
+   "4e525a2e6292eec9365b034edf559f77e9565d42ed55b04a1f233e045cd997de",
    441
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "9f91ef406b2de7d95e1eec3b81e2dce3945feed635b1c5648b374cb4fa940ad6",
-   24917
+   "527541415c0c32b32ab0edeee5b7b3495fb23916ede0bd5783db4728c11cd264",
+   24999
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
