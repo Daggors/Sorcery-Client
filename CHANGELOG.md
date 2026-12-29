@@ -2,6 +2,11 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.15.0
+- **Your other mods are in the Mods menu now.** The new **Other mods** tab shows every mod in your instance with its picture and version. Click one to open its settings, and close them to come back to the menu
+- It shows the settings of every mod that supports Mod Menu, whether you have Mod Menu or not, and Sodium's video settings too
+- The search box finds them as well
+
 ## 2.14.0
 - **Smooth numbers for every HUD module** with numbers: FPS, CPS, Ping, Speed, Memory, Coordinates, Reach, Combo, Saturation and more. Each one has a **Smooth numbers** switch and a **Smoothness** slider in its options, so you can make it glide slower, faster, or turn it off. Keystrokes has the same for its key fades and CPS
 - With smoothing off, FPS shows Minecraft's own count again
