@@ -1,8 +1,8 @@
 {
- "version": "2.22.0",
+ "version": "2.23.0",
  "shell": 1,
  "notes": [
-  "Snow Leopard cape"
+  "AngelSyth cape, centered logo"
  ],
  "files": {
   "assets/icon.ico": [
@@ -17,21 +17,21 @@
    "70bf8d9172a0b432b010b55e099b65f9957861a18aa5e292a8fb7723e1bcb839",
    8568665
   ],
-  "bundled/sorcery-capes-299f17641a.jar": [
-   "4103be90f38948f577e59f198369a126be65df5c3973812bd42e2cadbb037f90",
-   26784922
+  "bundled/sorcery-capes-8f50e108f7.jar": [
+   "f571c8f42c9f59101bac5516dece146ed8e2bd9887359b6f54490c876cc21686",
+   28736070
   ],
-  "bundled/sorcery-client-2.22.0+1.21.11.jar": [
-   "cb0c3a7f4918d0b5b51aa34eab319a55145f94c5dc08eec7d4d225eea5c48084",
-   3127543
+  "bundled/sorcery-client-2.23.0+1.21.11.jar": [
+   "1881371bd872dc6d9f3ea52acafde04f90149a04e93b13ddf36739e93121b32a",
+   3125735
   ],
-  "bundled/sorcery-client-2.22.0+1.21.6-1.21.8.jar": [
-   "4f61cbeca019a97a778435b678b6492ddc04614c925cb8336d212dd525cb3245",
-   2532236
+  "bundled/sorcery-client-2.23.0+1.21.6-1.21.8.jar": [
+   "53b2431ded98833da83aa0241f5bbab1619fcdbcadda436c173fac841dbebfc3",
+   2530427
   ],
-  "bundled/sorcery-client-2.22.0+1.21.9-1.21.10.jar": [
-   "6a7ab25c23043d1ac09df3466be6f45d43b80f07641b66d757fcf7062adbe200",
-   2535207
+  "bundled/sorcery-client-2.23.0+1.21.9-1.21.10.jar": [
+   "58f4f39addd74c91626f6333a646c5bebe567424a6983bb213d0bd0fa64ad387",
+   2533398
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "a323b18cde56cf06faa0a702b0ecee64b7b31be588fd4056df0cf9cc75cc9b60",
+   "e6ebc2e3b73190b2a2a92108738fa3a9bc1ec813a69df161a965c4781c0877a2",
    441
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "44011683af7b0ac0729ab23e3e985da6fbf43808a8896e0a87f6ad731dca23f2",
-   25501
+   "b460eb8bd5c93a3c67c8a8b2d6e4467e6fb943d0850d894503be72f9da41d94a",
+   25681
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
