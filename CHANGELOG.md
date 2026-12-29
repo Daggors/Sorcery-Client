@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.22.0
+- New cape: **Snow Leopard**. A snow leopard holding up its paw. It's a photo, so unlike the others it doesn't move. Pick it in the game under Cosmetics
+
 ## 2.21.0
 - New cape: **Sorcery Fire**. A golden S with a burning arrow going through it. It's the first cape with its own picture for the elytra: a flame arrow on each wing. Pick it in the game under Cosmetics
 
