@@ -2,6 +2,10 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.20.0
+- New cape: **Blood Sorcery**. A black and red S that drips, under a paper seal waving in the wind. Pick it in the game under Cosmetics
+- Fixed the thin black line and the small gap along the top of an elytra with a cape on
+
 ## 2.19.0
 - **Every cape is much sharper.** Illusions, Crescent, Quiet Moon, Noxcode's Requiem and Cursed Energy were redrawn in four times the detail, with clean lines instead of blurry or blocky ones. Sorcery Eyes is saved in better quality
 - Capes stay crisper from a distance, and their cards under Cosmetics are drawn at full size
