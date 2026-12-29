@@ -2,6 +2,12 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.19.0
+- **Every cape is much sharper.** Illusions, Crescent, Quiet Moon, Noxcode's Requiem and Cursed Energy were redrawn in four times the detail, with clean lines instead of blurry or blocky ones. Sorcery Eyes is saved in better quality
+- Capes stay crisper from a distance, and their cards under Cosmetics are drawn at full size
+- **Illusions** now turns at its original speed. It was playing too fast
+- This update is a bit bigger to download than usual, once
+
 ## 2.18.0
 - New cape: **Cursed Energy**. A stone S burning in blue flames that never stop moving. Pick it in the game under Cosmetics
 
