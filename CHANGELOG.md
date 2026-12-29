@@ -2,6 +2,10 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.15.1
+- The **Third Eye** cape is now called **Illusions**. If you were wearing it, you still are
+- Its picture has no black corner anymore, and the eye sits in the middle
+
 ## 2.15.0
 - **Your other mods are in the Mods menu now.** The new **Other mods** tab shows every mod in your instance with its picture and version. Click one to open its settings, and close them to come back to the menu
 - It shows the settings of every mod that supports Mod Menu, whether you have Mod Menu or not, and Sodium's video settings too
