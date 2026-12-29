@@ -1,8 +1,8 @@
 {
- "version": "2.14.0",
+ "version": "2.15.0",
  "shell": 1,
  "notes": [
-  "Smooth numbers everywhere, box fix"
+  "Other mods in the Mods menu"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "b6d3907f39f96cfe8d2d8e1cd587ed2ee830410f59a52cceeb154afcd6a61e20",
    8467554
   ],
-  "bundled/sorcery-client-2.14.0+1.21.11.jar": [
-   "cc86fa4b17759cdc52c225b7b5ec0a65c81ffed4212f498bda6efdd81cef9bb4",
-   3111388
+  "bundled/sorcery-client-2.15.0+1.21.11.jar": [
+   "6124fe6c6c2646dbfd7b1fe5ed0fdeabe8fbf1d2e08672fe5407ac3e4d22ddfa",
+   3120923
   ],
-  "bundled/sorcery-client-2.14.0+1.21.6-1.21.8.jar": [
-   "977ea8bf13c533039661c42f0c1c6b380dc6da34cc8439d298ea479178b5be29",
-   2516080
+  "bundled/sorcery-client-2.15.0+1.21.6-1.21.8.jar": [
+   "ff2537075854fb0d692c60c5287c89d038b6499e9fd425a3bc53a1140fbe845b",
+   2525615
   ],
-  "bundled/sorcery-client-2.14.0+1.21.9-1.21.10.jar": [
-   "f17a2bada8d32ce7b75c31cda8b32f67ff63ad66abcabfe58646011e314111cc",
-   2519052
+  "bundled/sorcery-client-2.15.0+1.21.9-1.21.10.jar": [
+   "106519a1187ab9470297e408e54bd2639b3146c316d6e10f733c0f611e367922",
+   2528587
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "4167646107e1c8f7619b0ad978bc46159c2a982b628b01f89ad343465cac1738",
+   "1e88d6f504ee0bba19b1d0b777815715330171c431c1e727c6aaa120ca31d765",
    441
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "ad9f0c561254e6b7ad86d72a5b0f26ea099f9d560c565ffb315ed13fe01ee64c",
-   24679
+   "870d91c7b932f71cc96f1bc9402a1f5d2b07d7c625f1ee5f29f8e8a47a07ab81",
+   24777
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
