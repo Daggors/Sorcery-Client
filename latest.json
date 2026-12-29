@@ -1,8 +1,8 @@
 {
- "version": "2.15.1",
+ "version": "2.16.0",
  "shell": 1,
  "notes": [
-  "Illusions cape"
+  "Cube Eyes cape"
  ],
  "files": {
   "assets/icon.ico": [
@@ -17,21 +17,21 @@
    "70bf8d9172a0b432b010b55e099b65f9957861a18aa5e292a8fb7723e1bcb839",
    8568665
   ],
-  "bundled/sorcery-capes-182d1934dd.jar": [
-   "3d514057285462321f0ef7f5af6579b56228a30a14102ec2aac48313d34d08fb",
-   8549066
+  "bundled/sorcery-capes-8456502509.jar": [
+   "cb13e58b63159cc54a6ab0b32f6a885852aba5622f17b325f7adc67cbb03ec0c",
+   9219275
   ],
-  "bundled/sorcery-client-2.15.1+1.21.11.jar": [
-   "f73d21d106274a70fdfb89eb7ebd7ff4b6312556da706f9f7a1c05aec0b4ec78",
-   3121178
+  "bundled/sorcery-client-2.16.0+1.21.11.jar": [
+   "63e9d3a49a425b438a1160b6a297ffda5b58eb207d670155f8160ee884ebd5f8",
+   3121220
   ],
-  "bundled/sorcery-client-2.15.1+1.21.6-1.21.8.jar": [
-   "56e55c772a6cc3fe1ecb19cc29dfac1f64b72c05ab2de8544bbed82757bdc0b9",
-   2525872
+  "bundled/sorcery-client-2.16.0+1.21.6-1.21.8.jar": [
+   "1f16bcc50aeedd31ad395023a31312472e565178a46cb5db2cfdab22d246328f",
+   2525913
   ],
-  "bundled/sorcery-client-2.15.1+1.21.9-1.21.10.jar": [
-   "82b3ce7915ccf518813cb3b40abed6f7817e64d11beb65287149592d688bf283",
-   2528843
+  "bundled/sorcery-client-2.16.0+1.21.9-1.21.10.jar": [
+   "1ac8585de291062cec163f102e1c609bc914ab6c3f8d525ae3ca31c89976d451",
+   2528885
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "83d4ffdde506f031b2129796bb9ad4544518fbcc352e054982f5d27faaf88cc7",
+   "d9ed797837d138d1d3079a6fa0c24184bf6859de3bdcd10198c67a786f1e6491",
    441
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "257cf06b65872b906fdd4f29beae580632ca2b719594e6943ba7e013ff43b4f4",
-   24823
+   "9d471a12ce16290a0b3d106a6deef5e2d20e036fe69f2ffb89da6cfd1f68db96",
+   24914
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
