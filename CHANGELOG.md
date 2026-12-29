@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.18.0
+- New cape: **Cursed Energy**. A stone S burning in blue flames that never stop moving. Pick it in the game under Cosmetics
+
 ## 2.17.0
 - **The Sorcery logo shows up next to names much more reliably**, in the player list and above heads:
   - Names above heads no longer need you to open Tab first
