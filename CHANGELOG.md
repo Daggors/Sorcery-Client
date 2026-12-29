@@ -2,6 +2,11 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.13.0
+- **FPS** is now measured every frame and averaged, so it moves smoothly instead of jumping once a second
+- **CPS** (and the numbers on Keystrokes) count up fast when you click and glide back down when you stop, and now go all the way to **999**
+- Fixed the pause menu with **Essential**: its unfinished buttons (like `<essential_player>` and the cut-off little ones) no longer show up. Real picture buttons from mods still do
+
 ## 2.12.0
 - **Zoom** now hides your hand and the item you hold while you're zoomed in, so nothing blocks the view. It comes back the moment you let go. Turn it off with **Hide your hand** under Zoom in the Mods menu
 - New: **Refresh session**, in Settings under General. If a server says "Invalid session", press it to sign in again on the same account without restarting the game. Use it from the menus, not inside a world
