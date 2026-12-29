@@ -1,8 +1,8 @@
 {
- "version": "2.18.0",
+ "version": "2.19.0",
  "shell": 1,
  "notes": [
-  "Cursed Energy cape"
+  "Sharper capes"
  ],
  "files": {
   "assets/icon.ico": [
@@ -17,21 +17,21 @@
    "70bf8d9172a0b432b010b55e099b65f9957861a18aa5e292a8fb7723e1bcb839",
    8568665
   ],
-  "bundled/sorcery-capes-4d81a426cf.jar": [
-   "a95079f9e35d71380014328a381432a3b7688bdd2d7d425a3b472ea1c3cbcf1d",
-   11369096
+  "bundled/sorcery-capes-d6d416b508.jar": [
+   "c3f20143bd12396612c1fbab7385fa18f4edd728e9a3804c88bf2db6d635ff2d",
+   19401134
   ],
-  "bundled/sorcery-client-2.18.0+1.21.11.jar": [
-   "5109b16618ce7371ab87c53b7cf34786db13a6228beac27eecd59f4cfa3e8348",
-   3126537
+  "bundled/sorcery-client-2.19.0+1.21.11.jar": [
+   "253af29ff35e8bc6fd1f70d89ad7faeb7a86b4f73e077692164d93e5cfa8fc2d",
+   3126873
   ],
-  "bundled/sorcery-client-2.18.0+1.21.6-1.21.8.jar": [
-   "149094cc661106d3dd405b10ee26dc1bc4511b1d5590994724ff43fb89a3ce61",
-   2531229
+  "bundled/sorcery-client-2.19.0+1.21.6-1.21.8.jar": [
+   "0a45f28c62e14f0ac8c0fad2b7c789ba7d95023f6768701caedfb898d8730206",
+   2531565
   ],
-  "bundled/sorcery-client-2.18.0+1.21.9-1.21.10.jar": [
-   "736348b4a64c8f293e7d80723394c05181db404f4025704f6d5ddff23af2903d",
-   2534200
+  "bundled/sorcery-client-2.19.0+1.21.9-1.21.10.jar": [
+   "bea9605efb17190785f9cda89e4f00b932e1158538ebfa18c987ba85e9353fbd",
+   2534536
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "2e3318efc94b6e2e9755dc0532780eee1ca404c209a52dee8c817ba1b5b83d69",
+   "61b8834e37f274fe6742877859ac19f111926b9982fd6fe3714f739cdcadbf53",
    441
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "a832da598c15e22fc1ac5d421c2e6df7dc0b0e600a8b6893b7661445c56bb2d1",
-   25080
+   "8c897f956f76af0c5030e16ac843c444cb0a3572a4c9367f2adc8b8a94aa8761",
+   25154
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
