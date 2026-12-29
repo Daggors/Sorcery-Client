@@ -1,8 +1,8 @@
 {
- "version": "2.16.1",
+ "version": "2.16.2",
  "shell": 1,
  "notes": [
-  "Sorcery Eyes"
+  "Scrolling news list"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "cb13e58b63159cc54a6ab0b32f6a885852aba5622f17b325f7adc67cbb03ec0c",
    9219275
   ],
-  "bundled/sorcery-client-2.16.1+1.21.11.jar": [
-   "74769a1941730a58d74b68e4b3592ef8c1b286cf2b563c3b0f3bb3decdb6e710",
-   3121235
+  "bundled/sorcery-client-2.16.2+1.21.11.jar": [
+   "156ced512a925f364fc9659cb6253c8ea9fb60b506b47d051e1937a49c89f839",
+   3121232
   ],
-  "bundled/sorcery-client-2.16.1+1.21.6-1.21.8.jar": [
-   "ea0f79f37445b5b9ee6b6e4fa086a673c7a00e2458abd0059ff15beeaa037bbc",
-   2525929
+  "bundled/sorcery-client-2.16.2+1.21.6-1.21.8.jar": [
+   "fd52b03f28c2255995fda37c311209556fa78f6fc3ec9f7ae30bfa14cc57eef9",
+   2525926
   ],
-  "bundled/sorcery-client-2.16.1+1.21.9-1.21.10.jar": [
-   "db0a7f6b8227172949c7d10be2fc1dd59d20761006ccb258574337333e9987de",
-   2528901
+  "bundled/sorcery-client-2.16.2+1.21.9-1.21.10.jar": [
+   "2c7d941b6ef00cf0bcac8e7d09ccd9eb9e9305efe296224442f001a8aaf8a447",
+   2528898
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "a168d55c49bbd14cc1695c3d6773c60358593540d5d7ff8c185dff31421d153a",
+   "2202481a9c5bf18326ff75c5b393c137f35274c1a9572c5d02902a7396890e9d",
    441
   ],
   "preload.js": [
@@ -126,7 +126,7 @@
    4782
   ],
   "ui/app.js": [
-   "2cab4665e6519d7e7bb95e01c98bce7c9de7a050c111482fe0274384ddf8e7e2",
+   "9f91ef406b2de7d95e1eec3b81e2dce3945feed635b1c5648b374cb4fa940ad6",
    24917
   ],
   "ui/barlow500.woff2": [
@@ -198,8 +198,8 @@
    233482
   ],
   "ui/style.css": [
-   "3f56ee4b9fbfe1131f52565e1bf74569441f8d88a6e3198e9528fea4612e1098",
-   29176
+   "57b369c96243330938171620bed5a59e05678ea5f49c1ea2fe460b785c1e6c26",
+   29538
   ]
  }
 }
