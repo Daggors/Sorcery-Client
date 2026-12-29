@@ -1,8 +1,8 @@
 {
- "version": "2.21.0",
+ "version": "2.22.0",
  "shell": 1,
  "notes": [
-  "Sorcery Fire cape"
+  "Snow Leopard cape"
  ],
  "files": {
   "assets/icon.ico": [
@@ -17,21 +17,21 @@
    "70bf8d9172a0b432b010b55e099b65f9957861a18aa5e292a8fb7723e1bcb839",
    8568665
   ],
-  "bundled/sorcery-capes-6f0c99a051.jar": [
-   "296b586164076db78ad47bd6f7351d4aea7caa3b8b6e7d3938dc0d01e1c4dc87",
-   26535178
+  "bundled/sorcery-capes-299f17641a.jar": [
+   "4103be90f38948f577e59f198369a126be65df5c3973812bd42e2cadbb037f90",
+   26784922
   ],
-  "bundled/sorcery-client-2.21.0+1.21.11.jar": [
-   "dd45f8efcf0e9ff27b5bf80817d47379b36473080f29bdf072269184fb6dc23c",
-   3127489
+  "bundled/sorcery-client-2.22.0+1.21.11.jar": [
+   "cb0c3a7f4918d0b5b51aa34eab319a55145f94c5dc08eec7d4d225eea5c48084",
+   3127543
   ],
-  "bundled/sorcery-client-2.21.0+1.21.6-1.21.8.jar": [
-   "b560f5b730692ae9f0aab3548ae4cdd915b87ab468c06c665f9f6ab16d2d2b1c",
-   2532184
+  "bundled/sorcery-client-2.22.0+1.21.6-1.21.8.jar": [
+   "4f61cbeca019a97a778435b678b6492ddc04614c925cb8336d212dd525cb3245",
+   2532236
   ],
-  "bundled/sorcery-client-2.21.0+1.21.9-1.21.10.jar": [
-   "cacee33cb96dddc7a787a0ad60d33f5f397f9332fb19625c175efebedf0f3dde",
-   2535153
+  "bundled/sorcery-client-2.22.0+1.21.9-1.21.10.jar": [
+   "6a7ab25c23043d1ac09df3466be6f45d43b80f07641b66d757fcf7062adbe200",
+   2535207
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "0372d8e8339114c095ef4244bec849ac21a8b4e84ffb76748bee7bd5e2ebd302",
+   "a323b18cde56cf06faa0a702b0ecee64b7b31be588fd4056df0cf9cc75cc9b60",
    441
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "6ad964be0f7692cebdc4b9004a25d7f07d08f02b2e1fbcd983e64bf31440fdff",
-   25432
+   "44011683af7b0ac0729ab23e3e985da6fbf43808a8896e0a87f6ad731dca23f2",
+   25501
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
