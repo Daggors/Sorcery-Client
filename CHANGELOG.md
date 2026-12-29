@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.16.1
+- The **Cube Eyes** cape is now called **Sorcery Eyes**. If you were wearing it, you still are
+
 ## 2.16.0
 - New cape: **Cube Eyes**. A glowing cube in blue, gold and red, with eyes on every side that look around. On an elytra there is one on each wing. Pick it in the game under Cosmetics
 
