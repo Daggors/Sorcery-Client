@@ -2,6 +2,14 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.17.0
+- **The Sorcery logo shows up next to names much more reliably**, in the player list and above heads:
+  - Names above heads no longer need you to open Tab first
+  - Servers that drop part of what players send no longer make the logo disappear after a few seconds
+  - People are recognized on servers that give them another number in the player list
+  - Sorcery remembers who plays on it for 30 days, so their logo is in Tab right after you join, even when they're far away. The list stays on your PC, in `config/sorcery/players.txt`
+  - If a server missed that you're on Sorcery, it's told again
+
 ## 2.16.2
 - The news list on the launcher's Home page scrolls now, instead of running off the bottom of the window
 
