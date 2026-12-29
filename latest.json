@@ -1,8 +1,8 @@
 {
- "version": "2.17.0",
+ "version": "2.18.0",
  "shell": 1,
  "notes": [
-  "More reliable logo"
+  "Cursed Energy cape"
  ],
  "files": {
   "assets/icon.ico": [
@@ -17,21 +17,21 @@
    "70bf8d9172a0b432b010b55e099b65f9957861a18aa5e292a8fb7723e1bcb839",
    8568665
   ],
-  "bundled/sorcery-capes-8456502509.jar": [
-   "cb13e58b63159cc54a6ab0b32f6a885852aba5622f17b325f7adc67cbb03ec0c",
-   9219275
+  "bundled/sorcery-capes-4d81a426cf.jar": [
+   "a95079f9e35d71380014328a381432a3b7688bdd2d7d425a3b472ea1c3cbcf1d",
+   11369096
   ],
-  "bundled/sorcery-client-2.17.0+1.21.11.jar": [
-   "9296071dba4e3404c1fd7ab10592802eeece7b4e86e47be85d4e0d84bcb06d7c",
-   3126502
+  "bundled/sorcery-client-2.18.0+1.21.11.jar": [
+   "5109b16618ce7371ab87c53b7cf34786db13a6228beac27eecd59f4cfa3e8348",
+   3126537
   ],
-  "bundled/sorcery-client-2.17.0+1.21.6-1.21.8.jar": [
-   "a761f3a9d983ccc176eb9c90dfb1dac29be0c1107930ed80b3b5279a32a2efeb",
-   2531197
+  "bundled/sorcery-client-2.18.0+1.21.6-1.21.8.jar": [
+   "149094cc661106d3dd405b10ee26dc1bc4511b1d5590994724ff43fb89a3ce61",
+   2531229
   ],
-  "bundled/sorcery-client-2.17.0+1.21.9-1.21.10.jar": [
-   "fe5687a0a794064d4307d890a4c346017373277ade54433504efcc8837e6e94a",
-   2534166
+  "bundled/sorcery-client-2.18.0+1.21.9-1.21.10.jar": [
+   "736348b4a64c8f293e7d80723394c05181db404f4025704f6d5ddff23af2903d",
+   2534200
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    38199
   ],
   "package.json": [
-   "4e525a2e6292eec9365b034edf559f77e9565d42ed55b04a1f233e045cd997de",
+   "2e3318efc94b6e2e9755dc0532780eee1ca404c209a52dee8c817ba1b5b83d69",
    441
   ],
   "preload.js": [
@@ -126,8 +126,8 @@
    4782
   ],
   "ui/app.js": [
-   "527541415c0c32b32ab0edeee5b7b3495fb23916ede0bd5783db4728c11cd264",
-   24999
+   "a832da598c15e22fc1ac5d421c2e6df7dc0b0e600a8b6893b7661445c56bb2d1",
+   25080
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
