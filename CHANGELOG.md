@@ -2,6 +2,11 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.14.0
+- **Smooth numbers for every HUD module** with numbers: FPS, CPS, Ping, Speed, Memory, Coordinates, Reach, Combo, Saturation and more. Each one has a **Smooth numbers** switch and a **Smoothness** slider in its options, so you can make it glide slower, faster, or turn it off. Keystrokes has the same for its key fades and CPS
+- With smoothing off, FPS shows Minecraft's own count again
+- Fixed HUD boxes where the text ran into the right edge at some sizes. The text shadow is counted now and the text sits in the middle
+
 ## 2.13.0
 - **FPS** is now measured every frame and averaged, so it moves smoothly instead of jumping once a second
 - **CPS** (and the numbers on Keystrokes) count up fast when you click and glide back down when you stop, and now go all the way to **999**
