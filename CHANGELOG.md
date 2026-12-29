@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.16.2
+- The news list on the launcher's Home page scrolls now, instead of running off the bottom of the window
+
 ## 2.16.1
 - The **Cube Eyes** cape is now called **Sorcery Eyes**. If you were wearing it, you still are
 
