@@ -47,7 +47,7 @@ Press **Right Shift** to open the menu.
 - **Move anything on your screen.** Drag it, resize it, and pick plain Minecraft text or boxes
 - **Capes** that move, on your back and on your elytra. Everyone can wear them, and others on Sorcery see yours
 - **Change accounts** by clicking your name on the title screen, without closing the game
-- **See who else plays on Sorcery.** Their name has the Sorcery logo next to it: grey, red with a Sorcery cape on, and purple to blue for the owners
+- **See who else plays on Sorcery.** Their name has the Sorcery logo next to it: grey, and purple to blue for the owners
 - **15 themes**, waypoints, and profiles you can share with friends
 
 | Key | What it does |

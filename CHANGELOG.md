@@ -2,6 +2,12 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.23.0
+- New cape: **AngelSyth**. An angel with a leaf crown and petals drifting past, and a white wing on each side of your elytra. Pick it in the game under Cosmetics
+- The Snow Leopard cape is now called **Paws at you**. If you had it on, you still do
+- The Sorcery logo next to names is **centered in the name tag** and closer to the name
+- The red logo for people with a cape on is gone. Everyone has the grey one, and the owners the purple and blue one
+
 ## 2.22.0
 - New cape: **Snow Leopard**. A snow leopard holding up its paw. It's a photo, so unlike the others it doesn't move. Pick it in the game under Cosmetics
 
