@@ -1,0 +1,9 @@
+{
+  // Lets Cloudflare put the friends service online from the top folder of this repo. The code is in friends/
+  "name": "sorcery-client",
+  "main": "friends/src/index.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "durable_objects": { "bindings": [{ "name": "HUB", "class_name": "Hub" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Hub"] }]
+}
