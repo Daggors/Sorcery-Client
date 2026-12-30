@@ -272,7 +272,7 @@ In Windows, go to **Settings**, then **Apps**, and uninstall Sorcery. Your world
 - GitHub, for updates
 - Discord on your own computer, to show that you're playing. Switch it off with the mod **Discord Status**
 
-Sorcery has no ads and doesn't collect anything about you.
+Sorcery has no ads and doesn't collect anything about you. Only if you turn on Friends does its service keep something: your friends list, and your messages for 30 days ([what exactly](friends#what-it-keeps)).
 
 </details>
 

@@ -2,6 +2,13 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.25.0
+- **Friends and messages** are built in, and switch on by themselves as soon as Sorcery's friends service is running. Until then you don't see them
+- Add friends by their Minecraft name and message them, whatever server they're on. In the game it's the Friends tab in the menu, and in the launcher it's the Friends page
+- See who's online and which server they're on, and **join them with one click**. Or send them an invite to where you are
+- **Group chats** for up to 20 people
+- It's off until you turn it on. You can hide where you play, appear offline, stop friend requests, block people and delete everything about you. Only friends can message you
+
 ## 2.24.0
 - **Change your cape while you play and people near you see the new one**, without rejoining. It goes out once you've stood still for a few seconds. They need this version too
 - **Capes that move a lot are smoother and sharper.** Every second picture used to be two others blended together, which blurred it. Illusions, Crescent, Cursed Energy, Blood Sorcery and Sorcery Fire now have 60 real pictures a second
