@@ -1,8 +1,8 @@
 {
- "version": "2.24.0",
+ "version": "2.25.0",
  "shell": 1,
  "notes": [
-  "Cape changes show live, smoother capes"
+  "Friends and messages"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,33 +21,33 @@
    "b66f1795dfb46f492db8b2f7f2d11b91d3cb0165e827c52b2afbec950d289861",
    42127082
   ],
-  "bundled/sorcery-client-2.24.0+1.21.11.jar": [
-   "c195daed123079af76c9e9089d92e010b43a39c4bfbdebb7fe95f4f9c37eadb2",
-   3129741
+  "bundled/sorcery-client-2.25.0+1.21.11.jar": [
+   "6be3a5ce4ea18864ef8ed3cc109e8f75c414fe88e754c8027b6a7c85bfe6e1d6",
+   3171556
   ],
-  "bundled/sorcery-client-2.24.0+1.21.6-1.21.8.jar": [
-   "8bacd9f6b9ae25884ee3118c04d8dac8a3e301e48258b0936619ad2a0b1c8471",
-   2534434
+  "bundled/sorcery-client-2.25.0+1.21.6-1.21.8.jar": [
+   "a50388a9844ab99518badac927af325b603266fc69c8c59fd6d5066433d5eada",
+   2576249
   ],
-  "bundled/sorcery-client-2.24.0+1.21.9-1.21.10.jar": [
-   "9bff330b988c950a25ff2eb940a42deade3469dab78549c3308d7821fa8f6752",
-   2537405
+  "bundled/sorcery-client-2.25.0+1.21.9-1.21.10.jar": [
+   "8304a3310bda436f329f70989b8850849ee460265563cdc84d887e3007143fd9",
+   2579220
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
    173
   ],
   "main.js": [
-   "fae02a0eadf26a4ad10a642af612b6861f5f2fd755cb5160c34512118f8a7fad",
-   38199
+   "8a782c64bb3234183a8fc405b996c2e0b75af84fd7b1b5e7d126fa4a2406ad84",
+   39548
   ],
   "package.json": [
-   "1d69046b89560c3e14f1967cd6ca20083f3561e947b92bf187f44161a0dc298e",
+   "f9ce81f7a695c9cd7aa2abd0c7cd101c95891ea1501db0532b13f05be17b56b4",
    441
   ],
   "preload.js": [
-   "3bd4ea90922c4b4360b744ddb5174136464b8afac0962f1ecf72fb8729cc1d2f",
-   1031
+   "69a8337837889698743ab2079909e20781ca53c7dd1400bcd5b1029667178ff2",
+   1066
   ],
   "src/accounts.js": [
    "645648df9e20eeb35ffcc7d52376e982be76878ac0a2bcf6eff1886cdf1c8b22",
@@ -74,8 +74,12 @@
    7086
   ],
   "src/engine.js": [
-   "1486a7d4a4f1ca1c30338f16816fe4bc7b0afb91e7aeb7dd95dd44b8d171b011",
-   14918
+   "75f56d5d21dc3a61ef5e9147326832b8f8b595fd68d1c18c472bd724880677e1",
+   15448
+  ],
+  "src/friends.js": [
+   "ddca752ff942a21141a87ec964b8ac4178dbbd9e034f5593df143a8fdcf574bb",
+   10778
   ],
   "src/game.js": [
    "a0e1d3d6435d562634e43a377f0654169ac3a2471433e77d1608bdd2fbd4cdd3",
@@ -126,8 +130,8 @@
    4782
   ],
   "ui/app.js": [
-   "63d7c3ae5bf4a0ad915946243bf6242b22da154f871bf9918f5c99e43c5e9fdf",
-   25909
+   "e6fbf6b148bec0e5b8bf5e255c8906afdf35b80ce47601f1492598bbc733662e",
+   25933
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
@@ -145,13 +149,17 @@
    "49dd8e20259f658233032993476c44b4b739b9b2fb41e0e262cd940327a5993c",
    9346
   ],
+  "ui/friends.js": [
+   "d6bda632095fa340420f49c80f7633b6d451a2895b87063275455af8552c74e2",
+   17410
+  ],
   "ui/icons.js": [
-   "309b39d93d937de9589670b77d5071a3cfadd29b5b45338306e5008f4f661fc8",
-   6873
+   "5cd32354db102166a6c038442fc98c4e56d0fddfd3ecc285f18d231d06268389",
+   8150
   ],
   "ui/index.html": [
-   "988b772e9fb9c5b845c40d65dcc533f9ce3efe50a167e51014915999cc1b7127",
-   3072
+   "bc2939bae4692e5e365e3117481b24db1ff0265939b242a430513cd0c92118bb",
+   3190
   ],
   "ui/logo.svg": [
    "8a8aff00d4979e629b1f296a2c6f3eed0e727e70051cc3082bfb69f30cc150ff",
@@ -198,8 +206,8 @@
    233482
   ],
   "ui/style.css": [
-   "57b369c96243330938171620bed5a59e05678ea5f49c1ea2fe460b785c1e6c26",
-   29538
+   "2dd86c07fcb828f0eec3eeca0c26adba96aa1b97884c02d9f36ecfb040c55760",
+   34146
   ]
  }
 }
