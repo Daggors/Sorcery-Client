@@ -1,8 +1,8 @@
 {
- "version": "2.25.0",
+ "version": "2.26.0",
  "shell": 1,
  "notes": [
-  "Friends and messages"
+  "Fly Speed"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "b66f1795dfb46f492db8b2f7f2d11b91d3cb0165e827c52b2afbec950d289861",
    42127082
   ],
-  "bundled/sorcery-client-2.25.0+1.21.11.jar": [
-   "6be3a5ce4ea18864ef8ed3cc109e8f75c414fe88e754c8027b6a7c85bfe6e1d6",
-   3171556
+  "bundled/sorcery-client-2.26.0+1.21.11.jar": [
+   "af7692a551f8c9333dc0b34f16f37c85f2c34fa9be3c79b63a7a4d5fcd9fc70a",
+   3174215
   ],
-  "bundled/sorcery-client-2.25.0+1.21.6-1.21.8.jar": [
-   "a50388a9844ab99518badac927af325b603266fc69c8c59fd6d5066433d5eada",
-   2576249
+  "bundled/sorcery-client-2.26.0+1.21.6-1.21.8.jar": [
+   "a3d3680bb4ddd9f5de7d336c0dbc81b04f78a240306f48306fd659caf8f715e1",
+   2578907
   ],
-  "bundled/sorcery-client-2.25.0+1.21.9-1.21.10.jar": [
-   "8304a3310bda436f329f70989b8850849ee460265563cdc84d887e3007143fd9",
-   2579220
+  "bundled/sorcery-client-2.26.0+1.21.9-1.21.10.jar": [
+   "9115f01418a6800720a9c63cf8da7b83bc69bdc7f13a7aa164ddde5ed93e3e2f",
+   2581879
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    39548
   ],
   "package.json": [
-   "f9ce81f7a695c9cd7aa2abd0c7cd101c95891ea1501db0532b13f05be17b56b4",
+   "6e3c27b7c7917f25b2c94a50ff8754a58d4c3e952084d3bcbed128bfd4c6e787",
    441
   ],
   "preload.js": [
@@ -130,8 +130,8 @@
    4782
   ],
   "ui/app.js": [
-   "e6fbf6b148bec0e5b8bf5e255c8906afdf35b80ce47601f1492598bbc733662e",
-   25933
+   "5f62d2d5d583da0754b8adc2276d47d4b800513a63ce3a9fc54c599e1df1b1ac",
+   26008
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
