@@ -2,7 +2,7 @@
 
 <img src="pictures/sorcery.webp" alt="Sorcery Client: three players on a moving train" width="100%">
 
-**A Minecraft client with its own launcher. Clean menus, 81 mods you can switch on and off, and more FPS.**
+**A Minecraft client with its own launcher. Clean menus, 82 mods you can switch on and off, and more FPS.**
 
 <a href="https://github.com/Daggors/Sorcery-Client/releases/latest"><img src="pictures/download.png" alt="Download for Windows" height="58"></a>
 
@@ -168,6 +168,7 @@ Other Minecraft versions and Forge, NeoForge and Quilt packs run too, just witho
 | Shield Fixes | Always shows other people's shields when they're up, with the right sounds. The real mod by Walksy, built in |
 | Slot Locks | Locks hotbar slots, so you can't drop your sword by accident |
 | Toggle Sprint | Sprint without holding the key, with an optional sneak toggle |
+| Fly Speed | Fly faster or slower in creative and spectator mode. Does nothing in survival |
 | Waypoints | Mark places and find your way back, with a marker where you died |
 
 </details>

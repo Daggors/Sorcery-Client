@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.26.0
+- New mod: **Fly Speed**. Fly up to 5 times faster, or slower, in creative and spectator mode, with its own speed for up and down. It does nothing in survival
+
 ## 2.25.0
 - **Friends and messages** are built in, and switch on by themselves as soon as Sorcery's friends service is running. Until then you don't see them
 - Add friends by their Minecraft name and message them, whatever server they're on. In the game it's the Friends tab in the menu, and in the launcher it's the Friends page
