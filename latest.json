@@ -1,8 +1,8 @@
 {
- "version": "2.31.0",
+ "version": "2.31.1",
  "shell": 1,
  "notes": [
-  "New water in the menus"
+  "Better water in the menus"
  ],
  "files": {
   "assets/icon.ico": [
@@ -13,25 +13,25 @@
    "deca771d7c10ff761b850c6628424398e985c28fc5a8a7a7bd2d4ac7a84f0dd8",
    10039
   ],
-  "bundled/sorcery-art-36607647a4.jar": [
-   "03ca567af3549954a3542dbc208507bc3bc8f6c16c7a20ba147f013d31e27a08",
-   8122474
+  "bundled/sorcery-art-ba0ff31f7f.jar": [
+   "a19eee829e3c840f8d0cb4adbeb615b4fbb69476ed2724ead594523b51604be2",
+   7927472
   ],
   "bundled/sorcery-capes-548f7c4a5a.jar": [
    "b66f1795dfb46f492db8b2f7f2d11b91d3cb0165e827c52b2afbec950d289861",
    42127082
   ],
-  "bundled/sorcery-client-2.31.0+1.21.11.jar": [
-   "eafe501649af30647dac72cdb0a32e09713733d038ba799542d0af0d99e9f99f",
-   3235575
+  "bundled/sorcery-client-2.31.1+1.21.11.jar": [
+   "3ca127097d7b0d3efa5f8a0bcbb652712821b7cfaf6d24f26786729be3f173b8",
+   3236157
   ],
-  "bundled/sorcery-client-2.31.0+1.21.6-1.21.8.jar": [
-   "6261b7fa1387ad2b4776c6cbc8d12cc36f34ec57c6f951e31f4772b191566a35",
-   2639700
+  "bundled/sorcery-client-2.31.1+1.21.6-1.21.8.jar": [
+   "2da26bf0d68f885596ded92f3979a0126c3761d1ab2adcf8e9141855159c1afd",
+   2640283
   ],
-  "bundled/sorcery-client-2.31.0+1.21.9-1.21.10.jar": [
-   "107c607bd15cd168609837925bb3f4c36d26133bdb4a0f969da75de2fff56285",
-   2643227
+  "bundled/sorcery-client-2.31.1+1.21.9-1.21.10.jar": [
+   "45538a103c60c71d9af98aa3445b4d7a176b82da7adb4e1321641e8dbcc885ff",
+   2643811
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    39548
   ],
   "package.json": [
-   "038ba1ec17fd845eaf4a523d39ad3815a63c8bf100c0dfdad17faee8a168ea64",
+   "adac85961fb622b54fe23471ff318bc44044c55633128d15c6c396fd91100ef1",
    441
   ],
   "preload.js": [
@@ -130,8 +130,8 @@
    4782
   ],
   "ui/app.js": [
-   "0581f7f1863627017aea6b0a38a0bad1057f6d5c8df3fd73337b21ce46afd960",
-   26967
+   "296e382c938ce07c2a08316e8d4c62b2a666b9edcdbf7a6d737394996a5c4dc8",
+   26995
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
@@ -158,8 +158,8 @@
    8150
   ],
   "ui/index.html": [
-   "73e1ffa2736f077d166108425e8e68908a2eaa46ed727e01e85e7d66a8781868",
-   3239
+   "5d90928d60019d11b22a615a668c39765ef7edfcffa50da53002a10950753338",
+   3253
   ],
   "ui/logo.svg": [
    "8a8aff00d4979e629b1f296a2c6f3eed0e727e70051cc3082bfb69f30cc150ff",
@@ -186,8 +186,8 @@
    2950
   ],
   "ui/ride_mirror.webp": [
-   "3658004505d095fa13435747aa1305930648ea38c0e083bb8e1a0ce9dc60c095",
-   16616
+   "ee84cc94deba59aa14133dff5ef09a664cb360032dc3304e5a7055c7c0a3bb7c",
+   9678
   ],
   "ui/ride_pole.webp": [
    "e6739ce80a27bcd2c6af5e7da215209fae75f3da6c9b702424d3f2ec7110fc6a",
@@ -205,13 +205,13 @@
    "0cf34a49760f02aa7fedb170888b812de7a4cb4bc95c73fde7a4fc55c5a5f3f9",
    6030
   ],
-  "ui/ride_water.webp": [
-   "be5c4de41fdb98d2d24d40429a64848ed33b3fc4e608a24dc387549a901e7443",
-   15648
-  ],
   "ui/style.css": [
-   "8fefadae7b8e3e7a83290bc2ae4b5439382fcf9ade95832de0d2f3492f08ec0d",
-   34536
+   "ba4fdd8d308fd7b00dc1dbfe0815b2ad0652ff2c4b595b1ea04af0e2a86efe8a",
+   34141
+  ],
+  "ui/water.js": [
+   "7757acf45335ba2656d19121d711fe7ecb77643424afcc9846d45545c7c1df2a",
+   3750
   ]
  }
 }
