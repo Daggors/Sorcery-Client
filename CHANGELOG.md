@@ -2,6 +2,11 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.31.0
+- **New water in the menus.** The carriage and everyone on the bench are mirrored in it now and sway with the waves. It's calmer and clearer, with flat blocky ripples instead of lots of tiny lines
+- Rings spread around legs and poles, a drop falls from the ceiling now and then, and the sun glitters on it. It takes on the color of the weather you picked
+- The launcher has the same water
+
 ## 2.30.1
 - **Twerk is redone:** a low, wide squat with hands on the thighs, and only the hips move. You can't squat with straight legs, so knees and elbows bend in this one emote. All the others stay straight
 
