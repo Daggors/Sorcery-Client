@@ -2,6 +2,13 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.29.0
+- **Emotes look like Minecraft.** Arms, legs and body are straight blocks that swing, instead of bending. If you liked the bending ones better, pick **Bendy** under Mods, Emotes, Body
+- **A new emote wheel**: a 3x3 grid with you in the middle. The arrows or scrolling bring up the next wheel, and Edit changes what's on it
+- The football is a chunky block of pixels, and the cloth of the flags is made of pixels too
+- Running takes real strides, and Juggle has bigger kicks and a chest touch
+- Your items stay in your hands with a flag as well
+
 ## 2.28.0
 - **Emotes with real props.** Juggle a football with your feet, knees and head, or wave a big **Pride Flag** or **Sorcery Flag** whose cloth trails behind as you swing it. Also new: **Running** and **Evil Laugh**. That makes 29
 - **What you hold stays in your hands** during an emote and moves along with them. You can turn that off under Mods, Emotes
