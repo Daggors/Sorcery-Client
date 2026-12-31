@@ -2,7 +2,7 @@
 
 <img src="pictures/sorcery.webp" alt="Sorcery Client: three players on a moving train" width="100%">
 
-**A Minecraft client with its own launcher. Clean menus, 82 mods you can switch on and off, and more FPS.**
+**A Minecraft client with its own launcher. Clean menus, 83 mods you can switch on and off, and more FPS.**
 
 <a href="https://github.com/Daggors/Sorcery-Client/releases/latest"><img src="pictures/download.png" alt="Download for Windows" height="58"></a>
 
@@ -45,6 +45,7 @@ Press **Right Shift** to open the menu.
 </table>
 
 - **Move anything on your screen.** Drag it, resize it, and pick plain Minecraft text or boxes
+- **Emotes** with a wheel: wave, sit, dance, do a backflip. Others on Sorcery see them
 - **Capes** that move, on your back and on your elytra. Everyone can wear them, and others on Sorcery see yours
 - **Change accounts** by clicking your name on the title screen, without closing the game
 - **See who else plays on Sorcery.** Their name has the Sorcery logo next to it: grey, and purple to blue for the owners
@@ -168,6 +169,7 @@ Other Minecraft versions and Forge, NeoForge and Quilt packs run too, just witho
 | Shield Fixes | Always shows other people's shields when they're up, with the right sounds. The real mod by Walksy, built in |
 | Slot Locks | Locks hotbar slots, so you can't drop your sword by accident |
 | Toggle Sprint | Sprint without holding the key, with an optional sneak toggle |
+| Emotes | An emote wheel with 24 emotes. People near you on Sorcery see them too |
 | Fly Speed | Fly faster or slower in creative and spectator mode. Does nothing in survival |
 | Waypoints | Mark places and find your way back, with a marker where you died |
 
@@ -187,7 +189,7 @@ Other Minecraft versions and Forge, NeoForge and Quilt packs run too, just witho
 | Ping Numbers | Shows real ping numbers in the player list instead of bars |
 | Scrollable Tooltips | Scroll through item descriptions that are longer than your screen |
 | Shulker Box Tooltip | See what's inside a shulker box when you point at it. The real mod by MisterPeModder, built in |
-| Sorcery Icon | The Sorcery logo next to the names of people who play on Sorcery. Red with a cape on, purple and blue for the owners |
+| Sorcery Icon | The Sorcery logo next to the names of people who play on Sorcery. Purple and blue for the owners |
 | Sound Changer | Its own volume for hits, steps, explosions and more |
 | Tab List | Clean up the player list you see when you hold Tab |
 

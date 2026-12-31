@@ -2,6 +2,13 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.27.0
+- **Emotes are here.** 24 of them: Wave, Clap, Sit, Levitate, Lie Back, Groove, Shuffle, Shadow Boxing, Backflip and more. Hold **G** for the emote wheel and let go on one, or tap it and click
+- Arms, legs and body really bend, and so do your armor, elytra and cape
+- The camera goes in front of you and you can look around freely. Moving, sneaking or hitting ends an emote
+- **People near you see it too**, on any server that passes on skin settings, if they play on Sorcery 2.27.0 or newer
+- Try them all and choose what goes on your wheel under Cosmetics, Emotes. The key, the camera and other people's emotes have settings under Mods
+
 ## 2.26.0
 - New mod: **Fly Speed**. Fly up to 5 times faster, or slower, in creative and spectator mode, with its own speed for up and down. It does nothing in survival
 
