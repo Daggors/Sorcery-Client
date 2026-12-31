@@ -169,7 +169,7 @@ Other Minecraft versions and Forge, NeoForge and Quilt packs run too, just witho
 | Shield Fixes | Always shows other people's shields when they're up, with the right sounds. The real mod by Walksy, built in |
 | Slot Locks | Locks hotbar slots, so you can't drop your sword by accident |
 | Toggle Sprint | Sprint without holding the key, with an optional sneak toggle |
-| Emotes | An emote wheel with 24 emotes. People near you on Sorcery see them too |
+| Emotes | Three emote wheels and 29 emotes, some with a football or a flag. People near you on Sorcery see them too |
 | Fly Speed | Fly faster or slower in creative and spectator mode. Does nothing in survival |
 | Waypoints | Mark places and find your way back, with a marker where you died |
 

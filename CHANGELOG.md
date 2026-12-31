@@ -2,6 +2,11 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.28.0
+- **Emotes with real props.** Juggle a football with your feet, knees and head, or wave a big **Pride Flag** or **Sorcery Flag** whose cloth trails behind as you swing it. Also new: **Running** and **Evil Laugh**. That makes 29
+- **What you hold stays in your hands** during an emote and moves along with them. You can turn that off under Mods, Emotes
+- **Three emote wheels** instead of one. Scroll or press the arrow keys to switch, and everything on them moves. Because of the new wheels, an order you had set in 2.27 starts fresh
+
 ## 2.27.1
 - Fixed the pause menu with **Essential**, properly this time: the row of little buttons with cut-off words like `<es` is gone. An **Essential** line in the list takes you to Minecraft's pause menu, where Essential shows its own buttons
 
