@@ -1,8 +1,8 @@
 {
- "version": "2.29.1",
+ "version": "2.29.2",
  "shell": 1,
  "notes": [
-  "Less stiff emotes"
+  "No more elbows and knees in emotes"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "b66f1795dfb46f492db8b2f7f2d11b91d3cb0165e827c52b2afbec950d289861",
    42127082
   ],
-  "bundled/sorcery-client-2.29.1+1.21.11.jar": [
-   "6425024f0f38e7ab1aaf83cf81fa2d0c073ab00ab1ab0cbf11d69ac3d1a6e94c",
-   3232372
+  "bundled/sorcery-client-2.29.2+1.21.11.jar": [
+   "98f45098f53d3b8107b276f9aa4d1bb095b5f9e893035367a436ea5ff7723f35",
+   3232150
   ],
-  "bundled/sorcery-client-2.29.1+1.21.6-1.21.8.jar": [
-   "2fa50e8bfcde6f31cc543d9478dc9dee9cd383603f404660f5bfd17c79322f09",
-   2636498
+  "bundled/sorcery-client-2.29.2+1.21.6-1.21.8.jar": [
+   "691e87a407299f508ef2d5135102327652df4b05a8063851759531e22458ad89",
+   2636276
   ],
-  "bundled/sorcery-client-2.29.1+1.21.9-1.21.10.jar": [
-   "7cd939f000260f0c26a1fd0a8f4a4bd0faf2e93a1bb7517056086614ed97178f",
-   2640025
+  "bundled/sorcery-client-2.29.2+1.21.9-1.21.10.jar": [
+   "d9f020427b45792b3fba32848785ab0470c956ff78a83c74ae85153d37a24cd6",
+   2639802
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    39548
   ],
   "package.json": [
-   "4a40d36c55d0dae1b15dc585c71c0b180acebaf8c59c95a08d55eeea793e8456",
+   "33aa4ebd2096792f6083136893f1205306f0f4dffd46910c46d2817588941cdb",
    441
   ],
   "preload.js": [
@@ -130,8 +130,8 @@
    4782
   ],
   "ui/app.js": [
-   "f91dbefaf410dfb12e31e7f3b35213826d4c7a4e8f5629989f38e215ef67df7c",
-   26706
+   "72c43c53ca58680cb5fb7e6d9914cd1824a06867edad981b25a7fe3df2d01400",
+   26709
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
