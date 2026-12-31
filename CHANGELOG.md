@@ -2,6 +2,10 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.29.2
+- **No more elbows and knees in emotes.** Arms, legs and body are straight blocks again. What makes them less stiff now is only how they move: arms, body and head swing a bit past where they stop and settle, and nobody stands frozen in a pose
+- The Body setting is gone, there is one look
+
 ## 2.29.1
 - **Emotes are less stiff.** They're still blocky, but elbows, knees and the waist give a little, the knees have some bounce, and the arms swing a bit past where they stop and settle. Nobody stands frozen in a pose anymore either
 - Under Mods, Emotes, Body you can choose between **Normal**, **Stiff** (how it was in 2.29.0) and **Bendy**
