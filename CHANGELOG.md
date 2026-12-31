@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.27.1
+- Fixed the pause menu with **Essential**, properly this time: the row of little buttons with cut-off words like `<es` is gone. An **Essential** line in the list takes you to Minecraft's pause menu, where Essential shows its own buttons
+
 ## 2.27.0
 - **Emotes are here.** 24 of them: Wave, Clap, Sit, Levitate, Lie Back, Groove, Shuffle, Shadow Boxing, Backflip and more. Hold **G** for the emote wheel and let go on one, or tap it and click
 - Arms, legs and body really bend, and so do your armor, elytra and cape
