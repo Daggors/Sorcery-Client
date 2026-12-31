@@ -1,8 +1,8 @@
 {
- "version": "2.30.0",
+ "version": "2.30.1",
  "shell": 1,
  "notes": [
-  "New emote: Twerk"
+  "Twerk redone as a low squat"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "b66f1795dfb46f492db8b2f7f2d11b91d3cb0165e827c52b2afbec950d289861",
    42127082
   ],
-  "bundled/sorcery-client-2.30.0+1.21.11.jar": [
-   "476ed7357ee4521bbf8df8cc66702534ef17a324ee7f9ee5a44f4effdd06f3ac",
-   3232477
+  "bundled/sorcery-client-2.30.1+1.21.11.jar": [
+   "a8e79073f88c2915299d196289acd494a64d536fe3ac9e7b74d2b15c35af7940",
+   3232614
   ],
-  "bundled/sorcery-client-2.30.0+1.21.6-1.21.8.jar": [
-   "73495116c07c385d2cc0895b631a8e76f485a07f502e6984b01f502cc833b0d2",
-   2636603
+  "bundled/sorcery-client-2.30.1+1.21.6-1.21.8.jar": [
+   "838a1e96eca4632b56a710cd76005b0b874ba00b3031bed4847fdc9fdafb1489",
+   2636740
   ],
-  "bundled/sorcery-client-2.30.0+1.21.9-1.21.10.jar": [
-   "868b141a54199aa96b2d7527d025ab4f763d5213488f786ae07ce62aefa0cd7f",
-   2640129
+  "bundled/sorcery-client-2.30.1+1.21.9-1.21.10.jar": [
+   "a0e113a95c7c7114959449bb7f140284e8d401b11d9a8da3f933fff5f0c582c1",
+   2640267
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    39548
   ],
   "package.json": [
-   "e487e76577ef0a114f02462440ebd06aa015995e2dcd42ad923481a4868eb5c4",
+   "0ef6fb544347e1bfd3be9bbad06ccff290350c17fce8b2be0604eeff5eface86",
    441
   ],
   "preload.js": [
@@ -130,8 +130,8 @@
    4782
   ],
   "ui/app.js": [
-   "a56e67efaf4896a65b88755488a3e10a24526c49b89b7c7dc2d28a907103e476",
-   26799
+   "ddc5a31c1638bd4e9607dce8a5b10fb6736c8e7bdb57895b216bdcfe133a7209",
+   26820
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
