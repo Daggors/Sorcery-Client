@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.30.0
+- **New emote: Twerk.** It's the last one on the third wheel. If you changed your wheels, add it under Cosmetics, Emotes. Push-ups moved off the starting wheel to make room and is still in the list
+
 ## 2.29.2
 - **No more elbows and knees in emotes.** Arms, legs and body are straight blocks again. What makes them less stiff now is only how they move: arms, body and head swing a bit past where they stop and settle, and nobody stands frozen in a pose
 - The Body setting is gone, there is one look
