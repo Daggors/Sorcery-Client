@@ -2,6 +2,11 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.31.1
+- **The water in the menus is better again.** Real waves travel over it now instead of a picture that slides by, and the reflections bend with the same waves
+- Crests light up where the windows and the sun shine on them, the water is a clearer blue, and the rings are clean pixel circles
+- The launcher has the same moving water
+
 ## 2.31.0
 - **New water in the menus.** The carriage and everyone on the bench are mirrored in it now and sway with the waves. It's calmer and clearer, with flat blocky ripples instead of lots of tiny lines
 - Rings spread around legs and poles, a drop falls from the ceiling now and then, and the sun glitters on it. It takes on the color of the weather you picked
