@@ -1,8 +1,8 @@
 {
- "version": "2.28.0",
+ "version": "2.29.0",
  "shell": 1,
  "notes": [
-  "Emotes with props"
+  "Blocky emotes and grid wheel"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "b66f1795dfb46f492db8b2f7f2d11b91d3cb0165e827c52b2afbec950d289861",
    42127082
   ],
-  "bundled/sorcery-client-2.28.0+1.21.11.jar": [
-   "38ab5bbe70662c5cd69e0c312a4d653035dbad465b7f2a02477a3e8888e89083",
-   3229968
+  "bundled/sorcery-client-2.29.0+1.21.11.jar": [
+   "629ad6a23563ce7a776849e06d5d602907ceb86e4bc1201041f07242c1081905",
+   3231458
   ],
-  "bundled/sorcery-client-2.28.0+1.21.6-1.21.8.jar": [
-   "f7be6afdb32e847f593d7639af06db263119244fbf5883d317cf8bdc21a1e24e",
-   2634097
+  "bundled/sorcery-client-2.29.0+1.21.6-1.21.8.jar": [
+   "7ec5febd41e761ed2b25e19f1d493929e2bf9469e2e7e87fc19c01c90969367b",
+   2635582
   ],
-  "bundled/sorcery-client-2.28.0+1.21.9-1.21.10.jar": [
-   "b8822ff203b48f61ea202abdc4eccc7584837ad3cce103e21de9951be4762030",
-   2637621
+  "bundled/sorcery-client-2.29.0+1.21.9-1.21.10.jar": [
+   "fe22ca1459b849a800e504e6787d090bf51f57ae7f77a6a54e3d49c222d55630",
+   2639110
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    39548
   ],
   "package.json": [
-   "72694af85f1012c8ff12d3521f4e52a78ae36dcdee04b59e9ebb678648873709",
+   "c33e7892f02d544658f3e139e8329a40663505b23b9c74cee71663834783eed4",
    441
   ],
   "preload.js": [
@@ -130,8 +130,8 @@
    4782
   ],
   "ui/app.js": [
-   "ce1651c74acb6d054f23648620812cc9f728ef2923d7cf51698501571c527ca6",
-   26531
+   "9e6cce6336ef3985e50c90718f06653deb1c2b1a8f006ae981e2acc8d6e77d18",
+   26691
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
