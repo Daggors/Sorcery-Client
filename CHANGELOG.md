@@ -2,6 +2,9 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.30.1
+- **Twerk is redone:** a low, wide squat with hands on the thighs, and only the hips move. You can't squat with straight legs, so knees and elbows bend in this one emote. All the others stay straight
+
 ## 2.30.0
 - **New emote: Twerk.** It's the last one on the third wheel. If you changed your wheels, add it under Cosmetics, Emotes. Push-ups moved off the starting wheel to make room and is still in the list
 
