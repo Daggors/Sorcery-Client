@@ -1,8 +1,8 @@
 {
- "version": "2.27.1",
+ "version": "2.28.0",
  "shell": 1,
  "notes": [
-  "Pause menu with Essential"
+  "Emotes with props"
  ],
  "files": {
   "assets/icon.ico": [
@@ -21,17 +21,17 @@
    "b66f1795dfb46f492db8b2f7f2d11b91d3cb0165e827c52b2afbec950d289861",
    42127082
   ],
-  "bundled/sorcery-client-2.27.1+1.21.11.jar": [
-   "b5ddce939c6517e7282f64587d61f50c60e40c83f65a6de01198c5b5992c8d6b",
-   3216603
+  "bundled/sorcery-client-2.28.0+1.21.11.jar": [
+   "38ab5bbe70662c5cd69e0c312a4d653035dbad465b7f2a02477a3e8888e89083",
+   3229968
   ],
-  "bundled/sorcery-client-2.27.1+1.21.6-1.21.8.jar": [
-   "1ddcb1b09a857a7cb9dd79aff5536feb9df0dd845fcd5484c4cc6993960c984e",
-   2621438
+  "bundled/sorcery-client-2.28.0+1.21.6-1.21.8.jar": [
+   "f7be6afdb32e847f593d7639af06db263119244fbf5883d317cf8bdc21a1e24e",
+   2634097
   ],
-  "bundled/sorcery-client-2.27.1+1.21.9-1.21.10.jar": [
-   "dcdc5989260d69d89ef57b691da800fa8d1f6ff28a555d67c76c4d931faf473f",
-   2624256
+  "bundled/sorcery-client-2.28.0+1.21.9-1.21.10.jar": [
+   "b8822ff203b48f61ea202abdc4eccc7584837ad3cce103e21de9951be4762030",
+   2637621
   ],
   "launcher.json": [
    "0b3e97fcef66aad05665b92c3c6ebf782faf3ae21b2ca04805b2d2416f8c9342",
@@ -42,7 +42,7 @@
    39548
   ],
   "package.json": [
-   "0dcf74053ea6b3d511b645763ac5a72d22b3b9de94ed37333bf52f0ce6ccd534",
+   "72694af85f1012c8ff12d3521f4e52a78ae36dcdee04b59e9ebb678648873709",
    441
   ],
   "preload.js": [
@@ -130,8 +130,8 @@
    4782
   ],
   "ui/app.js": [
-   "8b1bb0e6c6ba48b892daaf02c8cfea2fcdf6d4f8bdfe410ac118e009b4c2b16c",
-   26275
+   "ce1651c74acb6d054f23648620812cc9f728ef2923d7cf51698501571c527ca6",
+   26531
   ],
   "ui/barlow500.woff2": [
    "dd74aa0e0e6811c7f16ab8befb09ede4a7b8131c9d3ffd45c645ffe159ebaa43",
