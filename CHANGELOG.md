@@ -2,6 +2,10 @@
 
 Sorcery updates itself, so you always have the newest version.
 
+## 2.29.1
+- **Emotes are less stiff.** They're still blocky, but elbows, knees and the waist give a little, the knees have some bounce, and the arms swing a bit past where they stop and settle. Nobody stands frozen in a pose anymore either
+- Under Mods, Emotes, Body you can choose between **Normal**, **Stiff** (how it was in 2.29.0) and **Bendy**
+
 ## 2.29.0
 - **Emotes look like Minecraft.** Arms, legs and body are straight blocks that swing, instead of bending. If you liked the bending ones better, pick **Bendy** under Mods, Emotes, Body
 - **A new emote wheel**: a 3x3 grid with you in the middle. The arrows or scrolling bring up the next wheel, and Edit changes what's on it
